@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T17:07:30.076Z",
+  "title": "2026년 11월 29일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "강미애 세종 교육 감",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "강미애 세종 교육 감, 충청권 교육 , AI 미래 교육 의 새 지평을 열다",
+            "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418592",
+            "outlet": "ccnnews.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:34:00 +0900"
+          },
+          {
+            "title": "靑, 강유정 '착한전과' 추가에 음주운전 전과 인사도 5→3명으로 감소? ...",
+            "url": "https://www.imaeil.com/page/view/2026112816053728556",
+            "outlet": "imaeil.com",
+            "publishedAt": "Sun, 29 Nov 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[ESG] 롯데건설, '러브하우스' 101호 개소…행복얼라이언스·도미노피자...",
+            "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2394122",
+            "outlet": "webeconomy.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 01:46:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "트럼프",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "트럼프, 이라크 중앙정부 강화 지지… 美 정책 바뀌나",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3452968",
+            "outlet": "newscj.com",
+            "publishedAt": "Sun, 29 Nov 2026 01:00:00 +0900"
+          },
+          {
+            "title": "[속보] \"옹진군 영흥면 십리포해수욕장 인근 산불\"…군청, 주민·등산객...",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288615",
+            "outlet": "topstarnews.net",
+            "publishedAt": "Sun, 29 Nov 2026 00:54:00 +0900"
+          },
+          {
+            "title": "김현미·강해정 세종시의원, 시정 운영 실효성 제고 촉구",
+            "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418597",
+            "outlet": "ccnnews.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:34:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "유승민 중국 대사 오만방자한 내정간섭",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "유승민 “중국 대사 오만방자한 내정간섭···이재명 정부 경고해야”",
+            "url": "https://weekly.khan.co.kr/article/202611290009001",
+            "outlet": "weekly.khan.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:09:00 +0900"
+          },
+          {
+            "title": "정경영 교수 “한반도·중국·대만 동시 평화통일 추진하자”",
+            "url": "http://kor.theasian.asia/archives/423523",
+            "outlet": "kor.theasian.asia",
+            "publishedAt": "Sun, 29 Nov 2026 01:56:00 +0900"
+          },
+          {
+            "title": "GS, 동해 AI 데이터센터 1단계 착공…1.2GW 규모에 15조원 투자",
+            "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90399",
+            "outlet": "industrynews.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 01:38:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "GS",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[뉴스이슈&비즈] GS, 동해에 1.2GW 첫 삽…AI 전력전쟁 뛰어들었다",
+            "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82112",
+            "outlet": "issuenbiz.com",
+            "publishedAt": "Sun, 29 Nov 2026 01:30:00 +0900"
+          },
+          {
+            "title": "11월 28일 모닝 뉴스 헤드라인",
+            "url": "https://www.radiokorea.com/news/article.php?uid=510998",
+            "outlet": "radiokorea.com",
+            "publishedAt": "Sun, 29 Nov 2026 00:56:00 +0900"
+          },
+          {
+            "title": "교육시민단체, '9급 시험 고졸 수준' 발언 정영란 前 부산인재개발원장...",
+            "url": "https://www.pennmike.com/news/articleView.html?idxno=133023",
+            "outlet": "pennmike.com",
+            "publishedAt": "Sun, 29 Nov 2026 00:26:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "역대급 엔저에도 서민살이 팍팍한 日",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "역대급 엔저에도 서민살이 팍팍한 日…'반도체 쏠림' 韓에 주는 시사점...",
+            "url": "https://www.newsis.com/view/NISX20261125_0003883107",
+            "outlet": "newsis.com",
+            "publishedAt": "Sun, 29 Nov 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[심층분석] 외인 10조4000억 '매도 폭탄' 지나자 쌍끌이 유입…기계·장...",
+            "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95801",
+            "outlet": "thefairnews.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:00:00 +0900"
+          },
+          {
+            "title": "생각하길 그만두고, AI에 대체되길 스스로 자초하는 것인가",
+            "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38623",
+            "outlet": "junggi.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "106일 만에 또 셔터 내렸다",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[비즈토크<하>] \"106일 만에 또 셔터 내렸다\"…위기의 홈플러스, M&A로 쏠...",
+            "url": "https://news.tf.co.kr/read/economy/2394570.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:04:00 +0900"
+          },
+          {
+            "title": "우크라 드론 공세에 러 정유시설·데이터센터 '몸살'…'AI 강국' 야심에...",
+            "url": "https://www.fnnews.com/news/202611290122021711",
+            "outlet": "fnnews.com",
+            "publishedAt": "Sun, 29 Nov 2026 01:28:00 +0900"
+          },
+          {
+            "title": "전주김제상생연합회 출범…통합 논의 새 전기",
+            "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721849",
+            "outlet": "newsfreezone.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 01:18:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "역대 대통령 호감도 노무현 1위",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "역대 대통령 호감도 노무현 1위...박정희·김대중·이재명 순",
+            "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000087102",
+            "outlet": "jnilbo.com",
+            "publishedAt": "Sun, 29 Nov 2026 01:00:00 +0900"
+          },
+          {
+            "title": "'진보 재집권'이냐 '보수·극우 연정'이냐...스페인 오늘 총선",
+            "url": "https://www.ytn.co.kr/_ln/0104_202611290050558876",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Sun, 29 Nov 2026 00:50:00 +0900"
+          },
+          {
+            "title": "소방관이 부하인 줄?…\"놈\"이라 부르며 '파이팅' 강요한 시의원",
+            "url": "https://weekly.chosun.com/news/articleView.html?idxno=60213",
+            "outlet": "weekly.chosun.com",
+            "publishedAt": "Sun, 29 Nov 2026 00:41:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
