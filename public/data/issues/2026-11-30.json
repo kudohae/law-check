@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T17:06:47.587Z",
+  "title": "2026년 11월 30일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 11월 30일 주요 사회, 경제, 정치 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "정년 연장 논란과 청년 고용 문제",
+        "summary": "만 65세 정년 연장 법안 발의 가능성과 함께 청년 고용 대책 및 임금·고용 안정성에 대한 논의가 진행 중입니다.",
+        "articles": [
+          {
+            "title": "[사설] 만65세 정년 연장보다 청년 고용이 먼저다",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011180",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:00:00 +0900"
+          },
+          {
+            "title": "65세 정년 여당안에…재계 “퇴직자 없는 해 5번 온다” 반발",
+            "url": "https://www.joongang.co.kr/article/25482991",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:24:00 +0900"
+          },
+          {
+            "title": "[시론] 정년 연장, 문밖의 청년도 보라",
+            "url": "https://www.hankyung.com/article/2026112972441",
+            "outlet": "hankyung.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:16:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "김정은 북한 국무위원장 방중 임박과 한반도 외교 전략",
+        "summary": "김정은 위원장의 방중 가능성이 제기되며 북미 대화 및 한미 공조, 중국과의 관계 설정 등 한반도 외교 전략에 대한 중요성이 부각되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 김정은 내달 초 방중 신호…한미 동맹·북핵 불용 빈틈 없어야",
+            "url": "https://www.sedaily.com/article/20120387?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:11:00 +0900"
+          },
+          {
+            "title": "[사설] 핵전력 공개 직후 방중 채비하는 김정은…더 절박한 한·미 공조",
+            "url": "https://www.hankyung.com/article/2026112972421",
+            "outlet": "hankyung.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:16:00 +0900"
+          },
+          {
+            "title": "\"아쉬울 것 없다\" 높아진 김정은 몸값…트럼프 '패싱' 후 시진핑과 '판 ...",
+            "url": "https://www.newsis.com/view/NISX20261129_0003887770",
+            "outlet": "newsis.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "국회 법제사법위원회 운영 및 월권 논란",
+        "summary": "법제사법위원회의 상임위 중심주의 훼손 및 월권 행사에 대한 비판이 제기되고 있으며, 여야 간 설전이 오가고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] \"여기가 상원이냐\"는 여당 장관 항변…법사위 자업자득 아닌가",
+            "url": "https://www.hankyung.com/article/2026112972411",
+            "outlet": "hankyung.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:16:00 +0900"
+          },
+          {
+            "title": "[사설] 법사위 월권 민낯 드러낸 서영교·박홍근 설전",
+            "url": "https://www.hankookilbo.com/news/article/A2026112913170003497?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:10:00 +0900"
+          },
+          {
+            "title": "산행, 오찬, 간담회까지…이 대통령의 6시간 30분 '끝장 소통'",
+            "url": "https://news.cpbc.co.kr/article/1177339?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:34:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "노동 시간 규제 및 야간 노동 권고안",
+        "summary": "고용노동부가 야간 노동 연속 근무 제한 권고안을 발표하며 주 52시간제 특례와 야간 노동자의 '일할 권리'에 대한 논의가 이어지고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 주 52시간 특례 외면에 야간근무 ‘일할 권리’도 제한하나",
+            "url": "https://www.sedaily.com/article/20120385?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[민선9기] 주민과 아침 먹는 구청장…박운기 \"소통·협치로 서대문 변화...",
+            "url": "https://news.tf.co.kr/read/life/2394690.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:01:00 +0900"
+          },
+          {
+            "title": "[전남광주 청년정책 헛돈다] 학벌따라 혜택 딴판",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=674725",
+            "outlet": "gjdream.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "대통령의 현안 소통 및 자본시장 발전 의지",
+        "summary": "이재명 대통령이 부동산, 주식시장, 개각 등 국내 현안과 사법개혁, 남북관계 등 정치·외교 현안에 대해 소통하며 자본시장 발전에 대한 의지를 표명했습니다.",
+        "articles": [
+          {
+            "title": "산행, 오찬, 간담회까지…이 대통령의 6시간 30분 '끝장 소통'",
+            "url": "https://news.cpbc.co.kr/article/1177339?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:34:00 +0900"
+          },
+          {
+            "title": "김용범, 한국거래소 이사장 제안 고사…이재명 대통령 \"자본시장 대전환...",
+            "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631736",
+            "outlet": "cbci.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:48:00 +0900"
+          },
+          {
+            "title": "李대통령 “강원, AI 산업 핵심 거점”…정부 국내 첫 기가급 동해 AIDC ...",
+            "url": "https://www.kwnews.co.kr/article/20261129500940",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "공공기관 실내 온도 규제 조정",
+        "summary": "기후 변화에 대응하여 공공기관 실내 온도 기준이 46년 만에 조정되었습니다.",
+        "articles": [
+          {
+            "title": "[천자칼럼] 46년 묵은 공공기관 온도 규제",
+            "url": "https://www.hankyung.com/article/2026112972451",
+            "outlet": "hankyung.com",
+            "publishedAt": "Mon, 30 Nov 2026 00:18:00 +0900"
+          },
+          {
+            "title": "강원 천연물 산업 날개⋯이 대통령 KIST강릉분원 찾아 “연구 사업화 역...",
+            "url": "https://www.kwnews.co.kr/article/20261129500775",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:04:00 +0900"
+          },
+          {
+            "title": "용인특례시의회 신현녀 \"반도체 세수 일부, 기후 대응에\"",
+            "url": "http://www.newstown.co.kr/news/articleView.html?idxno=723778",
+            "outlet": "newstown.co.kr",
+            "publishedAt": "Mon, 30 Nov 2026 00:00:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
