@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T06:04:16.326Z",
+  "title": "2026년 12월 02일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 2일 주요 사회, 경제, 정치 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "정년 65세 연장 법안 논의 본격화",
+        "summary": "정년 65세 연장 법안을 두고 노동계와 경영계, 정치권의 입장이 엇갈리며 논의가 진행 중입니다. 공무원 정년 연장 요구도 제기되었습니다.",
+        "articles": [
+          {
+            "title": "공노총 “연금은 늦추고 정년은 그대로”…65세 정년 연장 입법 촉구",
+            "url": "https://www.sentv.co.kr/article/view/sentv202612020160",
+            "outlet": "sentv.co.kr",
+            "publishedAt": "Wed, 02 Dec 2026 14:48:00 +0900"
+          },
+          {
+            "title": "경제6단체 \"법정 정년연장 입법 중단해야…청년 일자리 위축\"",
+            "url": "https://www.imaeil.com/page/view/2026120214540706566",
+            "outlet": "imaeil.com",
+            "publishedAt": "Wed, 02 Dec 2026 14:55:00 +0900"
+          },
+          {
+            "title": "與 정년연장 특위 노사 합의 불발…3일 ‘2037년 65세’ 법안 발의",
+            "url": "https://www.asiatime.co.kr/article/20261202500275",
+            "outlet": "asiatime.co.kr",
+            "publishedAt": "Wed, 02 Dec 2026 14:42:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "2027년도 예산안 및 부수 법안 여야 합의",
+        "summary": "여야가 2027년도 예산안과 예산 부수 법안 처리에 극적으로 합의했습니다. 대통령은 국회에 감사를 표했습니다.",
+        "articles": [
+          {
+            "title": "李대통령, 예산안 극적 합의에 \"국회에 감사…국민 위해 최선\"(종합)",
+            "url": "https://www.news1.kr/politics/president/6373533",
+            "outlet": "news1.kr",
+            "publishedAt": "Wed, 02 Dec 2026 14:56:00 +0900"
+          },
+          {
+            "title": "여야, 2027년도 예산안 처리 합의…정부안 대비 4조1000억원 순증",
+            "url": "https://www.kmaeil.com/news/articleView.html?idxno=660690",
+            "outlet": "kmaeil.com",
+            "publishedAt": "Wed, 02 Dec 2026 14:46:00 +0900"
+          },
+          {
+            "title": "靑, 여야 예산안 합의에 환영…“마지막까지 최선을 다할 것”",
+            "url": "https://www.dt.co.kr/article/12098518?ref=naver",
+            "outlet": "dt.co.kr",
+            "publishedAt": "Wed, 02 Dec 2026 14:56:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "미국 정치 변화와 한국 경제·외교의 불확실성",
+        "summary": "미국 중간선거 결과와 트럼프 전 대통령의 정치적 영향력 확대 가능성이 한국의 통상, 외교, 안보에 미칠 파장에 대한 우려가 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[12∙3 계엄 2년 한국 경제] 컨트롤타워 부재의 대가…통상협상 공백 후...",
+            "url": "http://www.segyebiz.com/newsView/20261202513359?OutUrl=naver",
+            "outlet": "segyebiz.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:02:00 +0900"
+          },
+          {
+            "title": "[트럼프 중간선거 완패] 한·미 안보협의 이중고…'의회 변수' 추가",
+            "url": "https://www.yonhapmidas.com/news/articleView.html?idxno=10781",
+            "outlet": "yonhapmidas.com",
+            "publishedAt": "Wed, 02 Dec 2026 14:48:00 +0900"
+          },
+          {
+            "title": "[기획]美 통상·EU 규제·中 공급과잉…K-산업 대외 불확실성 확대",
+            "url": "https://www.m-i.kr/news/articleView.html?idxno=2026153",
+            "outlet": "m-i.kr",
+            "publishedAt": "Wed, 02 Dec 2026 14:52:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "필수 의료 인력 양성 및 지원 문제",
+        "summary": "정부의 필수 의료 수련수당 삭감에 대해 서울시의사회가 강도 높게 비판하며, 필수 의료 분야의 인력 양성과 지원 정책에 대한 논란이 일고 있습니다.",
+        "articles": [
+          {
+            "title": "서울시의사회, 정부 필수 의료 수련수당 삭감 규탄",
+            "url": "https://www.medigatenews.com/news/3414016875",
+            "outlet": "medigatenews.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:02:00 +0900"
+          },
+          {
+            "title": "서울시의사회, 정부 필수 의료 수련수당 삭감 규탄",
+            "url": "https://www.medigatenews.com/news/3414016875",
+            "outlet": "medigatenews.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:02:00 +0900"
+          },
+          {
+            "title": "서울시의사회, 정부 필수 의료 수련수당 삭감 규탄",
+            "url": "https://www.medigatenews.com/news/3414016875",
+            "outlet": "medigatenews.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "임대사업자 세제 혜택 폐지 논란",
+        "summary": "등록임대주택 사업자에 대한 양도세 등 세제 혜택 폐지 방침에 대해 임대인 단체들이 반발하며 헌법소원을 추진하는 등 논란이 확산되고 있습니다.",
+        "articles": [
+          {
+            "title": "“정부 믿고 임대사업 했는데”…양도세 특례 폐지에 임대인들 헌법소...",
+            "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202150.html",
+            "outlet": "realty.chosun.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:00:00 +0900"
+          },
+          {
+            "title": "임대인협회 “등록임대 세제특례 폐지 부당…헌법소원 추진” [부동산3...",
+            "url": "https://biz.heraldcorp.com/article/10956873?ref=naver",
+            "outlet": "biz.heraldcorp.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:00:00 +0900"
+          },
+          {
+            "title": "“정부 믿고 임대사업 했는데”…양도세 특례 폐지에 임대인들 헌법소...",
+            "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202150.html",
+            "outlet": "realty.chosun.com",
+            "publishedAt": "Wed, 02 Dec 2026 15:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "디지털자산법 위헌성 논란 재점화",
+        "summary": "디지털자산법 제정 과정에서 '대주주 의결권 제한' 조항의 위헌성 논란이 다시 불거지면서 법안 처리에 난항이 예상됩니다.",
+        "articles": [
+          {
+            "title": "[단독] 금융위 법률 검토 없었다…디지털자산법 '위헌성 논란' 재점화",
+            "url": "https://www.hankyung.com/article/202612024053i",
+            "outlet": "hankyung.com",
+            "publishedAt": "Wed, 02 Dec 2026 14:59:00 +0900"
+          },
+          {
+            "title": "[단독] 금융위 법률 검토 없었다…디지털자산법 '위헌성 논란' 재점화",
+            "url": "https://www.hankyung.com/article/202612024053i",
+            "outlet": "hankyung.com",
+            "publishedAt": "Wed, 02 Dec 2026 14:59:00 +0900"
+          },
+          {
+            "title": "[단독] 금융위 법률 검토 없었다…디지털자산법 '위헌성 논란' 재점화",
+            "url": "https://www.hankyung.com/article/202612024053i",
+            "outlet": "hankyung.com",
+            "publishedAt": "Wed, 02 Dec 2026 14:59:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
