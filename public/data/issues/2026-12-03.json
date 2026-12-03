@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T10:34:00.582Z",
+  "title": "2026년 12월 03일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "교육교부금 산정에 GDP",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "교육교부금 산정에 GDP·학령인구 반영…교육계 반발",
+            "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093114",
+            "outlet": "kyongbuk.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:04:00 +0900"
+          },
+          {
+            "title": "'농어업-농어촌-농어민 지원' 법안 8건 국회 본회의 통과",
+            "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1059147",
+            "outlet": "jjn.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:10:00 +0900"
+          },
+          {
+            "title": "충청권 현안 법안 또 빈손되나…공수표 위기 '행정수도 완성' 약속",
+            "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2318504",
+            "outlet": "daejonilbo.com",
+            "publishedAt": "Thu, 03 Dec 2026 18:54:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "지방재정 10.8조 추가 투입에도 교육재정 축소 교...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "지방재정 10.8조 추가 투입에도 “교육재정 축소” 교육계 반발",
+            "url": "https://www.kmib.co.kr/article/20261203501878",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:04:00 +0900"
+          },
+          {
+            "title": "AI·성장동력 집중… ‘3대 메가’에 119%↑ 3.7조 [내년도 예산안 처리...",
+            "url": "https://www.segye.com/newsView/20261203517140?OutUrl=naver",
+            "outlet": "segye.com",
+            "publishedAt": "Thu, 03 Dec 2026 19:12:00 +0900"
+          },
+          {
+            "title": "반도체 호황에 재정·산업정책 총동원…한국경제, AI중심 성장세 이어간...",
+            "url": "https://www.dongponews.net/news/articleView.html?idxno=62074",
+            "outlet": "dongponews.net",
+            "publishedAt": "Thu, 03 Dec 2026 19:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "2037년 65세 정년연장 與 법안 발의",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "'2037년 65세 정년연장' 與 법안 발의…청년 고용 등 과제 여전",
+            "url": "https://www.news1.kr/politics/assembly/6375490",
+            "outlet": "news1.kr",
+            "publishedAt": "Thu, 03 Dec 2026 18:52:00 +0900"
+          },
+          {
+            "title": "'한미관계 현안 NSC' 개최…재경부·산업부·공정위도 참석",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876842&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:03:00 +0900"
+          },
+          {
+            "title": "조승래 국회의원, 대전·유성 미래 성장동력 국비 확보…",
+            "url": "http://www.breaknews.com/1256535",
+            "outlet": "breaknews.com",
+            "publishedAt": "Thu, 03 Dec 2026 18:40:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "기독 대안학교 존립 위기",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "기독 대안학교 존립 위기…등록제 문턱에 막힌 신앙교육",
+            "url": "https://www.goodnews1.com/news/articleView.html?idxno=466975",
+            "outlet": "goodnews1.com",
+            "publishedAt": "Thu, 03 Dec 2026 18:30:00 +0900"
+          },
+          {
+            "title": "[사설] 울산 국가예산 3조원 돌파, 이제는 적기 실행이다",
+            "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071378",
+            "outlet": "iusm.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:32:00 +0900"
+          },
+          {
+            "title": "[취재수첩]섬진강유역환경청, 왜 ‘구례’여야 하는가",
+            "url": "http://www.kjdaily.com/article.php?aid=1796293754694399011",
+            "outlet": "kjdaily.com",
+            "publishedAt": "Thu, 03 Dec 2026 19:32:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "안민석 민주주의 고비마다 학생 있어",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "안민석 \"민주주의 고비마다 학생 있어…주권자 정신 이어갈 것\"",
+            "url": "https://www.yna.co.kr/view/AKR20261203190800061?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:31:00 +0900"
+          },
+          {
+            "title": "\"내란 면죄부 발급, 사회개혁 실종\"…12.3 비상계엄 2년, 사법부·정부 ...",
+            "url": "https://www.pressian.com/pages/articles/2026120316255330636?utm_source=naver&utm_medium=search",
+            "outlet": "pressian.com",
+            "publishedAt": "Thu, 03 Dec 2026 18:57:00 +0900"
+          },
+          {
+            "title": "靑, ‘한미관계 현안 NSC’ 개최…“부처 간 협업체계 구축”",
+            "url": "https://www.seoul.co.kr/news/politics/2026/12/03/20261203500291?wlog_tag3=naver",
+            "outlet": "seoul.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 18:55:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "전남광주 국비 역대 최대",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[뉴스분석]전남광주 국비 역대 최대…'산업성장'·'균형발전' 과제",
+            "url": "https://www.namdonews.com/news/articleView.html?idxno=931243",
+            "outlet": "namdonews.com",
+            "publishedAt": "Thu, 03 Dec 2026 18:48:00 +0900"
+          },
+          {
+            "title": "[사설] 정년연장 법안 , 좀 더 숙고해 사회적 합의 거쳐야",
+            "url": "https://www.fnnews.com/news/202612031835118335",
+            "outlet": "fnnews.com",
+            "publishedAt": "Thu, 03 Dec 2026 18:36:00 +0900"
+          },
+          {
+            "title": "[사설] 주민 삶 파괴하는 첨단산업 육성 안된다",
+            "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556622",
+            "outlet": "knnews.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:24:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "정부에 또 외면당한 TK신공항",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "정부에 또 외면당한 TK신공항...장기 표류 우려",
+            "url": "https://www.hidomin.com/news/articleView.html?idxno=732295",
+            "outlet": "hidomin.com",
+            "publishedAt": "Thu, 03 Dec 2026 19:26:00 +0900"
+          },
+          {
+            "title": "북·중 ‘파격 밀착’에 부담 더해진 이재명 정부 ‘페이스메이커’ 외...",
+            "url": "https://www.hani.co.kr/arti/politics/bluehouse/1290453.html",
+            "outlet": "hani.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:20:00 +0900"
+          },
+          {
+            "title": "“조속 통과!” 거창·산청·함양사건 국가 배·보상 촉구에 5만 9000여명...",
+            "url": "https://www.dailian.co.kr/news/view/1723299/?sc=Naver",
+            "outlet": "dailian.co.kr",
+            "publishedAt": "Thu, 03 Dec 2026 19:16:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
