@@ -1,0 +1,175 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T17:19:38.753Z",
+  "title": "2026년 12월 05일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 5일 한국 사회의 주요 이슈들을 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "정년 연장 법안 논의 및 사회적 파장",
+        "summary": "정년 65세 법안 발의와 관련하여 노동계와 경영계의 입장 차이, 청년층의 우려 등 사회적 논의가 진행 중입니다.",
+        "articles": [
+          {
+            "title": "[사설] 부랴부랴 ‘맹탕’ 청년 대책…정년 연장법부터 재검토해야",
+            "url": "https://www.sedaily.com/article/20123093?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "2037년 정년 65세 법안 에…노동계 '시기 늦다' vs 경영계 '인건비 부담'",
+            "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321547",
+            "outlet": "wolyo.co.kr",
+            "publishedAt": "Sat, 05 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "정년 65세 법안 에 민주당 \"특위 발의…당정 확정안은 아냐\"",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=849974",
+            "outlet": "jemin.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:06:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "AI 기술 발전과 국가 안보 및 암호 체계 위협",
+        "summary": "AI 기술의 급속한 발전이 기존 암호 체계를 위협하고 있으며, 이에 대한 정부와 민간의 대응 및 보안 체계 전환이 시급한 과제로 떠오르고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] AI가 뒤흔든 암호 체계…디지털 안보 시급히 재정비해야",
+            "url": "https://www.hankyung.com/article/2026120406281",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:27:00 +0900"
+          },
+          {
+            "title": "AI·양자컴퓨터 암호화 위협에 韓 정부도 대응…보안체계 전환 속도",
+            "url": "http://www.kjdaily.com/article.php?aid=1796397697694514276",
+            "outlet": "kjdaily.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:26:00 +0900"
+          },
+          {
+            "title": "[김대호 진단] 비트코인의 종말? AI의 저주 \"암호체계 붕괴\"",
+            "url": "https://www.g-enews.com/view.php?ud=202612041409352259906806b77b_1",
+            "outlet": "g-enews.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "정치권의 '비상계엄' 관련 발언 및 해석",
+        "summary": "현 정부의 정책 실패를 비판하며 '비상계엄'을 언급하는 정치권의 발언들이 논란이 되고 있으며, 이에 대한 해석과 책임론이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "정점식 “12·3 비상계엄, 깊은 반성…李정권 탄생 책임감”",
+            "url": "https://www.munhwa.com/article/11636428?ref=naver",
+            "outlet": "munhwa.com",
+            "publishedAt": "Sat, 05 Dec 2026 01:06:00 +0900"
+          },
+          {
+            "title": "무인기 침투 \"국민 믿음 배신\"‥항소심도 중형",
+            "url": "https://imnews.imbc.com/replay/2026/nw2500/article/6871110_36989.html",
+            "outlet": "imnews.imbc.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:54:00 +0900"
+          },
+          {
+            "title": "[데일리안 주간 포토] 국회 본회의, 2027년도 예산안 통과! 2년 연속 법정...",
+            "url": "https://www.dailian.co.kr/news/view/1723511/?sc=Naver",
+            "outlet": "dailian.co.kr",
+            "publishedAt": "Sat, 05 Dec 2026 01:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "한준호 행안부 장관 후보자 관련 논란",
+        "summary": "한준호 행정안전부 장관 후보자의 학력 누락 논란과 위장전입 의혹 등이 제기되며 인사 검증 과정에 대한 관심이 집중되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 한준호 학력 누락 논란... 공직자 기본은 정직함",
+            "url": "https://www.hankookilbo.com/news/article/A2026120415300003410?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "“추미애가 가장 먼저 전화”…경기지사 경쟁자 한준호 행안장관 후보자...",
+            "url": "https://www.munhwa.com/article/11636426?ref=naver",
+            "outlet": "munhwa.com",
+            "publishedAt": "Sat, 05 Dec 2026 01:03:00 +0900"
+          },
+          {
+            "title": "청와대, 이경숙 성평등가족·최영준 보건복지비서관 임명",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773000",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Sat, 05 Dec 2026 01:18:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "외교 관계 및 통일 관련 이슈",
+        "summary": "주요국과의 외교 관계 재정비 움직임과 북한의 후계 구도 및 대외 정책에 대한 분석이 이루어지고 있습니다.",
+        "articles": [
+          {
+            "title": "靑, 주미대사 교체설에 \"확인할 수 없어…추측성 보도 자제\"",
+            "url": "https://www.newsis.com/view/NISX20261204_0003896852",
+            "outlet": "newsis.com"
+          },
+          {
+            "title": "[통일시론] 김정은 국빈 방중, 그 역설의 외교술",
+            "url": "http://www.tongilnews.com/news/articleView.html?idxno=218461",
+            "outlet": "tongilnews.com",
+            "publishedAt": "Sat, 05 Dec 2026 01:10:00 +0900"
+          },
+          {
+            "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\"",
+            "url": "https://weekly.chosun.com/news/articleView.html?idxno=60455",
+            "outlet": "weekly.chosun.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:07:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "반도체 산업 및 지역 경제 활성화 노력",
+        "summary": "안성시의 반도체 산업단지 방류수 우회로 농업 피해 방지 대책과 스마트공장 예산 지원 확대 촉구 등 지역 경제 활성화를 위한 노력이 진행 중입니다.",
+        "articles": [
+          {
+            "title": "안성시 \"용인 반도체산단 방류수 우회로 농업 피해 막는다\"",
+            "url": "https://www.eroun.net/news/articleView.html?idxno=97696",
+            "outlet": "eroun.net",
+            "publishedAt": "Sat, 05 Dec 2026 00:20:00 +0900"
+          },
+          {
+            "title": "신미숙 경기도의원, 스마트공장 예산안 24% 감액에 지원 확대 촉구",
+            "url": "https://www.etnews.com/20261205000004",
+            "outlet": "etnews.com",
+            "publishedAt": "Sat, 05 Dec 2026 01:16:00 +0900"
+          },
+          {
+            "title": "[사설] 현대차 30년 만의 국내 신공장…AI시대 제조업 새 이정표 되길",
+            "url": "https://www.hankyung.com/article/2026120406261",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sat, 05 Dec 2026 00:26:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
