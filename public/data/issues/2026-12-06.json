@@ -1,0 +1,175 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T17:26:38.065Z",
+  "title": "2026년 12월 06일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 6일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "인사청문회 및 장관 후보자 논란",
+        "summary": "새 정부 출범 후 인사청문회가 이어지면서 후보자들의 자질 및 과거 행적에 대한 논란이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "인사청문 위크 임박… 잇단 논란에 李정부 인선 시험대",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3454995",
+            "outlet": "newscj.com",
+            "publishedAt": "Sun, 06 Dec 2026 00:30:00 +0900"
+          },
+          {
+            "title": "주미대사 교체설 속, '왜 김현종인가'",
+            "url": "https://www.dongponews.net/news/articleView.html?idxno=62108",
+            "outlet": "dongponews.net",
+            "publishedAt": "Sun, 06 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "[아시아 오늘의 역사·12.6] 인도 헌법 주역 암베드카르 별세(1956)·방글...",
+            "url": "http://kor.theasian.asia/archives/424287",
+            "outlet": "kor.theasian.asia",
+            "publishedAt": "Sun, 06 Dec 2026 00:58:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "전작권 환수 및 국방 주권 논의",
+        "summary": "전시작전통제권(전작권) 환수와 관련하여 군사 주권 확보 및 한반도 평화에 대한 논의가 진행 중입니다.",
+        "articles": [
+          {
+            "title": "\"전작권 환수로 군사 주권의 불을 지피자\"",
+            "url": "http://www.tongilnews.com/news/articleView.html?idxno=218466",
+            "outlet": "tongilnews.com",
+            "publishedAt": "Sun, 06 Dec 2026 00:06:00 +0900"
+          },
+          {
+            "title": "[비즈토크<하>] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고...",
+            "url": "https://news.tf.co.kr/read/economy/2397326.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 00:03:00 +0900"
+          },
+          {
+            "title": "박관열 광주시장, 민선 9기 시정 청사진 제시…숙원 철도사업 국가계획...",
+            "url": "https://www.tournews21.com/news/articleView.html?idxno=149937",
+            "outlet": "tournews21.com",
+            "publishedAt": "Sun, 06 Dec 2026 01:44:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "기후 위기 대응 및 온실가스 감축 노력",
+        "summary": "국회 온실가스 배출량 증가와 전기차 충전 시설 관련 이슈 등 기후 위기 대응에 대한 사회적 관심이 높아지고 있습니다.",
+        "articles": [
+          {
+            "title": "[단독] 줄인다더니 오히려 늘었다…국회 온실가스 감축 들여다보니",
+            "url": "https://news.tf.co.kr/read/ptoday/2397322.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "엄소영 천안시의원, 장애인·이동약자 위한 전기차 충전시설 이용 편의...",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=732543",
+            "outlet": "newstnt.com",
+            "publishedAt": "Sun, 06 Dec 2026 00:30:00 +0900"
+          },
+          {
+            "title": "美, 에너지 인허가 규제 대수술…AI 시대 전력·핵심광물 확보 속도전",
+            "url": "http://www.4th.kr/news/articleView.html?idxno=2123517",
+            "outlet": "4th.kr",
+            "publishedAt": "Sun, 06 Dec 2026 00:34:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "주거 문제 및 경제적 어려움",
+        "summary": "스페인의 높은 주거비 부담 문제와 더불어 재난적 의료비 지원, 지역 경제 활성화 등 경제적 어려움과 관련된 이슈들이 다뤄지고 있습니다.",
+        "articles": [
+          {
+            "title": "\"월세가 청년 월급의 90％\"…스페인 총선 뒤흔든 ' 주거 난'",
+            "url": "https://www.newsis.com/view/NISX20261202_0003892558",
+            "outlet": "newsis.com",
+            "publishedAt": "Sun, 06 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "재난적 의료 비 연 5,000만 원까지…퇴원 뒤 180일 안에 신청해야",
+            "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633574",
+            "outlet": "cbci.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "금산군, 정부 '2027 농어촌 기본소득 시범사업' 선정",
+            "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2455006",
+            "outlet": "ccdailynews.com",
+            "publishedAt": "Sun, 06 Dec 2026 00:54:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "미중 관계 및 글로벌 경제 동향",
+        "summary": "미국 의회의 대중 강경론 부상과 글로벌 금융 시장의 AI 불안, 금리 인상 등 미중 관계 및 글로벌 경제 전반에 대한 전망이 나오고 있습니다.",
+        "articles": [
+          {
+            "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+            "url": "https://www.yna.co.kr/view/AKR20261206000400071?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 00:27:00 +0900"
+          },
+          {
+            "title": "엔비디아 사태에 미 의회 ‘대중 강경론’ 부상…미중 무역 휴전 시험대",
+            "url": "https://www.kbs.co.kr/news/pc/view/view.do?ncd=8731111&ref=A",
+            "outlet": "news.kbs.co.kr"
+          },
+          {
+            "title": "글로벌 금융시장, AI 불안·금리 인상 이중고",
+            "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96670",
+            "outlet": "thefairnews.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 01:20:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "AI 기술 발전과 사회적 영향",
+        "summary": "AI 기술이 교육, 코인 시장 등 다양한 분야에 영향을 미치고 있으며, 이에 대한 대비와 논의가 필요합니다.",
+        "articles": [
+          {
+            "title": "‘범죄자한테 AI까지 가르쳐요?’ 그래도 소년교도소 간 어른들",
+            "url": "https://www.kmib.co.kr/article/20261203502185",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 00:05:00 +0900"
+          },
+          {
+            "title": "“내 비트코인도 털릴 수 있다”…전 세계 코인시장 패닉",
+            "url": "https://www.kbmaeil.com/article/20261206500007",
+            "outlet": "kbmaeil.com",
+            "publishedAt": "Sun, 06 Dec 2026 01:08:00 +0900"
+          },
+          {
+            "title": "[기업시민] 혼자선 안 한다…교촌, 임직원·가맹점·고객과 '행복나눔'",
+            "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371345",
+            "outlet": "ftoday.co.kr",
+            "publishedAt": "Sun, 06 Dec 2026 01:12:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
