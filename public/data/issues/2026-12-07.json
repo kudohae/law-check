@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T17:25:14.719Z",
+  "title": "2026년 12월 07일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 7일자 주요 사회, 경제, 정치 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "청년 실질임금 감소와 일자리 문제",
+        "summary": "20대 청년층의 실질임금이 감소하고 있으며, 정년 연장 논의와 함께 청년 일자리 공급 및 노동 시장 진입 기회에 대한 우려가 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 20대만 실질임금 감소…정년연장 앞서 청년일자리 살펴야",
+            "url": "https://www.hankyung.com/article/2026120624391",
+            "outlet": "hankyung.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:13:00 +0900"
+          },
+          {
+            "title": "20대 실질임금 5년 새 1.6% 감소…비정규직 비중 43.8%",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773870",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:40:00 +0900"
+          },
+          {
+            "title": "20대 실질임금 5년새 1.6% 감소… 20∼50대 중 유일하게 뒷걸음질",
+            "url": "https://www.donga.com/news/Economy/article/all/20261206/135151369/2",
+            "outlet": "donga.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:31:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "가계 부채 및 재정 위기론",
+        "summary": "가계의 세금 및 이자 부담 증가와 정부의 재정 정책에 대한 비판이 제기되고 있으며, 재정 위기론과 정부의 정책 전환 필요성이 논의되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 세금·이자에 쓸 돈 없는 가계…정부만 모르나",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002176",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "정부 반박에 힘 빠진 추미애 재정위기론…부메랑으로 돌아오나",
+            "url": "https://www.cwn.kr/news/articleView.html?idxno=63507",
+            "outlet": "cwn.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:36:00 +0900"
+          },
+          {
+            "title": "[패트롤] 구리시-남양주시-양평군-파주시-하남시",
+            "url": "https://www.ekn.kr/web/view.php?key=20261206029389440",
+            "outlet": "ekn.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "주거 문제 및 지방 정부의 역할",
+        "summary": "주거 안정, 재개발·재건축, 지방 정부의 세입 예측 및 주거 지원 사업 관리 등 주거 관련 현안과 지방 정부의 역할에 대한 논의가 진행 중입니다.",
+        "articles": [
+          {
+            "title": "[민선9기] 유보화 성동구청장 \"성수 열기 새 성장축 왕십리로\"",
+            "url": "https://news.tf.co.kr/read/life/2397441.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "GH 배당 367억원 감소·입주 불발…오지훈 경기도의원 '세입· 주거 관리...",
+            "url": "https://www.etnews.com/20261207000001",
+            "outlet": "etnews.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:13:00 +0900"
+          },
+          {
+            "title": "[전남광주 청년정책 헛돈다] 청년들, AI에 털어놓고 사주에 묻는다",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=674827",
+            "outlet": "gjdream.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:06:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "정치권 인사 검증 및 국회 운영 논란",
+        "summary": "장관 후보자들의 논문 표절 의혹, 인종 비하 논란 등 인사 검증 과정에서의 문제점과 국회 예산 심사 관행에 대한 비판이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "청문 정국 '또' 불안…'낙마 재현'은 정부에 치명타",
+            "url": "https://news.tf.co.kr/read/ptoday/2397438.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "[사설] 외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
+            "url": "https://www.hankookilbo.com/news/article/A2026120614080005597?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "박홍근, 국회 예산심사 작심 비판…“버젓이 법 어기는 관행 개선해야”",
+            "url": "https://www.joongang.co.kr/article/25485067",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "인구 절벽 시대의 사회적 과제",
+        "summary": "저출산·고령화로 인한 인구 절벽 문제에 대한 대안 모색이 필요하며, 노동 시간 단축, 육아 지원 강화 등 사회 구조적 변화의 필요성이 강조되고 있습니다.",
+        "articles": [
+          {
+            "title": "[월요마당] 인구절벽 시대, 대안은 없는가",
+            "url": "https://www.kado.net/news/articleView.html?idxno=2089555",
+            "outlet": "kado.net",
+            "publishedAt": "Mon, 07 Dec 2026 00:07:00 +0900"
+          },
+          {
+            "title": "[기획취재] 소아과 5년째 전공의 지원 '0명' 필수 의료 붕괴 현실화",
+            "url": "https://www.kado.net/news/articleView.html?idxno=2089579",
+            "outlet": "kado.net",
+            "publishedAt": "Mon, 07 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "[DBR]사회적 가치 키우는 금융… 지역 상생의 기반 넓힌다",
+            "url": "https://www.donga.com/news/Economy/article/all/20261206/135144680/2",
+            "outlet": "donga.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:32:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "국제 통상 및 규제 환경 변화",
+        "summary": "미국과의 통상 마찰 가능성과 해외 투자 규제 완화 필요성이 제기되고 있으며, 미중 패권 경쟁 속에서 한국 기업의 대응 전략이 중요해지고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] “美 공장 안 지으면 300% 관세”…새우 등 안 터지게 총력전을",
+            "url": "https://www.sedaily.com/article/20123368?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 1...",
+            "url": "https://www.newspim.com/news/view/20261207000001",
+            "outlet": "newspim.com",
+            "publishedAt": "Mon, 07 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[미네르바의 눈] 미국 민주당의 상·하 양원 장악, 국내 태양광/ESS 산업...",
+            "url": "https://www.news2day.co.kr/article/20261206500036",
+            "outlet": "news2day.co.kr",
+            "publishedAt": "Mon, 07 Dec 2026 00:32:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
