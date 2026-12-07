@@ -1,0 +1,175 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T22:04:43.435Z",
+  "title": "2026년 12월 08일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 8일, 한국 사회의 주요 이슈들을 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "미국 예산안 협상 난항과 한국 안보 영향",
+        "summary": "미국 예산안 협상 난항으로 인한 셧다운 우려와 트럼프 대통령의 아시아 주둔 미군 재배치 가능성 언급이 한국 안보에 미칠 영향에 대한 논의가 있습니다.",
+        "articles": [
+          {
+            "title": "美 예산안 협상 '난항'⋯트럼프 \"셧다운 땐 미군 재배치·원조 중단\"",
+            "url": "http://www.inews24.com/view/2034863",
+            "outlet": "inews24.com",
+            "publishedAt": "Tue, 08 Dec 2026 06:56:00 +0900"
+          },
+          {
+            "title": "미 예산안 협상 난항에 셧다운 우려...트럼프, 아시아 미군 철수 가능성...",
+            "url": "https://www.ytn.co.kr/_ln/0104_202612080614078099",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:14:00 +0900"
+          },
+          {
+            "title": "미 예산안 협상 난항에 셧다운 우려...트럼프, 아시아 미군 철수 가능성...",
+            "url": "https://www.ytn.co.kr/_ln/0104_202612080614078099",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:14:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "국회 입법 지연 및 정책 추진 현황",
+        "summary": "AI 시대 법제화 지연, 정쟁으로 인한 입법 파행, 국회 의정활동 평가 및 입법영향분석 의무화 필요성 등 국회 입법 및 정책 추진과 관련된 이슈들이 있습니다.",
+        "articles": [
+          {
+            "title": "[韓경제 아킬레스건](76) AI 시대의 법제화 지연 : 신기술 도입을 못 따...",
+            "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82993",
+            "outlet": "newsfc.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 07:00:00 +0900"
+          },
+          {
+            "title": "올해 법안 7000개 쏟아낸 국회…\"입법영향분석 의무를\"",
+            "url": "https://www.sidae.com/article/2026120711383341750",
+            "outlet": "sidae.com",
+            "publishedAt": "Tue, 08 Dec 2026 05:23:00 +0900"
+          },
+          {
+            "title": "(시론)민생은 뒷전, 정쟁에 매몰된 한국 정치",
+            "url": "http://www.newstomato.com/ReadNews.aspx?no=1323233&inflow=N",
+            "outlet": "newstomato.com",
+            "publishedAt": "Tue, 08 Dec 2026 06:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "경제 정책 및 민생 관련 쟁점",
+        "summary": "분양가상한제, 토큰증권 시장 출범, 공기업 사업기여성과급 판결, 화물연대 안전운임 문제 등 경제 정책 및 민생과 관련된 다양한 쟁점들이 논의되고 있습니다.",
+        "articles": [
+          {
+            "title": "‘토큰증권 시장’ 출범 임박…비금전신탁 허용 촉각",
+            "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071327569740254",
+            "outlet": "dnews.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:22:00 +0900"
+          },
+          {
+            "title": "화물연대 \"물가상승 밑도는 안전운임, 생계 위협\"",
+            "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238128",
+            "outlet": "labortoday.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:34:00 +0900"
+          },
+          {
+            "title": "李 ‘로또 분양’ 지적 1년 반…30억 시세차익 분상제 여전",
+            "url": "https://www.dailian.co.kr/news/view/1724239/?sc=Naver",
+            "outlet": "dailian.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 07:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "사회 안전 및 재난 대응",
+        "summary": "겨울비로 인한 물난리, 고속도로 연쇄 추돌 사고, 아파트 화재 등 사회 안전 및 재난 대응과 관련된 사건들이 발생하고 있습니다.",
+        "articles": [
+          {
+            "title": "12월 물난리…38곳 강수 기록 깬 겨울비",
+            "url": "https://www.etoday.co.kr/news/view/2657947",
+            "outlet": "etoday.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:48:00 +0900"
+          },
+          {
+            "title": "고속도로 연쇄 추돌에 2명 사망‥포항 하천 범람",
+            "url": "https://imnews.imbc.com/replay/2026/nwt/article/6871669_37012.html",
+            "outlet": "imnews.imbc.com"
+          },
+          {
+            "title": "[안전상황실·8일] 하남 아파트서 불 … 주민 2명 경상·67명 대피",
+            "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248233",
+            "outlet": "safetimes.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:50:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "노동 및 고용 관련 쟁점",
+        "summary": "정년 연장, 근로자 추정제 논의, 공기업 사업기여성과급 퇴직금 포함 판결 등 노동 및 고용 관련 쟁점들이 지속적으로 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "정년연장 \"좌고우면 말라\" '연내 입법' 목소리 계속",
+            "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238121",
+            "outlet": "labortoday.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:34:00 +0900"
+          },
+          {
+            "title": "근로자 추정제 진전 없이 찬반 논쟁만",
+            "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238127",
+            "outlet": "labortoday.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:34:00 +0900"
+          },
+          {
+            "title": "[Who Is ?] 구본규 LS전선 대표이사 부회장",
+            "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453188",
+            "outlet": "businesspost.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 07:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "정치권 동향 및 민생 정책 논의",
+        "summary": "대통령의 국무회의 참석, 당정 간 소통 및 공조 필요성 강조, 민생 정책 논의 등 정치권의 주요 동향과 정책 관련 논의가 있습니다.",
+        "articles": [
+          {
+            "title": "이 대통령, 김민석·정청래에 \"작은 차이 넘어 역사적 소명의식 가져야...",
+            "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090963",
+            "outlet": "jnilbo.com",
+            "publishedAt": "Tue, 08 Dec 2026 06:18:00 +0900"
+          },
+          {
+            "title": "이 대통령, 김민석·정청래 80분 독대…'분열 프레임' 끊고 원팀 쐐기",
+            "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457300",
+            "outlet": "goodmorningcc.com",
+            "publishedAt": "Tue, 08 Dec 2026 06:12:00 +0900"
+          },
+          {
+            "title": "[오늘의 주요일정] 정치·정부 (8일, 화)",
+            "url": "http://www.queen.co.kr/news/articleView.html?idxno=467554",
+            "outlet": "queen.co.kr",
+            "publishedAt": "Tue, 08 Dec 2026 06:26:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
