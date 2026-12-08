@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T20:46:24.988Z",
+  "title": "2026년 12월 09일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "국가 핵심 산업 제조시설의 사이버 보안 전면 재정비...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 국가 핵심 산업 제조시설의 사이버 보안 전면 재정비해야",
+            "url": "https://www.ddaily.co.kr/page/view/2026120815135401903",
+            "outlet": "ddaily.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:00:00 +0900"
+          },
+          {
+            "title": "정부, 저탄소철강 수요 창출 나선다…전기차 '인센티브'",
+            "url": "http://www.ferrotimes.com/news/articleView.html?idxno=51938",
+            "outlet": "ferrotimes.com",
+            "publishedAt": "Wed, 09 Dec 2026 04:16:00 +0900"
+          },
+          {
+            "title": "[사설] 제조업까지 덮친 사이버 테러, 산업 안보 흔들린다",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01256246645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+            "outlet": "edaily.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:03:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "농촌 의료 공백 메꿀 AI 원격 의료 확대 기대",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 농촌 의료 공백 메꿀 ‘AI 원격 의료 ’ 확대 기대",
+            "url": "https://www.nongmin.com/article/20261207500683",
+            "outlet": "nongmin.com",
+            "publishedAt": "Wed, 09 Dec 2026 05:02:00 +0900"
+          },
+          {
+            "title": "[오늘의 주요일정]경기남부(12월9일 수요일)",
+            "url": "https://www.newsis.com/view/NISX20261208_0003900916",
+            "outlet": "newsis.com",
+            "publishedAt": "Wed, 09 Dec 2026 05:00:00 +0900"
+          },
+          {
+            "title": "기후 변화 후폭풍…‘국민횟감’ 광어 역대 최고가 [똑똑! 스마슈머]",
+            "url": "https://www.sedaily.com/article/20124353?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 09 Dec 2026 04:36:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "한준호 인종차별 발언 여파",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "한준호 ‘인종차별’ 발언 여파… 외교 부에 대응 요구 민원 접수",
+            "url": "https://www.dt.co.kr/article/12099639?ref=naver",
+            "outlet": "dt.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:30:00 +0900"
+          },
+          {
+            "title": "최재구 예산군수, 내년 살림 413억 줄어도 '복지·민생예산' 늘렸다",
+            "url": "https://www.bzeronews.com/news/articleView.html?idxno=826526",
+            "outlet": "bzeronews.com",
+            "publishedAt": "Wed, 09 Dec 2026 01:48:00 +0900"
+          },
+          {
+            "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
+            "url": "https://www.newspim.com/news/view/20261208001204",
+            "outlet": "newspim.com",
+            "publishedAt": "Wed, 09 Dec 2026 05:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "미국 수입",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "미국 수입·한국 상대 상품 적자 사상 최대…대만·베트남산 중국 추월...",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003354",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 04:42:00 +0900"
+          },
+          {
+            "title": "엘리뇨 지나간 자리, 식탁물가 20% 뛴다",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01269366645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+            "outlet": "edaily.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:04:00 +0900"
+          },
+          {
+            "title": "소나무재선충병 피해 반복 지역 '방제벨트' 도입 제안",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074724",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 00:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "기획예산처 활용법",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[목멱칼럼]기획예산처 활용법",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01236566645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+            "outlet": "edaily.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:03:00 +0900"
+          },
+          {
+            "title": "국힘, 의총서 ‘曺 탄핵’ 대응 방침 확정…국회 ‘전면 보이콧’ 꺼낼...",
+            "url": "https://www.dt.co.kr/article/12099636?ref=naver",
+            "outlet": "dt.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:00:00 +0900"
+          },
+          {
+            "title": "밤엔 문 닫고 수량제한 약은 쪼개 결제…안전상비약 판매 '민낯'",
+            "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550943",
+            "outlet": "kpanews.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "민주",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "민주, 曺 탄핵안 오늘 보고…초유의 대법원장 탄핵심판 초읽기",
+            "url": "https://www.nocutnews.co.kr/news/6618994?utm_source=naver&utm_medium=article&utm_campaign=20261209050057",
+            "outlet": "nocutnews.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:01:00 +0900"
+          },
+          {
+            "title": "[기고] 속도는 로봇에게, 숨 돌릴 틈은 사람에게",
+            "url": "https://www.nocutnews.co.kr/news/6618437?utm_source=naver&utm_medium=article&utm_campaign=20261209050057",
+            "outlet": "nocutnews.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:01:00 +0900"
+          },
+          {
+            "title": "[오늘의 정치 일정] 12월 9일 (수)",
+            "url": "https://www.newspim.com/news/view/20261209000001",
+            "outlet": "newspim.com",
+            "publishedAt": "Wed, 09 Dec 2026 05:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "李대통령 내란특수본 방문에 중립 운운 근거 뭔가",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "李대통령 “내란특수본 방문에 중립 운운 근거 뭔가”…조작기소 특검...",
+            "url": "https://www.dt.co.kr/article/12099640?ref=naver",
+            "outlet": "dt.co.kr",
+            "publishedAt": "Wed, 09 Dec 2026 05:40:00 +0900"
+          },
+          {
+            "title": "[단독] 제주도가 중국 섬 됐다? '왕서방' 흔적 보니… \"2700억 쏟은 리조...",
+            "url": "https://www.hankookilbo.com/news/article/A2026112413160004664?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Wed, 09 Dec 2026 04:32:00 +0900"
+          },
+          {
+            "title": "[단독] 제주 땅 쓸어담던 중국 자본… 2017년 ‘큰손’ 법인부터 발 뺐다",
+            "url": "https://www.hankookilbo.com/news/article/A2026112409350001206?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Wed, 09 Dec 2026 04:31:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
