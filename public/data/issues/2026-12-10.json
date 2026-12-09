@@ -1,0 +1,175 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T23:40:01.396Z",
+  "title": "2026년 12월 10일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 10일 한국 사회의 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "임웅순 외교부 장관 후보자 인사청문회",
+        "summary": "임웅순 외교부 장관 후보자에 대한 인사청문회가 열리며, 비거주·자녀 복수국적 의혹, 석사학위 논문 표절 의혹 등이 주요 쟁점으로 다뤄질 전망입니다.",
+        "articles": [
+          {
+            "title": "비거주·자녀 복수국적 의혹…임웅순 청문회 쟁점은",
+            "url": "https://news.jtbc.co.kr/article/NB12332235?influxDiv=NAVER",
+            "outlet": "news.jtbc.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:09:00 +0900"
+          },
+          {
+            "title": "임웅순 외교 장관 청문회 개최...한미관계·핵잠 도입 등 쟁점",
+            "url": "https://www.mt.co.kr/politics/2026/12/10/2026121008275352316",
+            "outlet": "mt.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:33:00 +0900"
+          },
+          {
+            "title": "여야, 한준호 청문회서 격돌 예고…임웅순 외교 검증도 주목",
+            "url": "https://www.view.asiae.co.kr/article/2026121008124696825",
+            "outlet": "view.asiae.co.kr"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "한준호 행정안전부 장관 후보자 인사청문회",
+        "summary": "한준호 행정안전부 장관 후보자에 대한 인사청문회가 열리며, 학력·이력 논란, 전문성 부족 지적 등이 주요 쟁점으로 부상하고 있습니다.",
+        "articles": [
+          {
+            "title": "오늘 한준호 인사청문회‥허위 이력 등 도덕성 검증 전망",
+            "url": "https://imnews.imbc.com/news/2026/politics/article/6872297_36911.html",
+            "outlet": "imnews.imbc.com",
+            "publishedAt": "Thu, 10 Dec 2026 08:28:00 +0900"
+          },
+          {
+            "title": "한준호 인사청문회 오늘 오전 10시…제기된 주요 의혹 총정리",
+            "url": "https://www.wikitree.co.kr/articles/1181938",
+            "outlet": "wikitree.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 07:52:00 +0900"
+          },
+          {
+            "title": "오늘 한준호 인사청문회…학력·이력 논란 해소할까",
+            "url": "https://view.asiae.co.kr/article/2026121008143901572",
+            "outlet": "view.asiae.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:14:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "미국 연준 금리 인상 및 향후 긴축 시사",
+        "summary": "미국 연준이 기준금리를 0.25%p 인상하고 내년 추가 인상을 시사했습니다. 이는 한국 경제 및 금융 시장에도 영향을 미칠 것으로 보입니다.",
+        "articles": [
+          {
+            "title": "美 기준금리 0.25%p 올리고 내년 두 번 이상 추가 인상 시사...韓도 긴축...",
+            "url": "https://www.livebiz.today/news/articleView.html?idxno=207445",
+            "outlet": "livebiz.today",
+            "publishedAt": "Thu, 10 Dec 2026 08:20:00 +0900"
+          },
+          {
+            "title": "연준, '물가 방어'에 0.25%p 인상…내년 2차례 추가 긴축 시그널",
+            "url": "https://www.globalepic.co.kr/view.php?ud=2026121008225340557cc35ccc5c_29",
+            "outlet": "globalepic.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:28:00 +0900"
+          },
+          {
+            "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
+            "url": "https://www.tfmedia.co.kr/news/article.html?no=209629",
+            "outlet": "tfmedia.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:18:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "청해부대 작전구역 확대 논란",
+        "summary": "청해부대 작전구역 확대와 관련하여 시민사회와 야권에서 파병안 부결을 촉구하는 목소리가 나오고 있습니다.",
+        "articles": [
+          {
+            "title": "청해부대 작전구역 확대 논란…시민사회·야권 \"파병안 부결하라\"",
+            "url": "https://www.ngonews.kr/news/articleView.html?idxno=245605",
+            "outlet": "ngonews.kr",
+            "publishedAt": "Thu, 10 Dec 2026 07:54:00 +0900"
+          },
+          {
+            "title": "비거주·자녀 복수국적 의혹…임웅순 청문회 쟁점은",
+            "url": "https://news.jtbc.co.kr/article/NB12332235?influxDiv=NAVER",
+            "outlet": "news.jtbc.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:09:00 +0900"
+          },
+          {
+            "title": "美 기준금리 0.25%p 올리고 내년 두 번 이상 추가 인상 시사...韓도 긴축...",
+            "url": "https://www.livebiz.today/news/articleView.html?idxno=207445",
+            "outlet": "livebiz.today",
+            "publishedAt": "Thu, 10 Dec 2026 08:20:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "철도 노사, 총파업 앞두고 잠정 합의",
+        "summary": "전국철도노동조합과 한국철도공사(코레일)가 총파업을 약 9시간 앞두고 잠정 합의에 이르러 철도 대란을 피하게 되었습니다.",
+        "articles": [
+          {
+            "title": "철도 총파업 노사 잠정합의…10일 출근길 열차 정상운행",
+            "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367312",
+            "outlet": "smedaily.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:34:00 +0900"
+          },
+          {
+            "title": "철도 대란 피했다···코레일 노사, 9시간 교섭 끝 잠정합의",
+            "url": "https://www.seoulfn.com/news/articleView.html?idxno=645415",
+            "outlet": "seoulfn.com",
+            "publishedAt": "Thu, 10 Dec 2026 08:20:00 +0900"
+          },
+          {
+            "title": "청해부대 작전구역 확대 논란…시민사회·야권 \"파병안 부결하라\"",
+            "url": "https://www.ngonews.kr/news/articleView.html?idxno=245605",
+            "outlet": "ngonews.kr",
+            "publishedAt": "Thu, 10 Dec 2026 07:54:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "산업은행 해킹 사건 합동조사 종료",
+        "summary": "한국 산업은행 해킹 공격에 국내외 17개국 IP가 동원된 것으로 파악되었으며, 당국 합동조사가 종료되었습니다.",
+        "articles": [
+          {
+            "title": "산업 은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료",
+            "url": "https://www.yna.co.kr/view/AKR20261210036800002?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:38:00 +0900"
+          },
+          {
+            "title": "청해부대 작전구역 확대 논란…시민사회·야권 \"파병안 부결하라\"",
+            "url": "https://www.ngonews.kr/news/articleView.html?idxno=245605",
+            "outlet": "ngonews.kr",
+            "publishedAt": "Thu, 10 Dec 2026 07:54:00 +0900"
+          },
+          {
+            "title": "비거주·자녀 복수국적 의혹…임웅순 청문회 쟁점은",
+            "url": "https://news.jtbc.co.kr/article/NB12332235?influxDiv=NAVER",
+            "outlet": "news.jtbc.co.kr",
+            "publishedAt": "Thu, 10 Dec 2026 08:09:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
