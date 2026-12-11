@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T01:53:27.141Z",
+  "title": "2026년 12월 11일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 11일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "이재명 대통령 지지율 취임 후 최저치 경신 (35%)",
+        "summary": "한국갤럽 조사 결과, 이재명 대통령의 직무 수행 지지율이 35%로 취임 후 최저치를 기록했으며, 부정 평가 이유로는 경제·민생 문제가 가장 많이 언급되었습니다.",
+        "articles": [
+          {
+            "title": "[속보] 이 대통령 지지율, 5%P 하락해 35%로 역대 최저 [한국갤럽]",
+            "url": "https://www.busan.com/view/busan/view.php?code=2026121110384627500",
+            "outlet": "busan.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:50:00 +0900"
+          },
+          {
+            "title": "李대통령 지지율 35% 취임 후 '최저'…曺탄핵·한준호 여파에 급락(종합...",
+            "url": "https://www.news1.kr/politics/president/6383713",
+            "outlet": "news1.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:43:00 +0900"
+          },
+          {
+            "title": "李대통령 지지율 '취임 후 최저치' 35%로 급락…민주 34%·국힘30%[한국갤...",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449147",
+            "outlet": "news.einfomax.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:38:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "한준호 장관 후보자 인사청문회 논란 및 파장",
+        "summary": "한준호 장관 후보자의 인사청문회 과정에서 드러난 자질 및 도덕성 논란이 대통령 지지율 하락의 한 원인으로 지목되고 있습니다.",
+        "articles": [
+          {
+            "title": "'한준호·조희대 논란'에 李대통령 지지율 35% '취임 후 최저'…민주·국...",
+            "url": "https://www.newspim.com/news/view/20261211000382",
+            "outlet": "newspim.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:40:00 +0900"
+          },
+          {
+            "title": "노영희 \"이 대통령, 행안장관에 한준호 임명할 듯\"",
+            "url": "http://www.joseilbo.com/news/news_read.php?uid=581605&class=32&grp=",
+            "outlet": "joseilbo.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:48:00 +0900"
+          },
+          {
+            "title": "한준호 “제 실력에 나름 자부심” 정면 돌파…靑 관계자 “잘하고 계셔...",
+            "url": "https://www.mk.co.kr/article/12231757",
+            "outlet": "mk.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:44:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "민주당 지지율도 동반 하락 (34%)",
+        "summary": "대통령 지지율 하락과 함께 더불어민주당의 지지율 역시 34%로 정부 출범 후 최저치를 기록했습니다.",
+        "articles": [
+          {
+            "title": "李대통령 지지율 35% 취임 후 '최저'…曺탄핵·한준호 여파에 급락(종합...",
+            "url": "https://www.news1.kr/politics/president/6383713",
+            "outlet": "news1.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:43:00 +0900"
+          },
+          {
+            "title": "[속보]李대통령 지지율 ‘35%’ 취임 후 최저치…민주당도 34%로 최저-갤...",
+            "url": "https://www.munhwa.com/article/11637961?ref=naver",
+            "outlet": "munhwa.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:41:00 +0900"
+          },
+          {
+            "title": "李대통령·민주당 지지율 나란히 최저…한준호 부적합 54%",
+            "url": "https://news.tf.co.kr/read/ptoday/2399925.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:46:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "정년 연장 논의 재점화",
+        "summary": "정년 연장 법안 마련이 지연되는 가운데, 사회 전반적으로 정년 연장에 대한 논의가 다시 활발해지고 있습니다.",
+        "articles": [
+          {
+            "title": "[기자수첩] 정년연장, '그들만의 리그' 경계해야",
+            "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52021",
+            "outlet": "1conomynews.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:24:00 +0900"
+          },
+          {
+            "title": "법정 정년 65세 찬성 70%….일자리 정책은 청년 고용 더 중시",
+            "url": "https://www.donga.com/news/Economy/article/all/20261211/135182675/1",
+            "outlet": "donga.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:48:00 +0900"
+          },
+          {
+            "title": "임금·고용· 노동 제도 대개혁으로 미래 30년 준비해야...",
+            "url": "http://www.breaknews.com/1258991",
+            "outlet": "breaknews.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:48:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "강금실 후보자 인사청문회 및 한반도 비핵화 관련 발언",
+        "summary": "강금실 후보자의 인사청문회에서 한반도 비핵화 목표와 한미 정보협력 강화에 대한 발언이 주목받고 있습니다.",
+        "articles": [
+          {
+            "title": "[속보] 강금실 \"한반도 비핵화, 포기할 수 없는 목표\"",
+            "url": "https://www.fnnews.com/news/202612111045463310",
+            "outlet": "fnnews.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:50:00 +0900"
+          },
+          {
+            "title": "[속보] 강금실 \"한반도 비핵화 포기할 수 없어…한미정보협력 강화\"",
+            "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339079",
+            "outlet": "mediatoday.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:43:00 +0900"
+          },
+          {
+            "title": "국회, 강금실·강유정 후보자 인사청문회 동시 개회…직무역량·도덕성...",
+            "url": "https://news-s.kr/view.html?id=L261211103847a5f3",
+            "outlet": "news-s.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:44:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "서비스산업 육성 및 AI 예산 확대 논의",
+        "summary": "반도체 중심의 성장 한계를 극복하기 위한 서비스산업 육성 방안과 함께, 역대 최대 규모의 AI 예산 확보에 대한 논의가 진행 중입니다.",
+        "articles": [
+          {
+            "title": "반도체 외끌이 성장 한계 뚜렷한데 … '제2의 성장축' 서비스산업 육성...",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150114.html",
+            "outlet": "biz.newdaily.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:52:00 +0900"
+          },
+          {
+            "title": "[전문가 칼럼] 역대 최대AI 예산, 2027년에 해내야 할 일",
+            "url": "https://www.ajunews.com/view/20261207103154845",
+            "outlet": "ajunews.com",
+            "publishedAt": "Fri, 11 Dec 2026 10:52:00 +0900"
+          },
+          {
+            "title": "이 대통령, 체코 부총리와 '두코바니 원전 차질 없는 이행' 논의",
+            "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124182",
+            "outlet": "news.bbsi.co.kr",
+            "publishedAt": "Fri, 11 Dec 2026 10:52:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
