@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T01:50:11.572Z",
+  "title": "2026년 12월 12일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 12일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "대법원장 탄핵안 국회 통과 및 여야 대립 심화",
+        "summary": "헌정사상 초유의 대법원장 탄핵안이 국회를 통과하며 여야 간의 정치적 갈등이 고조되고 있으며, 외교부 장관 후보자 인사청문회 보고서 채택도 무산되는 등 국정 운영에 차질이 예상됩니다.",
+        "articles": [
+          {
+            "title": "[주간브리핑] 헌정사 첫 대법원장 탄핵안 국회 통과…美 금리 인상·물가...",
+            "url": "http://www.srtimes.kr/news/articleView.html?idxno=220111",
+            "outlet": "srtimes.kr",
+            "publishedAt": "Sat, 12 Dec 2026 08:50:00 +0900"
+          },
+          {
+            "title": "국민의힘, 대법원장 탄핵에 장외투쟁… 외교 장관 임명 차질",
+            "url": "https://www.newspim.com/news/view/20261212000033",
+            "outlet": "newspim.com",
+            "publishedAt": "Sat, 12 Dec 2026 10:03:00 +0900"
+          },
+          {
+            "title": "국힘, 헌재 앞 의총 시작으로 장외투쟁…청문회 빼고 국회 '올스톱'",
+            "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906414",
+            "outlet": "newsworks.co.kr",
+            "publishedAt": "Sat, 12 Dec 2026 08:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "이재명 정부의 안보 정책 및 외교 현안",
+        "summary": "이재명 정부의 안보 정책 기조와 북한 핵 위협 대응, 전작권 전환 논의 등 외교·안보 현안에 대한 정치권의 비판과 논쟁이 이어지고 있습니다.",
+        "articles": [
+          {
+            "title": "\"李, 북핵 위협 최고조인데 안보 해체…전작권 가져오려다 연합사 잃어...",
+            "url": "https://www.sisajournal.com/news/articleView.html?idxno=397205",
+            "outlet": "sisajournal.com",
+            "publishedAt": "Sat, 12 Dec 2026 10:00:00 +0900"
+          },
+          {
+            "title": "美 국방부 인태 차관보 비공개 방한… 전작권 전환 논의 주목",
+            "url": "https://www.hankookilbo.com/news/article/A2026121210250001266?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Sat, 12 Dec 2026 10:48:00 +0900"
+          },
+          {
+            "title": "6m 금박 트럼프 동상 아래 집합…이재명 대통령 참석 美 G20 '호화·사익...",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+            "outlet": "edaily.co.kr",
+            "publishedAt": "Sat, 12 Dec 2026 10:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "기후 변화 대응 및 에너지 정책",
+        "summary": "기후 위기 심화와 에너지 전환에 대한 논의가 활발하며, 관련 정책 및 기술 개발 동향이 주목받고 있습니다.",
+        "articles": [
+          {
+            "title": "[ 기후 ·멸종 콕콕] \"한국, 수십 년간 화석연료에 묶일 것\"",
+            "url": "https://www.newspenguin.com/news/articleView.html?idxno=22568",
+            "outlet": "newspenguin.com",
+            "publishedAt": "Sat, 12 Dec 2026 09:00:00 +0900"
+          },
+          {
+            "title": "예측보다 빨리 온 '2도 상승'…대설에 쏟아진 폭우[ 기후 로운 경제생활]",
+            "url": "https://www.nocutnews.co.kr/news/6620699?utm_source=naver&utm_medium=article&utm_campaign=20261212090835",
+            "outlet": "nocutnews.co.kr",
+            "publishedAt": "Sat, 12 Dec 2026 09:09:00 +0900"
+          },
+          {
+            "title": "[세종만사]수능 응원에 서버 멈춘 기후 부 '온라인 숲' 한 달 새 10만명 방...",
+            "url": "https://www.etnews.com/20261211000325",
+            "outlet": "etnews.com",
+            "publishedAt": "Sat, 12 Dec 2026 10:13:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "국회의원 지역구 예산 확보 활동",
+        "summary": "국회의원들이 지역구 현안 해결 및 재난 안전 관리를 위한 특별교부세 확보에 나서고 있으며, 관련 성과가 보도되고 있습니다.",
+        "articles": [
+          {
+            "title": "이상식 국회의원, 처인구 특교세 30억 확보",
+            "url": "http://www.breaknews.com/1259271",
+            "outlet": "breaknews.com",
+            "publishedAt": "Sat, 12 Dec 2026 07:58:00 +0900"
+          },
+          {
+            "title": "이광재 국회의원, 행안부 특별교부세 35억 원 확보…'감일 피크닉파크'...",
+            "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339189",
+            "outlet": "incheonilbo.com",
+            "publishedAt": "Sat, 12 Dec 2026 09:22:00 +0900"
+          },
+          {
+            "title": "김성범 의원 \"서귀포 현안해결 특별교부세 20억 원 확보\"",
+            "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603727",
+            "outlet": "headlinejeju.co.kr",
+            "publishedAt": "Sat, 12 Dec 2026 09:50:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "기술 유출 및 사이버 보안 이슈",
+        "summary": "국가 경제 및 기술 안보에 영향을 미치는 산업 기술 유출 범죄에 대한 엄정 대응과 사이버 보안 강화의 필요성이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[법정24] 900억원 들여 국산화한 반도체 이송기술 유출 혐의…대형로펌...",
+            "url": "https://www.cfnews.kr/news/article.html?no=114219",
+            "outlet": "cfnews.kr",
+            "publishedAt": "Sat, 12 Dec 2026 10:38:00 +0900"
+          },
+          {
+            "title": "[ 기후 ·멸종 콕콕] \"한국, 수십 년간 화석연료에 묶일 것\"",
+            "url": "https://www.newspenguin.com/news/articleView.html?idxno=22568",
+            "outlet": "newspenguin.com",
+            "publishedAt": "Sat, 12 Dec 2026 09:00:00 +0900"
+          },
+          {
+            "title": "[ 기후 ·멸종 콕콕] \"한국, 수십 년간 화석연료에 묶일 것\"",
+            "url": "https://www.newspenguin.com/news/articleView.html?idxno=22568",
+            "outlet": "newspenguin.com",
+            "publishedAt": "Sat, 12 Dec 2026 09:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "교육 정책 및 입시 제도 변화",
+        "summary": "수능 및 대학별 고사에서의 스마트기기 부정행위 제재 강화와 교육 정책 전반에 대한 논의가 이루어지고 있습니다.",
+        "articles": [
+          {
+            "title": "수능·대학별고사 스마트기기 부정행위 '10년 퇴출'…2027학년도부터 명...",
+            "url": "https://www.domin.co.kr/news/articleView.html?idxno=1578622",
+            "outlet": "domin.co.kr",
+            "publishedAt": "Sat, 12 Dec 2026 10:44:00 +0900"
+          },
+          {
+            "title": "[스틸컷] 한성숙 총리 \"과거 수능 부정행위도 계속 조사하라\"[전문]",
+            "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7572",
+            "outlet": "dailybrief.co.kr",
+            "publishedAt": "Sat, 12 Dec 2026 10:34:00 +0900"
+          },
+          {
+            "title": "대구 달성군, 2026 하반기 적극행정 우수사례 5건 선정",
+            "url": "https://biz.heraldcorp.com/article/10967417?ref=naver",
+            "outlet": "biz.heraldcorp.com",
+            "publishedAt": "Sat, 12 Dec 2026 10:27:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
