@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T00:27:30.925Z",
+  "title": "2026년 12월 13일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 13일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "대법원장 탄핵심판 및 고교 시국선언 논란",
+        "summary": "헌법재판소의 대법원장 탄핵심판 절차 개시와 고교 시국선언에 대한 교육 당국의 조사 움직임이 정치적 논쟁을 촉발하고 있습니다.",
+        "articles": [
+          {
+            "title": "[오늘의 신문·주말판] 대법원장 탄핵 대학가 시국선언 확산·G20 정상회...",
+            "url": "http://kor.theasian.asia/archives/425073",
+            "outlet": "kor.theasian.asia",
+            "publishedAt": "Sun, 13 Dec 2026 07:44:00 +0900"
+          },
+          {
+            "title": "고교 시국선언문 조사에 한동훈 \"오빠독약로비 제보자 색출하듯 글 쓴 ...",
+            "url": "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261213501&PRO_CODE=99",
+            "outlet": "cjb.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 09:18:00 +0900"
+          },
+          {
+            "title": "교육당국 고교 시국선언 경위 조사에…한동훈 \"제정신이냐\"",
+            "url": "https://www.hankyung.com/article/2026121362217",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sun, 13 Dec 2026 09:20:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "G20 정상회의 및 외교·안보 현안",
+        "summary": "마이애미에서 열리는 G20 정상회의를 앞두고 정상 간 만남과 경제·안보 협력 논의가 주목받고 있으며, 외교·안보 라인 재편도 진행 중입니다.",
+        "articles": [
+          {
+            "title": "15일 마이애미에서 트럼프·시진핑 만찬…올해 마지막 만남",
+            "url": "https://www.segye.com/newsView/20261213502118?OutUrl=naver",
+            "outlet": "segye.com",
+            "publishedAt": "Sun, 13 Dec 2026 08:19:00 +0900"
+          },
+          {
+            "title": "이재명 대통령, 美 G20 참석차 출국…한미 경제· 안보 협력 논의 주목",
+            "url": "https://www.ziksir.com/news/articleView.html?idxno=156761",
+            "outlet": "ziksir.com",
+            "publishedAt": "Sun, 13 Dec 2026 09:00:00 +0900"
+          },
+          {
+            "title": "외교 안보라인 재편 막바지…한미 고위 접촉 '활발'",
+            "url": "http://www.yonhapnewstv.co.kr/news/MYH20261213090709PHS",
+            "outlet": "yonhapnewstv.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 09:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "민생 법안 처리 지연 및 국회 입법 난항",
+        "summary": "배달앱 수수료법, 서비스산업법 등 민생과 직결된 법안들이 국회 문턱을 넘지 못하고 연내 처리가 무산될 위기에 놓였습니다.",
+        "articles": [
+          {
+            "title": "민생 갈등 커지는데 국회는 뒷짐⋯배달앱 수수료법 연내 무산",
+            "url": "https://www.etoday.co.kr/news/view/2660087",
+            "outlet": "etoday.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 08:14:00 +0900"
+          },
+          {
+            "title": "15년 표류 서비스산업법…연내 처리 사실상 무산 수순",
+            "url": "https://www.sidae.com/article/2026121118253454764",
+            "outlet": "sidae.com",
+            "publishedAt": "Sun, 13 Dec 2026 08:00:00 +0900"
+          },
+          {
+            "title": "청년 취업난 깊어지는데…공공기관 의무고용 일몰 위기",
+            "url": "https://www.sidae.com/article/2026121117483463052",
+            "outlet": "sidae.com",
+            "publishedAt": "Sun, 13 Dec 2026 08:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "자산 격차 심화와 주거 문제",
+        "summary": "상위 계층의 자산이 증가하는 가운데 하위 계층의 부동산 자산은 제자리걸음이며, 정부는 주거 지원 확대에 예산을 집중할 계획입니다.",
+        "articles": [
+          {
+            "title": "상위 20% 평균 순자산 \"16억 돌파\"…하위 40% 부동산은 '제자리'",
+            "url": "https://www.youthdaily.co.kr/news/article.html?no=231151",
+            "outlet": "youthdaily.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 08:58:00 +0900"
+          },
+          {
+            "title": "국토부 내년 예산 절반 가까이 ‘집’에 쏟는다",
+            "url": "https://magazine.hankyung.com/business/article/202612136183b",
+            "outlet": "magazine.hankyung.com",
+            "publishedAt": "Sun, 13 Dec 2026 08:46:00 +0900"
+          },
+          {
+            "title": "이혜원 경기도의원, 국민의힘 행정사무감사 우수의원 표창",
+            "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725396",
+            "outlet": "newstown.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 08:54:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "AI 기술 발전과 고용 및 사회적 영향",
+        "summary": "AI 기술의 급속한 발전이 중국 등에서 일자리 위협 요인으로 부상하고 있으며, 국내에서도 AI 전환 시급성에 대한 지적이 나오고 있습니다.",
+        "articles": [
+          {
+            "title": "중국 노동자 7천만명, 'AI 때문에 일자리 위협'",
+            "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173990",
+            "outlet": "choicenews.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 09:18:00 +0900"
+          },
+          {
+            "title": "AI 전환 시급한데…국회는 노조 눈치에 법개정 모르쇠",
+            "url": "https://www.dt.co.kr/article/12100263?ref=naver",
+            "outlet": "dt.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 06:54:00 +0900"
+          },
+          {
+            "title": "AI는 3시간 만에 해킹...5개월 뒤에야 파악하는 '뒤처진 방패'",
+            "url": "https://www.newsverse.kr/news/articleView.html?idxno=12236",
+            "outlet": "newsverse.kr",
+            "publishedAt": "Sun, 13 Dec 2026 09:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "결혼 및 출산 관련 사회 인식 변화",
+        "summary": "서울 남녀의 결혼에 대한 인식 차이가 드러나고 있으며, 이는 사회적 불안 요인과도 연관되어 있습니다.",
+        "articles": [
+          {
+            "title": "“결혼, 꼭 해야 하나요?”…서울 남녀, 결혼 두고 동상이몽",
+            "url": "https://www.mk.co.kr/article/12232752",
+            "outlet": "mk.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 08:26:00 +0900"
+          },
+          {
+            "title": "[N2 기자의시선 ②•끝] 한준호 청문회 15시간…정치적 비유보다 무거운...",
+            "url": "https://www.news2day.co.kr/article/20261213500036",
+            "outlet": "news2day.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 08:30:00 +0900"
+          },
+          {
+            "title": "[자산관리와 절세] 맞벌이 부부의 연말정산, 각자 준비하면 손해?",
+            "url": "https://theviewers.co.kr/View.aspx?No=4355747",
+            "outlet": "theviewers.co.kr",
+            "publishedAt": "Sun, 13 Dec 2026 09:10:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
