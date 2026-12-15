@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:33:12.574Z",
+  "title": "2026년 12월 15일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "정부",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "정부, 환경정책 ‘탈탄소·에너지 대전환’ 중심 재편…녹색산업 키운다",
+            "url": "https://www.metroseoul.co.kr/article/20261215500606",
+            "outlet": "metroseoul.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:24:00 +0900"
+          },
+          {
+            "title": "주택공급 법안 65% 국회서 발 묶여…핵심 ‘용적률 완화’ 반영률은 13%...",
+            "url": "https://www.g-enews.com/view.php?ud=202612151408058195d6c92cbcc5_1",
+            "outlet": "g-enews.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:14:00 +0900"
+          },
+          {
+            "title": "집 더 짓겠다는데…주택공급 법안 3건 중 2건 국회 '제자리'",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=03129126645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+            "outlet": "edaily.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 13:46:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "예타 면제 법안 만 105건",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "예타 면제 법안 만 105건…B/C 0.24 사업도 '균형발전' 앞세워 검증 우회",
+            "url": "https://view.asiae.co.kr/article/2026121509105628488",
+            "outlet": "view.asiae.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 13:55:00 +0900"
+          },
+          {
+            "title": "정부, 2040년 온실가스 최대 80% 감축…환경정책 ‘공론화’ 확대",
+            "url": "https://www.khan.co.kr/article/202612151429001",
+            "outlet": "khan.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:29:00 +0900"
+          },
+          {
+            "title": "신정훈 국회의원, 나주·화순 하반기 특교세 47억 원 확보",
+            "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/15/2026121550063.html",
+            "outlet": "gj.newdaily.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:28:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "박해철 국회의원",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "박해철 국회의원, 필수 생활기반시설 공급보장 3법 대표발의",
+            "url": "https://www.kmaeil.com/news/articleView.html?idxno=662276",
+            "outlet": "kmaeil.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:26:00 +0900"
+          },
+          {
+            "title": "부산시교육청, 중3·고3 4,595명에 ‘실전 경제·금융 특강’… 전세사기...",
+            "url": "https://www.geconomy.co.kr/news/article.html?no=326947",
+            "outlet": "geconomy.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:26:00 +0900"
+          },
+          {
+            "title": "아동·청소년·청년 정책 연계 강화 필요",
+            "url": "https://www.hangyo.com/news/article.html?no=110428",
+            "outlet": "hangyo.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:24:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "민경선 고양시장",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "민경선 고양시장, 글로벌 AI 허브 유치 총력…시민 서명 10만명 돌파",
+            "url": "https://news.ifm.kr/news/articleView.html?idxno=487350",
+            "outlet": "news.ifm.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:22:00 +0900"
+          },
+          {
+            "title": "'이재명 재판 재개법' 발의됐다 … 김은혜 \"대통령도 법의 예외일 수 없...",
+            "url": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550235.html",
+            "outlet": "newdaily.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:26:00 +0900"
+          },
+          {
+            "title": "여야 대치로 연말 정국 험로",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782589",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:24:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "나랏돈 보따리 두둑한 충북도",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "'나랏돈 보따리' 두둑한 충북도, 특별교부세 270억원 역대 최대",
+            "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/15/2026121550178.html",
+            "outlet": "cc.newdaily.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:24:00 +0900"
+          },
+          {
+            "title": "고양특례시, 시민과 함께 기후 위기 해법 찾는다···23일 탄소중립 토크...",
+            "url": "https://www.kmaeil.com/news/articleView.html?idxno=662270",
+            "outlet": "kmaeil.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:24:00 +0900"
+          },
+          {
+            "title": "\"공무원은 도덕성 따지면서 장관은…\" 공무원노조도 '우려'",
+            "url": "https://www.hankyung.com/article/202612151053i",
+            "outlet": "hankyung.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:23:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "정부",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[속보]정부, 호남 반도체 국가산단 250만 평→438만 평 확정…메가프로...",
+            "url": "https://www.namdonews.com/news/articleView.html?idxno=932364",
+            "outlet": "namdonews.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:22:00 +0900"
+          },
+          {
+            "title": "‘KBS 첫 여성 보도국장’ 송현정, 인피니트 김성규 사촌 누나였다",
+            "url": "https://isplus.com/article/view/isp202612150090",
+            "outlet": "isplus.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:22:00 +0900"
+          },
+          {
+            "title": "민주 \"국힘, 장외정치 중단하고 민생국회로 돌아와야\"",
+            "url": "https://www.ytn.co.kr/_ln/0101_202612151418344845",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:18:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "주택공급 법안 107건 입법 미반영",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "주택공급 법안 107건 입법 미반영…\"정비사업 병목부터 풀어야\"",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449676",
+            "outlet": "news.einfomax.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 14:18:00 +0900"
+          },
+          {
+            "title": "민주노총이 전작권 환수 외친 이유…\"美무기 비용, 노동자 임금·복지에...",
+            "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590149.html",
+            "outlet": "news.tvchosun.com",
+            "publishedAt": "Tue, 15 Dec 2026 14:17:00 +0900"
+          },
+          {
+            "title": "민주당 ‘국민 배당’ 이어 ‘국민 지갑 수호’…탄핵·한준호 후폭풍에...",
+            "url": "https://www.mk.co.kr/article/12234584",
+            "outlet": "mk.co.kr",
+            "publishedAt": "Tue, 15 Dec 2026 13:59:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
