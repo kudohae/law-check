@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T19:05:29.162Z",
+  "title": "2026년 12월 17일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "소병훈 의원",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "소병훈 의원, 한국보건산업진흥원법 개정안 대표발의",
+            "url": "https://www.medigatenews.com/news/26853302",
+            "outlet": "medigatenews.com",
+            "publishedAt": "Thu, 17 Dec 2026 03:39:00 +0900"
+          },
+          {
+            "title": "전남광주통합특별시의회... 시민안전·인재육성·여순사건 해결 앞장",
+            "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520225",
+            "outlet": "newsworker.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:50:00 +0900"
+          },
+          {
+            "title": "한준호 행안부 장관, 평창 찾아 겨울철 재난 안전 실태 점검",
+            "url": "https://www.kado.net/news/articleView.html?idxno=2092052",
+            "outlet": "kado.net",
+            "publishedAt": "Thu, 17 Dec 2026 00:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "개혁 앞세운 사익 정치 멈춰야",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[스카이 View] 개혁 앞세운 사익 정치 멈춰야",
+            "url": "https://m.skyedaily.com/news_view.html?ID=316276",
+            "outlet": "m.skyedaily.com",
+            "publishedAt": "Thu, 17 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "李대통령, G20서 시진핑과 한달 만에 대좌…19일엔 한미 정상회담도 성...",
+            "url": "https://www.news1.kr/politics/president/6388745",
+            "outlet": "news1.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "“판매세 올리지 말고 백만장자 세금 더 물려야”",
+            "url": "https://www.koreatimes.com/article/11635627?utm_source=naver",
+            "outlet": "koreatimes.com",
+            "publishedAt": "Thu, 17 Dec 2026 01:06:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "이 대통령",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
+            "url": "https://www.ytn.co.kr/_ln/0101_202612170020066407",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:20:00 +0900"
+          },
+          {
+            "title": "고종안 원주미래산업진흥원장 내일 취임",
+            "url": "https://www.kado.net/news/articleView.html?idxno=2092038",
+            "outlet": "kado.net",
+            "publishedAt": "Thu, 17 Dec 2026 00:07:00 +0900"
+          },
+          {
+            "title": "미 국방수권법 연내처리 불투명…주한미군·전작권조항 파장 주목",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896732&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 03:50:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "미국 국방수권법 연내처리 불투명",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "미국 국방수권법 연내처리 불투명…주한미군·전작권조항 파장 주목",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740973&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 03:47:00 +0900"
+          },
+          {
+            "title": "ER PICKS 주요 경제 일정 : 2026년 12월 17일(목)~12월 23일(수)",
+            "url": "https://www.econovill.com/news/articleView.html?idxno=761172",
+            "outlet": "econovill.com",
+            "publishedAt": "Thu, 17 Dec 2026 02:48:00 +0900"
+          },
+          {
+            "title": "美국방수권법 연내처리 불투명…주한미군·전작권조항 파장 주목",
+            "url": "https://www.yna.co.kr/view/AKR20261217002700071?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 02:26:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "못 찾은 성인 실종자 63%가 남성",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[단독] 못 찾은 성인 실종자 63%가 남성…20대는 여자가 더 많아",
+            "url": "https://news.tf.co.kr/read/ptoday/2402065.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "자녀 구글 검색에 AI 답변 못 뜨게 한다…학교·학부모 차단 허용",
+            "url": "https://www.radiokorea.com/news/article.php?uid=512759",
+            "outlet": "radiokorea.com",
+            "publishedAt": "Thu, 17 Dec 2026 03:26:00 +0900"
+          },
+          {
+            "title": "[전남광주 청년정책 헛돈다] (5·끝) 청년이 원하는 청년정책",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=675190",
+            "outlet": "gjdream.com",
+            "publishedAt": "Thu, 17 Dec 2026 00:20:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "추미애 지사 생명 가볍게 여기지 말고 무사히 돌아오...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "추미애 지사 \"생명 가볍게 여기지 말고 무사히 돌아오시라\"…신임 소방...",
+            "url": "https://www.eroun.net/news/articleView.html?idxno=99345",
+            "outlet": "eroun.net",
+            "publishedAt": "Thu, 17 Dec 2026 00:20:00 +0900"
+          },
+          {
+            "title": "[사설] 노동장관도 정년 연장 부작용 인정…대책은 나랏돈 땜질인가",
+            "url": "https://www.sedaily.com/article/20127613?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Thu, 17 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "송기헌 과방위원장, 원주 ‘AI 특화 시범도시’ 유치 이어 후속 작업 속...",
+            "url": "https://www.kwnews.co.kr/article/20261216501779",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "수사권력과 염치",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[중앙시평] 수사권력과 염치",
+            "url": "https://www.joongang.co.kr/article/25488294",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:23:00 +0900"
+          },
+          {
+            "title": "[시론] 국정원장의 무게",
+            "url": "https://www.joongang.co.kr/article/25488292",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Thu, 17 Dec 2026 00:18:00 +0900"
+          },
+          {
+            "title": "[전남광주 청년정책 헛돈다] 의견 들었는데, 정책은 어떻게?",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=675188",
+            "outlet": "gjdream.com",
+            "publishedAt": "Thu, 17 Dec 2026 00:16:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
