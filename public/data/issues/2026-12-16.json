@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T03:53:30.038Z",
+  "title": "2026년 12월 16일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "미래 의료 의료 혁신 2045 정책 토론회서 인사말...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "미래 의료 의료 혁신 2045 정책 토론회서 인사말 하는 정은경 장관",
+            "url": "https://www.news1.kr/photos/8266263",
+            "outlet": "news1.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:44:00 +0900"
+          },
+          {
+            "title": "李대통령, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
+            "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906934",
+            "outlet": "newsworks.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:22:00 +0900"
+          },
+          {
+            "title": "李대통령, 임웅순 청문보고서 오늘까지 재송부 요청…강금실·홍익표는...",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449879",
+            "outlet": "news.einfomax.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "국민과 함께 만드는 미래 의료 의료 혁신 2045...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "'국민과 함께 만드는 미래 의료 ' 의료 혁신 2045 정책 토론회",
+            "url": "https://www.newspim.com/news/view/20261216000652",
+            "outlet": "newspim.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:51:00 +0900"
+          },
+          {
+            "title": "여당 ‘국민지갑 수호 TF’ 카드에 반격… 박수영 “소득세 물가연동제...",
+            "url": "https://www.seoul.co.kr/news/politics/2026/12/16/20261216500104?wlog_tag3=naver",
+            "outlet": "seoul.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 11:43:00 +0900"
+          },
+          {
+            "title": "野박수영, 소득세 물가연동제 도입 촉구…\"실질 법안 으로 가처분소득 증...",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449868",
+            "outlet": "news.einfomax.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 11:40:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "디스커버리뉴스 선정 경기도 광주시 10대 뉴스",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[2026 송년기획] 디스커버리뉴스 선정 경기도 광주시 10대 뉴스",
+            "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109949",
+            "outlet": "discoverynews.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:30:00 +0900"
+          },
+          {
+            "title": "[속보]李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청… 외교 ...",
+            "url": "https://www.ikbc.co.kr/article/view/kbc202612160040",
+            "outlet": "ikbc.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:27:00 +0900"
+          },
+          {
+            "title": "장동혁, 전력수급계획 지연에 \"李, 국민의 삶에 관심이 없다\" [TF사진관...",
+            "url": "https://news.tf.co.kr/read/photomovie/2401760.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:26:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "한병도 국힘",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "한병도 \"국힘, 당장 국회 정상화와 민생 법안 처리에 협조해야\"",
+            "url": "https://www.goodkyung.com/news/articleView.html?idxno=294539",
+            "outlet": "goodkyung.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:14:00 +0900"
+          },
+          {
+            "title": "'도랄 선언문'에 韓 포용성장 담겨…李 저성장 해법은 '메가프로젝트'",
+            "url": "https://www.etnews.com/20261216000194",
+            "outlet": "etnews.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:06:00 +0900"
+          },
+          {
+            "title": "李 대통령, 임웅순·강금실·홍익표 청문보고서 송부 요청",
+            "url": "https://www.kmib.co.kr/article/20261216500482",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "정은경 장관",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "정은경 장관, 의료 혁신 2045 정책 토론회",
+            "url": "https://www.newspim.com/news/view/20261216000653",
+            "outlet": "newspim.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:51:00 +0900"
+          },
+          {
+            "title": "의료 혁신 2045 정책 토론회, 인사말 하는 정은경 장관",
+            "url": "https://www.newspim.com/news/view/20261216000648",
+            "outlet": "newspim.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:50:00 +0900"
+          },
+          {
+            "title": "진보당 전남광주시당, 겨울장마 피해 특별재난지역 선포 '촉구'",
+            "url": "https://www.pressian.com/pages/articles/2026121611480254584?utm_source=naver&utm_medium=search",
+            "outlet": "pressian.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:46:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "이재명-트럼프 대통령 19일 한미정상회담 경제- 안...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "이재명-트럼프 대통령 19일 한미정상회담 \"경제- 안보 중점 논의 예정\"",
+            "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75058",
+            "outlet": "babytimes.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:38:00 +0900"
+          },
+          {
+            "title": "\"월급 숫자만 커졌을 뿐\"…'소리 없는 증세' 막자는 野의원의 제안",
+            "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160065&t=NN",
+            "outlet": "wowtv.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:26:00 +0900"
+          },
+          {
+            "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+            "url": "https://www.dkilbo.com/news/articleView.html?idxno=564680",
+            "outlet": "dkilbo.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:26:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "李대통령",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
+            "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894877",
+            "outlet": "hansbiz.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:22:00 +0900"
+          },
+          {
+            "title": "李 대통령, 임웅순 등 장관 후보자 3명 인사청문회 재송부 요청",
+            "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322231",
+            "outlet": "wolyo.co.kr",
+            "publishedAt": "Wed, 16 Dec 2026 12:22:00 +0900"
+          },
+          {
+            "title": "이 대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
+            "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10000988_36967.html",
+            "outlet": "imnews.imbc.com",
+            "publishedAt": "Wed, 16 Dec 2026 12:20:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
