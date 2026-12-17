@@ -1,0 +1,175 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T15:18:42.274Z",
+  "title": "2026년 12월 18일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 18일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "조희대 대법원장 탄핵심판 절차 개시 및 정치권 공방",
+        "summary": "헌법재판소가 조희대 대법원장 탄핵심판 절차를 시작하며 정치권의 찬반 공방이 가열되고 있습니다. 대학가에서도 관련 논쟁이 확산되고 있습니다.",
+        "articles": [
+          {
+            "title": "헌재, 조희대 탄핵심판 위한 절차 시작",
+            "url": "https://ksilbo.co.kr/news/articleView.html?idxno=1075538",
+            "outlet": "경남일보"
+          },
+          {
+            "title": "조희대 탄핵 반대한 민주당원 출신 50대, 국회 앞 차량 화재 일주일 만...",
+            "url": "https://weekly.chosun.com/news/articleView.html?idxno=60825",
+            "outlet": "weekly.chosun.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:17:00 +0900"
+          },
+          {
+            "title": "대구·경북 대학가로 확산하는 조희대 대법원장 탄핵 반대 목소리",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295354&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+            "outlet": "ohmynews.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:11:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "한국은행 지방 이전 논란과 독립성 문제",
+        "summary": "한국은행의 지방 이전 추진을 두고 정부와 한국은행 간 갈등이 심화되고 있으며, 중앙은행의 독립성 훼손 우려가 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[금융 직썰] 한은마저 세종으로?…'금융 허브 서울' 흔드는 지방 이전 갈...",
+            "url": "https://www.ziksir.com/news/articleView.html?idxno=157379",
+            "outlet": "ziksir.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[사설] 한국은행 지방 이전, 독립성 논란 비화 과하다",
+            "url": "https://www.hankookilbo.com/news/article/A2026121715080004115?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "[사설] 국가위상 추락시키는 군사작전式 한은 이전",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007377",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "원전 증설 공론화 결과와 정부의 정책 결정",
+        "summary": "원전 공론화위원회가 원전 증설을 권고했으나, 그 결과의 타당성과 정부의 정책 결정 과정에 대한 논의가 이어지고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 석 달 공론화 결론도 ‘원전 증설’…정부, 더 미룰 명분 없다",
+            "url": "https://www.sedaily.com/article/20128185?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "원전 늘려도 되고 줄여도 된다? 공론화위 ‘맹탕 권고’",
+            "url": "https://www.joongang.co.kr/article/25488647",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[사설] 정부 졸속 이전 추진에 ‘反독재 투쟁’으로 맞선 한은",
+            "url": "https://www.chosun.com/opinion/editorial/2026/12/18/QTEV67AMCBBS7ILBISBB5LR6EY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "AI 기술 발전과 사회적 영향",
+        "summary": "AI 기술의 발전이 야근 증가 등 노동 환경 변화와 사회 전반에 미치는 영향에 대한 논의가 진행 중입니다.",
+        "articles": [
+          {
+            "title": "[데일리Talk] 빨라진 AI, 늘어난 야근",
+            "url": "https://m.skyedaily.com/news_view.html?ID=316345",
+            "outlet": "m.skyedaily.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "체이널리시스 \"2026년 암호화폐 도난액 100억 달러 돌파…역대 최대\"",
+            "url": "https://www.tokenpost.kr/news/blockchain/457063",
+            "outlet": "tokenpost.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "[경상시론]AI 시대, 대한민국의 미래는 사람에게 있다",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075542",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "부동산 시장 안정화 대책 및 주거 문제",
+        "summary": "정부의 추가 주거 안정 대책 발표를 앞두고, 집값 안정화와 임대차 시장 진정, 지역별 수급 여건을 반영한 정책 마련의 필요성이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[안중열 직썰] 반쪽짜리 집값 안정, 토허제 손질이 해법이다",
+            "url": "https://www.ziksir.com/news/articleView.html?idxno=157061",
+            "outlet": "ziksir.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "“공영주차장 위에 청년주택”… 부산, 도심 공간 활용법 바꾼다",
+            "url": "https://www.kmib.co.kr/article/20261217502165",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[사설] 판사들 떠나는데 ‘당 분위기 일신' 위한 탄핵이라니",
+            "url": "https://www.hankookilbo.com/news/article/A2026121110250001097?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "지역 소멸 위기 및 지방 균형 발전 과제",
+        "summary": "강원도 등 일부 지역의 소멸 위기 심각성이 대두되며, 의료, 교육, 교통 등 필수 인프라 유지와 국가적 차원의 지원 필요성이 강조되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 18개 시·군 중 15곳이 소멸 위기라는 강원도",
+            "url": "https://www.kwnews.co.kr/article/20261217501892",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[The초점] 강원의 교통망 대전환, 국토공간의 대전환으로",
+            "url": "https://www.kwnews.co.kr/article/20261217500173",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Fri, 18 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "[위클리오늘] 박경원 남양주시의원 \"허위자료로 예산안 통과시키려 했나...",
+            "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806031",
+            "outlet": "weeklytoday.com",
+            "publishedAt": "Fri, 18 Dec 2026 00:16:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
