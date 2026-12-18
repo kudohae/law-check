@@ -1,0 +1,151 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T15:15:16.265Z",
+  "title": "2026년 12월 19일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 19일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "대학가 '조희대 탄핵 규탄' 움직임 확산",
+        "summary": "고려대 학생총회를 시작으로 대학가에서 조희대 탄핵 규탄 움직임이 확산되며 정치권의 반응을 촉구하고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 어른들을 부끄럽게 만든 고려대 학생총회",
+            "url": "https://www.chosun.com/opinion/editorial/2026/12/19/LGC6OUTLCRFN7JD3BOCVH6UNPA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:11:00 +0900"
+          },
+          {
+            "title": "불붙은 대학가 '조희대 탄핵 규탄'…계엄 2년 만에 다시 광장으로",
+            "url": "https://news.tf.co.kr/read/life/2403153.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "간식으로 민주주의 매수? 민주당 청년 정치 인들, ‘조희대 탄핵 규탄’ ...",
+            "url": "https://weekly.khan.co.kr/article/202612190012001",
+            "outlet": "weekly.khan.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:12:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "총선 앞두고 '돈 풀기' 정책 논란 가열",
+        "summary": "국민 배당, 제2 무상급식 등 총선 승리를 위한 재정 지출 확대 정책에 대한 비판과 우려가 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] ‘국민 배당’ 이어 ‘제2 무상급식’까지…총선용 돈풀기 도 넘...",
+            "url": "https://www.sedaily.com/article/20128660?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "“이름만 바뀐 돈 풀기”…김남국, 민주당 ‘국민배당’ 추진에 쓴소리",
+            "url": "http://www.joseilbo.com/news/news_read.php?uid=582193&class=32&grp=",
+            "outlet": "joseilbo.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[주간政談<하>] \"연말 휴가? 더 바빠져\"…시민 파고드는 국힘",
+            "url": "https://news.tf.co.kr/read/ptoday/2403127.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "이명박 전 대통령, 대여 투쟁 주문하며 정치권 행보 재개",
+        "summary": "이명박 전 대통령이 옛 친이계 인사들과 만나 현 정부에 대한 대여 투쟁을 주문하며 정치적 영향력을 행사하려는 움직임을 보이고 있습니다.",
+        "articles": [
+          {
+            "title": "MB, 옛 친이계 인사들 만나 대여투쟁 주문…\"李정부 맞서 싸울 때\"",
+            "url": "https://www.newspim.com/news/view/20261219000001",
+            "outlet": "newspim.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[공존칼럼] ‘용사’를 부른 전직 대통령의 만찬…갈등의 정국 속 원로...",
+            "url": "https://news-s.kr/view.html?id=L261219000224af67",
+            "outlet": "news-s.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "[주간政談<하>] \"연말 휴가? 더 바빠져\"…시민 파고드는 국힘",
+            "url": "https://news.tf.co.kr/read/ptoday/2403127.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "한미 정상회담, 핵잠수함·조선 협력 등 안보 의제 집중 논의",
+        "summary": "이 대통령과 미국 대통령 간의 정상회담에서 핵추진잠수함 건조, 원자력 연료 농축·재처리 권한 획득 등 안보 관련 협의가 집중적으로 이루어질 전망입니다.",
+        "articles": [
+          {
+            "title": "이 대통령, 오늘 마러라고에서 네 번째 한미 정상회담...핵잠·조선 협력...",
+            "url": "https://www.ytn.co.kr/_ln/0101_202612190008276616",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "[사설] 文 탈원전 이어 李 지방 감면, 좌파 정책에 거덜나는 한전",
+            "url": "https://www.chosun.com/opinion/editorial/2026/12/19/NUEIEBJVSNAHTGX5KL5AWQ7CE4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "양극화 심화, 나토 약화, AI 낙오…유럽 ‘복지 모델’ 힘이 달린다",
+            "url": "https://www.joongang.co.kr/article/25488922",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "대한항공-아시아나 통합, 편익 기대와 독과점 우려 공존",
+        "summary": "대한항공과 아시아나항공의 통합이 공식 출범하면서 항공 산업의 경쟁력 강화 기대와 함께 독과점에 대한 우려가 동시에 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[시사천국] '통합 대한항공' 출범…편익 기대와 독과점 우려 사이",
+            "url": "https://news.cpbc.co.kr/article/1177824?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 00:12:00 +0900"
+          },
+          {
+            "title": "6년 맴돌다 합친 대한항공·아시아나…민낯 드러낸 ‘이동걸式’ 해법[...",
+            "url": "https://biz.heraldcorp.com/article/10974461?ref=naver",
+            "outlet": "biz.heraldcorp.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[사설] 文 탈원전 이어 李 지방 감면, 좌파 정책에 거덜나는 한전",
+            "url": "https://www.chosun.com/opinion/editorial/2026/12/19/NUEIEBJVSNAHTGX5KL5AWQ7CE4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
