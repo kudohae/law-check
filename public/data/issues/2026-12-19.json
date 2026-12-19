@@ -1,7 +1,7 @@
 {
   "serviceName": "시선(時線)",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T15:15:16.265Z",
+  "generatedAt": "2026-12-19T14:30:29.736Z",
   "title": "2026년 12월 19일의 시사 이슈 마인드맵",
   "editorialPolicy": {
     "excludedCategories": [
@@ -19,130 +19,180 @@
   "root": {
     "id": "today",
     "label": "오늘의 주요 시사",
-    "summary": "2026년 12월 19일 주요 시사 이슈를 다룹니다.",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
     "children": [
       {
-        "id": "issue1",
-        "label": "대학가 '조희대 탄핵 규탄' 움직임 확산",
-        "summary": "고려대 학생총회를 시작으로 대학가에서 조희대 탄핵 규탄 움직임이 확산되며 정치권의 반응을 촉구하고 있습니다.",
+        "id": "fallback1",
+        "label": "이 대통령 앞에서 레임덕 거론하자",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
         "articles": [
           {
-            "title": "[사설] 어른들을 부끄럽게 만든 고려대 학생총회",
-            "url": "https://www.chosun.com/opinion/editorial/2026/12/19/LGC6OUTLCRFN7JD3BOCVH6UNPA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-            "outlet": "chosun.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:11:00 +0900"
+            "title": "이 대통령 앞에서 '레임덕' 거론하자…\"아직 인기 많다\"",
+            "url": "https://news.jtbc.co.kr/article/NB12333857?influxDiv=NAVER",
+            "outlet": "news.jtbc.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 18:49:00 +0900"
           },
           {
-            "title": "불붙은 대학가 '조희대 탄핵 규탄'…계엄 2년 만에 다시 광장으로",
-            "url": "https://news.tf.co.kr/read/life/2403153.htm",
-            "outlet": "news.tf.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+            "title": "여야, ‘이재명 대통령-트럼프 네 번째 한미 정상회담’ 평가 엇갈려",
+            "url": "https://www.kgnews.co.kr/news/article.html?no=924419",
+            "outlet": "kgnews.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 22:06:00 +0900"
           },
           {
-            "title": "간식으로 민주주의 매수? 민주당 청년 정치 인들, ‘조희대 탄핵 규탄’ ...",
-            "url": "https://weekly.khan.co.kr/article/202612190012001",
-            "outlet": "weekly.khan.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:12:00 +0900"
+            "title": "[ 법안 돋보기] 배달 오토바이 막는 아파트, 배달비 더 낼 수도···배민·...",
+            "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262530",
+            "outlet": "womaneconomy.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 17:34:00 +0900"
           }
         ]
       },
       {
-        "id": "issue2",
-        "label": "총선 앞두고 '돈 풀기' 정책 논란 가열",
-        "summary": "국민 배당, 제2 무상급식 등 총선 승리를 위한 재정 지출 확대 정책에 대한 비판과 우려가 제기되고 있습니다.",
+        "id": "fallback2",
+        "label": "李대통령",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
         "articles": [
           {
-            "title": "[사설] ‘국민 배당’ 이어 ‘제2 무상급식’까지…총선용 돈풀기 도 넘...",
-            "url": "https://www.sedaily.com/article/20128660?ref=naver",
-            "outlet": "sedaily.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+            "title": "李대통령, '한국은행 지방이전' 공식화… 한은 \"못 간다\" 강력 반발",
+            "url": "https://m.skyedaily.com/news_view.html?ID=316473",
+            "outlet": "m.skyedaily.com",
+            "publishedAt": "Sat, 19 Dec 2026 20:34:00 +0900"
           },
           {
-            "title": "“이름만 바뀐 돈 풀기”…김남국, 민주당 ‘국민배당’ 추진에 쓴소리",
-            "url": "http://www.joseilbo.com/news/news_read.php?uid=582193&class=32&grp=",
-            "outlet": "joseilbo.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+            "title": "한은 지방 이전 갈등 확산...“국가정책 협조해야” vs “공개토론 촉구...",
+            "url": "https://www.m-economynews.com/news/article.html?no=74614",
+            "outlet": "m-economynews.com",
+            "publishedAt": "Sat, 19 Dec 2026 20:32:00 +0900"
           },
           {
-            "title": "[주간政談<하>] \"연말 휴가? 더 바빠져\"…시민 파고드는 국힘",
-            "url": "https://news.tf.co.kr/read/ptoday/2403127.htm",
-            "outlet": "news.tf.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+            "title": "佛의회, 진통끝에 내년 예산안 통과…정부불신임안 4건 부결",
+            "url": "https://www.newsis.com/view/NISX20261219_0003915897",
+            "outlet": "newsis.com",
+            "publishedAt": "Sat, 19 Dec 2026 15:32:00 +0900"
           }
         ]
       },
       {
-        "id": "issue3",
-        "label": "이명박 전 대통령, 대여 투쟁 주문하며 정치권 행보 재개",
-        "summary": "이명박 전 대통령이 옛 친이계 인사들과 만나 현 정부에 대한 대여 투쟁을 주문하며 정치적 영향력을 행사하려는 움직임을 보이고 있습니다.",
+        "id": "fallback3",
+        "label": "앤디 김 한미동맹 미래는 협상 카드 아냐",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
         "articles": [
           {
-            "title": "MB, 옛 친이계 인사들 만나 대여투쟁 주문…\"李정부 맞서 싸울 때\"",
-            "url": "https://www.newspim.com/news/view/20261219000001",
-            "outlet": "newspim.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:00:00 +0900"
+            "title": "앤디 김 \"한미동맹 미래는 협상 카드 아냐…주한미군 철수 위협 무모\"",
+            "url": "https://www.news1.kr/world/usa-canada/6392549",
+            "outlet": "news1.kr",
+            "publishedAt": "Sat, 19 Dec 2026 22:58:00 +0900"
           },
           {
-            "title": "[공존칼럼] ‘용사’를 부른 전직 대통령의 만찬…갈등의 정국 속 원로...",
-            "url": "https://news-s.kr/view.html?id=L261219000224af67",
-            "outlet": "news-s.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:08:00 +0900"
+            "title": "'집권의 자격'은 어디에서 오는가",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295636&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+            "outlet": "ohmynews.com",
+            "publishedAt": "Sat, 19 Dec 2026 18:01:00 +0900"
           },
           {
-            "title": "[주간政談<하>] \"연말 휴가? 더 바빠져\"…시민 파고드는 국힘",
-            "url": "https://news.tf.co.kr/read/ptoday/2403127.htm",
-            "outlet": "news.tf.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+            "title": "[일요잡담] 일은 남고, 자리는 사라진다",
+            "url": "https://www.ilemonde.com/news/articleView.html?idxno=31241",
+            "outlet": "ilemonde.com",
+            "publishedAt": "Sat, 19 Dec 2026 21:32:00 +0900"
           }
         ]
       },
       {
-        "id": "issue4",
-        "label": "한미 정상회담, 핵잠수함·조선 협력 등 안보 의제 집중 논의",
-        "summary": "이 대통령과 미국 대통령 간의 정상회담에서 핵추진잠수함 건조, 원자력 연료 농축·재처리 권한 획득 등 안보 관련 협의가 집중적으로 이루어질 전망입니다.",
+        "id": "fallback4",
+        "label": "정청래 탄핵소추",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
         "articles": [
           {
-            "title": "이 대통령, 오늘 마러라고에서 네 번째 한미 정상회담...핵잠·조선 협력...",
-            "url": "https://www.ytn.co.kr/_ln/0101_202612190008276616",
-            "outlet": "ytn.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:08:00 +0900"
+            "title": "정청래 '탄핵소추, 내부결집 도움' 발언에 경향신문 \"민주당 당혹\"",
+            "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339194",
+            "outlet": "mediatoday.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 20:22:00 +0900"
           },
           {
-            "title": "[사설] 文 탈원전 이어 李 지방 감면, 좌파 정책에 거덜나는 한전",
-            "url": "https://www.chosun.com/opinion/editorial/2026/12/19/NUEIEBJVSNAHTGX5KL5AWQ7CE4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-            "outlet": "chosun.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+            "title": "한미 정상회담 성과 놓고 여야 공방...“동맹 내실 강화” vs “경제·안...",
+            "url": "https://www.m-economynews.com/news/article.html?no=74613",
+            "outlet": "m-economynews.com",
+            "publishedAt": "Sat, 19 Dec 2026 20:14:00 +0900"
           },
           {
-            "title": "양극화 심화, 나토 약화, AI 낙오…유럽 ‘복지 모델’ 힘이 달린다",
-            "url": "https://www.joongang.co.kr/article/25488922",
-            "outlet": "joongang.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+            "title": "고물가에 가성비·프리미엄 소비 양극화… “식품·외식업계, 푸드테크...",
+            "url": "https://www.segye.com/newsView/20261218513720?OutUrl=naver",
+            "outlet": "segye.com",
+            "publishedAt": "Sat, 19 Dec 2026 20:02:00 +0900"
           }
         ]
       },
       {
-        "id": "issue5",
-        "label": "대한항공-아시아나 통합, 편익 기대와 독과점 우려 공존",
-        "summary": "대한항공과 아시아나항공의 통합이 공식 출범하면서 항공 산업의 경쟁력 강화 기대와 함께 독과점에 대한 우려가 동시에 제기되고 있습니다.",
+        "id": "fallback5",
+        "label": "복기왕 의원",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
         "articles": [
           {
-            "title": "[시사천국] '통합 대한항공' 출범…편익 기대와 독과점 우려 사이",
-            "url": "https://news.cpbc.co.kr/article/1177824?division=NAVER",
-            "outlet": "news.cpbc.co.kr",
-            "publishedAt": "Sat, 19 Dec 2026 00:12:00 +0900"
+            "title": "복기왕 의원, '더불어민주당 2026년 국정감사 우수의원' 선정",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=735030",
+            "outlet": "newstnt.com",
+            "publishedAt": "Sat, 19 Dec 2026 19:30:00 +0900"
           },
           {
-            "title": "6년 맴돌다 합친 대한항공·아시아나…민낯 드러낸 ‘이동걸式’ 해법[...",
-            "url": "https://biz.heraldcorp.com/article/10974461?ref=naver",
-            "outlet": "biz.heraldcorp.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:02:00 +0900"
+            "title": "전남 서남권 의료대책 논의 한창인데… 목포시의원들은 어디로",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3458881",
+            "outlet": "newscj.com",
+            "publishedAt": "Sat, 19 Dec 2026 23:16:00 +0900"
           },
           {
-            "title": "[사설] 文 탈원전 이어 李 지방 감면, 좌파 정책에 거덜나는 한전",
-            "url": "https://www.chosun.com/opinion/editorial/2026/12/19/NUEIEBJVSNAHTGX5KL5AWQ7CE4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-            "outlet": "chosun.com",
-            "publishedAt": "Sat, 19 Dec 2026 00:01:00 +0900"
+            "title": "[현장] 한동훈 의원, 국회 만민공동회서 조희대 탄핵 규탄...\"민주공화정...",
+            "url": "https://www.news2day.co.kr/article/20261219500025",
+            "outlet": "news2day.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 23:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "전남 서남권 의료대책 놓고 엇갈린 해법",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "전남 서남권 의료대책 놓고 엇갈린 해법… 병원 건립 속도·지속 가능성...",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3458878",
+            "outlet": "newscj.com",
+            "publishedAt": "Sat, 19 Dec 2026 23:00:00 +0900"
+          },
+          {
+            "title": "도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동",
+            "url": "http://www.breaknews.com/1261930",
+            "outlet": "breaknews.com",
+            "publishedAt": "Sat, 19 Dec 2026 21:56:00 +0900"
+          },
+          {
+            "title": "[오피니언] 힘과 거래의 국제질서, 한국 외교 의 생존 전략",
+            "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160336",
+            "outlet": "koreaittimes.com",
+            "publishedAt": "Sat, 19 Dec 2026 21:22:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "열병식 너머의 북한",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "열병식 너머의 북한, 커피와 스마트폰으로 읽다",
+            "url": "https://www.kpinews.kr/newsView/1065612672587638",
+            "outlet": "kpinews.kr",
+            "publishedAt": "Sat, 19 Dec 2026 21:14:00 +0900"
+          },
+          {
+            "title": "민주당, 한·미 정상회담에 “핵잠·원자력·조선 등 경제·안보 협력 구...",
+            "url": "https://www.khan.co.kr/article/202612192052001",
+            "outlet": "khan.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 20:52:00 +0900"
+          },
+          {
+            "title": "[한미정상회담] 與 \"핵잠·원자력·조선 등 경제·안보 협력 구체화\"(종...",
+            "url": "https://www.yna.co.kr/view/AKR20261219052751001?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Sat, 19 Dec 2026 20:43:00 +0900"
           }
         ]
       }
