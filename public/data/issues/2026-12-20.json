@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T14:45:51.573Z",
+  "title": "2026년 12월 20일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "국회와 안산을 잇는 든든한 가교",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "국회와 안산을 잇는 든든한 가교…박해철, 시민과 함께 더 큰 도약 선언",
+            "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097292",
+            "outlet": "shinailbo.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 21:04:00 +0900"
+          },
+          {
+            "title": "[ 정치 인사이드] 달래고 맞서고 버텼다… 李의 마러라고 '3박자' 외교",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3459073",
+            "outlet": "newscj.com",
+            "publishedAt": "Sun, 20 Dec 2026 23:16:00 +0900"
+          },
+          {
+            "title": "정부, 초광역특구 추진 논의…주 52시간제 특례, 노동 ·경영계 이견차",
+            "url": "https://biz.heraldcorp.com/article/10975284?ref=naver",
+            "outlet": "biz.heraldcorp.com",
+            "publishedAt": "Sun, 20 Dec 2026 22:21:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "복기왕 의원 철도",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "복기왕 의원 “철도, 국가균형발전의 핵심 역할 하도록 힘쓸 것”…‘대...",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220002242386",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 22:50:00 +0900"
+          },
+          {
+            "title": "세종관가 연말 고위직 인사 태풍 전야…산업부 4석 공석· 기후 부 신설[세...",
+            "url": "https://biz.heraldcorp.com/article/10975281?ref=naver",
+            "outlet": "biz.heraldcorp.com",
+            "publishedAt": "Sun, 20 Dec 2026 22:01:00 +0900"
+          },
+          {
+            "title": "울산형 민생·복지 메가 프로젝트 제안",
+            "url": "https://www.ulsanpress.net/news/articleView.html?idxno=589409",
+            "outlet": "ulsanpress.net",
+            "publishedAt": "Sun, 20 Dec 2026 21:42:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "국힘",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "국힘, 李 한미정상회담 맹타…\"돈은 퍼주고 안보는 털려\"",
+            "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457565",
+            "outlet": "ccdailynews.com",
+            "publishedAt": "Sun, 20 Dec 2026 21:26:00 +0900"
+          },
+          {
+            "title": "국회 앞 의사·치과의사 1000여명 \"특사경법 저지\"",
+            "url": "https://dailymedi.com/news/news_view.php?wr_id=943877",
+            "outlet": "dailymedi.com",
+            "publishedAt": "Sun, 20 Dec 2026 21:02:00 +0900"
+          },
+          {
+            "title": "정부여당, 정년연장 필요성 ‘공감’…한 총리 “정년연장 사회적 대화...",
+            "url": "https://www.viva100.com/article/20261220500615",
+            "outlet": "viva100.com",
+            "publishedAt": "Sun, 20 Dec 2026 23:40:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "초진 비대면진료 처방일수 제한",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "초진 비대면진료 처방일수 제한...의사단체 \"안전장치 더 필요\"",
+            "url": "https://www.ytn.co.kr/_ln/0103_202612202311352703",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 23:11:00 +0900"
+          },
+          {
+            "title": "전남광주 북구, 본예산 980억 증액... 8년 연속 1조 원대 유지",
+            "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520737",
+            "outlet": "newsworker.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 22:54:00 +0900"
+          },
+          {
+            "title": "눈덩이처럼 커진 '조희대 탄핵' 반발... 총학 공동행동 23일 탄핵소추 반...",
+            "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526760",
+            "outlet": "ilyoseoul.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 22:12:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "與 한미동맹 의지 확인 성과 vs 野 마러라고 참사",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "與 \"한미동맹 의지 확인 성과\" vs 野 \"마러라고 참사\"",
+            "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568969",
+            "outlet": "idaegu.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 21:24:00 +0900"
+          },
+          {
+            "title": "'남해'-'이순신해' 병기 추진...입법 가능할까?",
+            "url": "https://ysmbc.co.kr/NewsArticle/1551102",
+            "outlet": "ysmbc.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 21:04:00 +0900"
+          },
+          {
+            "title": "당정 \"정년연장 상생책 마련… 공공기관 이전, 충분히 의견 청취\"(종합...",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3459057",
+            "outlet": "newscj.com",
+            "publishedAt": "Sun, 20 Dec 2026 21:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "나만 빼고라고 꾸짖기 전에",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "'나만 빼고'라고 꾸짖기 전에… 청와대와 국회부터 내려가라",
+            "url": "https://www.ngonews.kr/news/articleView.html?idxno=246602",
+            "outlet": "ngonews.kr",
+            "publishedAt": "Sun, 20 Dec 2026 22:50:00 +0900"
+          },
+          {
+            "title": "美국방수권 법안 , 상원에서도 통과 실패… 주한미군·전작권 영향 주목",
+            "url": "https://biz.chosun.com/international/international_general/2026/12/20/SPPACTYORREFZC2GSXKW2DHNSE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+            "outlet": "biz.chosun.com",
+            "publishedAt": "Sun, 20 Dec 2026 22:17:00 +0900"
+          },
+          {
+            "title": "[로컬거버넌스] 서울 은평구, '희망온돌 따뜻한 겨울나기' 나눔 활발",
+            "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160277216158481",
+            "outlet": "siminilbo.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 21:56:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "美 국방수권법 상원에서 부결",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "美 국방수권법 상원에서 부결…\"65년 만에 연내 제정 무산\"",
+            "url": "https://www.hankookilbo.com/news/article/A2026122020160005809?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Sun, 20 Dec 2026 21:55:00 +0900"
+          },
+          {
+            "title": "당정, 정년연장 상생방안 마련…'상생고용추진단' 신설",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=853718",
+            "outlet": "jemin.com",
+            "publishedAt": "Sun, 20 Dec 2026 21:54:00 +0900"
+          },
+          {
+            "title": "\"이름·생년월일·주소까지 털렸다\"…NCS·직무능력은행 8만명 정보 유출",
+            "url": "https://www.mt.co.kr/society/2026/12/20/2026122021311141602",
+            "outlet": "mt.co.kr",
+            "publishedAt": "Sun, 20 Dec 2026 21:53:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
