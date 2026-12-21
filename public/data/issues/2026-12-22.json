@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T18:08:24.071Z",
+  "title": "2026년 12월 22일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "한국은행 이전? 중앙은행 독립성은 어디에 두나",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나",
+            "url": "https://www.kyeonggi.com/article/20261221580356",
+            "outlet": "kyeonggi.com",
+            "publishedAt": "Tue, 22 Dec 2026 03:02:00 +0900"
+          },
+          {
+            "title": "첫 권고안서 ‘공소취소’ 언급한 검찰미래위… “서해 피격, 수사 위법...",
+            "url": "https://www.chosun.com/national/court_law/2026/12/22/6CS2HCBAYFHH3J5TUAZTVW6CBI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Tue, 22 Dec 2026 00:43:00 +0900"
+          },
+          {
+            "title": "“사드 기밀 유출, 갈등 최소화 목적”… 정의용·정경두 선고유예",
+            "url": "https://www.chosun.com/national/court_law/2026/12/22/27FCLT6YD5CTHPK7WSHHZABF6E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Tue, 22 Dec 2026 00:43:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "변화와 충돌",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "변화와 충돌, 시험대 오른 공정과 신뢰…2026년을 관통한 '정치·사회 10...",
+            "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322465",
+            "outlet": "wolyo.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[한국은 지금] SNS 시대에 다시 뜬 대학가 대자보",
+            "url": "https://www.voakorea.com/a/korea-campus-posters-telemedicine/8238448.html",
+            "outlet": "voakorea.com",
+            "publishedAt": "Tue, 22 Dec 2026 01:58:00 +0900"
+          },
+          {
+            "title": "韓 HBM 장비도 中수출 막히나…美하원, 오늘 수출통제법 표결",
+            "url": "https://www.news1.kr/world/usa-canada/6394416",
+            "outlet": "news1.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:54:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "2조원대 미래산업",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[태백시 민선9기 특집]2조원대 미래산업·고속철도·공공주택…태백의 ...",
+            "url": "https://www.kwnews.co.kr/article/20261221500586",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "민주, 일몰 법안 본회의 처리 추진...국힘, 필버 예고",
+            "url": "https://www.ytn.co.kr/_ln/0101_202612220002571834",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[사설] “이재명 대통령과 대결로 내몰면 피하지 않겠다”",
+            "url": "https://www.kyeonggi.com/article/20261221580611",
+            "outlet": "kyeonggi.com",
+            "publishedAt": "Tue, 22 Dec 2026 03:06:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "美싱크탱크 韓",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "美싱크탱크 \"韓, 트럼프 주한미군 철수론에 허 찔려\"…투자도 안 통해",
+            "url": "https://www.news1.kr/world/usa-canada/6394421",
+            "outlet": "news1.kr",
+            "publishedAt": "Tue, 22 Dec 2026 01:24:00 +0900"
+          },
+          {
+            "title": "트럼프, 美국방수권법 연내 처리 무산에 \"이란에 희망 증서 안겨준 것\"",
+            "url": "https://www.newspim.com/news/view/20261222000018",
+            "outlet": "newspim.com",
+            "publishedAt": "Tue, 22 Dec 2026 01:12:00 +0900"
+          },
+          {
+            "title": "국민의힘, 한준호 지역구서 여론전…“조희대 탄핵 반대·장관 사퇴 촉...",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744734&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 01:03:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "이 대통령 귀국 행사 불참‥예민한 질문은 피해",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "이 대통령 귀국 행사 불참‥예민한 질문은 피해",
+            "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10002197_36989.html",
+            "outlet": "imnews.imbc.com",
+            "publishedAt": "Tue, 22 Dec 2026 00:41:00 +0900"
+          },
+          {
+            "title": "경기도 담뱃세 소방재원 전환 '절반의 성공'…그마저도 3년 한시",
+            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745904",
+            "outlet": "joongboo.com",
+            "publishedAt": "Tue, 22 Dec 2026 00:36:00 +0900"
+          },
+          {
+            "title": "기업들 “내년 임단협 최대 쟁점은 정년연장-경영성과금”",
+            "url": "https://www.donga.com/news/Economy/article/all/20261221/135241754/2",
+            "outlet": "donga.com",
+            "publishedAt": "Tue, 22 Dec 2026 00:31:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "트럼프 먼 친척들 나치 당원이었다",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "트럼프 먼 친척들 나치 당원이었다…입당기록 확인",
+            "url": "https://www.yna.co.kr/view/AKR20261222000300082?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:12:00 +0900"
+          },
+          {
+            "title": "‘대통령 모교’ 중앙대 89.9%, 부산대 98.8% 연세대까지…‘曺 탄핵 규...",
+            "url": "https://www.dt.co.kr/article/12101809?ref=naver",
+            "outlet": "dt.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 02:02:00 +0900"
+          },
+          {
+            "title": "AI 시대 청년들이 부르짖는 건 '고용 보장'… \"이익도 소수에게 집중\"",
+            "url": "https://www.pressian.com/pages/articles/2026122117502770151?utm_source=naver&utm_medium=search",
+            "outlet": "pressian.com",
+            "publishedAt": "Tue, 22 Dec 2026 01:30:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "한국선 삼성전자 4% 올라 18만5600원",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[뉴욕증시 개장] 한국선 삼성전자 4% 올라 18만5600원…뉴욕선 대중 수출...",
+            "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98428",
+            "outlet": "thefairnews.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:58:00 +0900"
+          },
+          {
+            "title": "[2차 공공기관 이전 발표 임박] 정주 여건에 성패",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=675305",
+            "outlet": "gjdream.com",
+            "publishedAt": "Tue, 22 Dec 2026 00:16:00 +0900"
+          },
+          {
+            "title": "국세청, 역외탈세 46명 세무조사…의료기기 업체도 500억 국외 이전 혐의",
+            "url": "https://medicalworldnews.co.kr/news/view.php?idx=1510979119",
+            "outlet": "medicalworldnews.co.kr",
+            "publishedAt": "Tue, 22 Dec 2026 00:10:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
