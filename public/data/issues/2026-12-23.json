@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T16:04:52.308Z",
+  "title": "2026년 12월 23일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "시민의 목소리에서 정책으로⋯원주시민주권시대 본격화",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[특집]“시민의 목소리에서 정책으로”⋯원주시민주권시대 본격화",
+            "url": "https://www.kwnews.co.kr/article/20261221500701",
+            "outlet": "kwnews.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:07:00 +0900"
+          },
+          {
+            "title": "금융· 주거 대책에 60조 쓴다는데…서민 부담 줄어들까",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905541&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:55:00 +0900"
+          },
+          {
+            "title": "'빈손' 비판에 \"국익 부합 안 해\"…한 장관과 첫 대면",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905538&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:44:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "한준호 등장하자 거짓말 외쳤다",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "한준호 등장하자 “거짓말” 외쳤다…아수라장 된 국회",
+            "url": "https://www.joongang.co.kr/article/25490016",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:27:00 +0900"
+          },
+          {
+            "title": "[사설] 청년 일자리 근본 대책 없는 내년 경제정책 방향",
+            "url": "https://www.joongang.co.kr/article/25490009",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:22:00 +0900"
+          },
+          {
+            "title": "[뉴욕증시]반도체 수출통제 법안 통과…3대 지수 하락",
+            "url": "https://view.asiae.co.kr/article/2026122300144608542",
+            "outlet": "view.asiae.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:14:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "연명 의료 중단 말기로 확대",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 연명 의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
+            "url": "https://www.hankookilbo.com/news/article/A2026122215580000652?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "[취재석] 외면받는 거대 양당",
+            "url": "https://news.tf.co.kr/read/ptoday/2404492.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "최원용 시장이 추진한 평택 타운홀 미팅…시민 건의 630건, 정책으로",
+            "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725689",
+            "outlet": "newsfreezone.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:58:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "창간 37주년 뉴스S",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "창간 37주년 뉴스S, ‘정책 저널리즘’ 공식 출범",
+            "url": "https://news-s.kr/view.html?id=L2612222301595446",
+            "outlet": "news-s.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:32:00 +0900"
+          },
+          {
+            "title": "[사설] 편향성 논란 검찰미래위 권고, 대통령 공소취소 빌드업인가",
+            "url": "https://www.hankookilbo.com/news/article/A2026122215530003333?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "통합발전사 유치 나선 경남...재생에너지 예산 놓고 시각차",
+            "url": "https://www.ajunews.com/view/20261222171527423",
+            "outlet": "ajunews.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:06:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "충남 서천서 규모 3.6지진",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[속보] 충남 서천서 규모 3.6지진…서울·경기서도 흔들림 예상",
+            "url": "https://www.etoday.co.kr/news/view/2664235",
+            "outlet": "etoday.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:06:00 +0900"
+          },
+          {
+            "title": "이형일 부총리, 양극화 완화 강조… “오늘의 격차가 내일의 성장까지 ...",
+            "url": "https://www.viva100.com/article/20261222501328",
+            "outlet": "viva100.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[데스크의 눈] '반값여행'에서 '절세여행'으로",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01092246645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+            "outlet": "edaily.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "탄핵 반대 필리버스터 오늘 종료",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "‘탄핵 반대’ 필리버스터 오늘 종료…국민의힘, ‘추가 필리버스터’...",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745892&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 01:01:00 +0900"
+          },
+          {
+            "title": "[재산공개] 박승흡 근로복지공단 이사장 7억5천만원 신고",
+            "url": "https://www.yna.co.kr/view/AKR20261222150100530?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Wed, 23 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[르포] “한 명이라도 더” 추위에 모인 서울대생…2310명 ‘曺탄핵 규...",
+            "url": "https://www.sedaily.com/article/20129994?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:26:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "대법원장 탄핵도 모자라 헌재 구성까지 입맛대로 바꾸...",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 대법원장 탄핵도 모자라 헌재 구성까지 입맛대로 바꾸겠다니",
+            "url": "https://www.sedaily.com/article/20129901?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:03:00 +0900"
+          },
+          {
+            "title": "[사설] 민생에 50조 투입…개혁 없이 양극화 해소 가능한가",
+            "url": "https://www.sedaily.com/article/20129916?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:03:00 +0900"
+          },
+          {
+            "title": "[사설] 美 대중 반도체 수출 통제 강화…호남 팹 서둘러 초격차 지켜야",
+            "url": "https://www.sedaily.com/article/20129904?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 23 Dec 2026 00:03:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
