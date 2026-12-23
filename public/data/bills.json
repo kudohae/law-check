@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:25:41.454Z",
-  "sourceNote": "공개 데이터에서 수집한 데이터입니다. 국회 API 5페이지, 국민참여입법센터 5페이지 범위로 갱신했습니다.",
+  "generatedAt": "2026-12-23T16:16:09.018Z",
+  "sourceNote": "공개 API 수집에 실패해 기존 데이터를 유지했습니다.",
   "bills": [
     {
       "id": "government-notice-90128",
@@ -618,7 +618,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333188/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -630,7 +630,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "이 법률안은 시장접근물량 증량에 관한 규칙을 일부 개정하려는 것입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:10:25.012Z"
     },
     {
       "id": "government-progress-2000000333778",
@@ -648,7 +650,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333778/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -660,7 +662,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "농촌진흥청과 그 소속기관 직제를 일부 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:10:48.024Z"
     },
     {
       "id": "government-progress-2000000333734",
@@ -678,7 +682,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333734/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -690,7 +694,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "행정안전부와 그 소속기관 직제 일부를 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:11:10.910Z"
     },
     {
       "id": "government-progress-2000000333776",
@@ -708,7 +714,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333776/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -720,7 +726,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "고용노동부와 그 소속기관 직제 일부를 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:11:33.772Z"
     },
     {
       "id": "government-progress-2000000333896",
@@ -738,7 +746,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333896/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -750,7 +758,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "기후에너지환경부와 그 소속기관의 직제를 일부 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:11:56.700Z"
     },
     {
       "id": "government-progress-2000000333394",
@@ -768,7 +778,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333394/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 제정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -780,7 +790,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "중국산 아연 및 아연합금 표면처리 냉간압연 제품에 대해 덤핑방지관세를 부과하는 규칙을 제정한다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:12:19.616Z"
     },
     {
       "id": "government-progress-2000000333278",
@@ -798,7 +810,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333278/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -810,7 +822,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "개인정보 보호 위원회의 직제를 일부 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:12:42.595Z"
     },
     {
       "id": "government-progress-2000000334024",
@@ -892,7 +906,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333728/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -904,7 +918,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "조달청과 그 소속기관 직제 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:13:05.540Z"
     },
     {
       "id": "government-progress-2000000333880",
@@ -954,7 +970,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334168/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -966,7 +982,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "국가보훈부와 그 소속기관 직제 시행규칙의 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:13:28.508Z"
     },
     {
       "id": "government-progress-2000000334180",
@@ -984,7 +1002,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334180/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -996,7 +1014,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "보건복지부와 그 소속기관 직제 시행규칙 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:13:51.455Z"
     },
     {
       "id": "government-progress-2000000334138",
@@ -1014,7 +1034,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334138/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 제정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1026,7 +1046,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "이 부령안은 법 체계의 정합성을 높이기 위해 중소벤처기업부 소관 8개 법령을 제정하는 것을 내용으로 합니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:14:14.391Z"
     },
     {
       "id": "government-progress-2000000332988",
@@ -1044,7 +1066,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000332988/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1056,7 +1078,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "통일부와 그 소속기관 직제를 일부 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:14:37.296Z"
     },
     {
       "id": "government-progress-2000000333010",
@@ -1074,7 +1098,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333010/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1086,7 +1110,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "과학기술정보통신부와 그 소속기관 직제를 일부 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:15:00.168Z"
     },
     {
       "id": "government-progress-2000000333884",
@@ -1104,7 +1130,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333884/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1116,7 +1142,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "외교부와 그 소속기관 직제 일부를 개정하는 대통령령입니다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:15:23.078Z"
     },
     {
       "id": "government-progress-2000000333370",
@@ -1134,7 +1162,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333370/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 제정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1146,7 +1174,9 @@
         }
       ],
       "createdAt": "2026-12-22T16:21:52.270Z",
-      "updatedAt": "2026-12-22T16:21:52.270Z"
+      "updatedAt": "2026-12-22T16:21:52.270Z",
+      "aiSummary": "공익신고장려금 지급 대상, 지급 절차 및 지급액 산정 기준을 정한다. 공익신고로 인해 국가 또는 지방자치단체에 직접적으로 100만원 이상의 수입이 발생하거나 100만원 이상의 비용 절감 효과가 발생한 경우, 신고자에게 지급하는 장려금의 지급 대상이 된다. 장려금 지급액은 신고로 인한 수입 또는 비용 절감액의 100분의 10에 해당하는 금액으로 하되, 최대 1억원까지 지급할 수 있다.",
+      "aiSummaryUpdatedAt": "2026-12-23T16:15:46.421Z"
     },
     {
       "id": "government-progress-2000000334152",
