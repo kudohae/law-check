@@ -1,0 +1,151 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T15:57:03.109Z",
+  "title": "2026년 12월 24일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 24일, 한국 사회의 주요 이슈들을 다룹니다. 사법부 독립을 둘러싼 정치권의 대립, 공공기관 지방 이전, 그리고 경제 정책 관련 논의가 중심입니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "사법부 독립과 정치권 대립: 대법원장 탄핵 소추안 가결 후폭풍",
+        "summary": "대법원장 탄핵소추안 가결 이후 정치권의 대립이 심화되고 있으며, 이에 대한 대학생들의 규탄 집회가 이어지고 있습니다. 민생 법안 처리에도 차질이 빚어지고 있습니다.",
+        "articles": [
+          {
+            "title": "[종합] \"조희대 탄핵은 사법부 장악 시도\"…대학생 8500명 국회 앞 총궐...",
+            "url": "https://www.newspim.com/news/view/20261224000001",
+            "outlet": "newspim.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:41:00 +0900"
+          },
+          {
+            "title": "대학생 국회 앞 집결에 '촉각'…민생 법안 은 '차질'",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907532&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:07:00 +0900"
+          },
+          {
+            "title": "여야 대치에 본회의 자동산회…연말 일몰 법안 처리 불투명(종합2보)",
+            "url": "https://www.news1.kr/politics/assembly/6397256",
+            "outlet": "news1.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "2차 공공기관 이전 발표와 지역 균형 발전 논란",
+        "summary": "정부가 174개 공공기관의 2차 지방 이전을 발표했으나, 기관 배치와 지역별 특성을 고려한 전략 부재에 대한 비판이 제기되고 있습니다. 한국은행의 세종 이전 결정에 대한 반발도 거셉니다.",
+        "articles": [
+          {
+            "title": "한국은행 세종, 농협은 전북행‥174곳 이전",
+            "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10002789_36989.html",
+            "outlet": "imnews.imbc.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:46:00 +0900"
+          },
+          {
+            "title": "한은 노조, 세종 이전에 전면투쟁 선언…삭발 후 청와대 행진",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791716",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:22:00 +0900"
+          },
+          {
+            "title": "공공기관 2차 이전 발표 … 경남도의회 \"도민 염원 외면·경남 발전에 사...",
+            "url": "https://view.asiae.co.kr/article/2026122400410329622",
+            "outlet": "view.asiae.co.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:43:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "금리 인상과 부동산 시장 전망",
+        "summary": "한국은행은 금리 인상이 향후 2년간 서울 집값을 약 11.3% 하락시킬 것으로 전망했습니다. 다만, 수도권 전월세 가격 상승으로 인한 주거비 부담 증가 우려도 제기됩니다.",
+        "articles": [
+          {
+            "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+            "url": "https://www.donga.com/news/Economy/article/all/20261223/135257673/2",
+            "outlet": "donga.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:31:00 +0900"
+          },
+          {
+            "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+            "url": "https://www.donga.com/news/Economy/article/all/20261223/135257673/2",
+            "outlet": "donga.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:31:00 +0900"
+          },
+          {
+            "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+            "url": "https://www.donga.com/news/Economy/article/all/20261223/135257673/2",
+            "outlet": "donga.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:31:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "AI 시대의 일자리 위기와 청년 직업 교육",
+        "summary": "AI 기술 발전으로 인해 청년층의 일자리 진입 사다리가 끊어지고 있다는 분석이 나옵니다. 단순 일자리 감소를 넘어 기업의 신입사원 채용 방식 변화에 대한 근본적인 대책 마련이 시급합니다.",
+        "articles": [
+          {
+            "title": "[기고] AI 시대, 일자리 위기 극복과 청년 직업 교육",
+            "url": "https://www.weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102899",
+            "outlet": "weeklytrade.co.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:42:00 +0900"
+          },
+          {
+            "title": "[기고] AI 시대, 일자리 위기 극복과 청년 직업 교육",
+            "url": "https://www.weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102899",
+            "outlet": "weeklytrade.co.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:42:00 +0900"
+          },
+          {
+            "title": "[기고] AI 시대, 일자리 위기 극복과 청년 직업 교육",
+            "url": "https://www.weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102899",
+            "outlet": "weeklytrade.co.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:42:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "auto-issue-5",
+        "label": "5",
+        "summary": "관련 기사 3건을 기준으로 추가한 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "5·18광장에 모인 전남대생, ‘曺 탄핵소추 규탄’ 91% 찬성",
+            "url": "https://biz.chosun.com/topics/topics_social/2026/12/24/FPXJXJENPREJJKPJIPBRP6BS2A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+            "outlet": "biz.chosun.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:41:00 +0900"
+          },
+          {
+            "title": "[현장] '尹계엄 규탄' 대학생들, 2년 뒤 '국회 독주 규탄' 광장에",
+            "url": "http://www.inews24.com/view/9991632",
+            "outlet": "inews24.com",
+            "publishedAt": "Thu, 24 Dec 2026 00:21:00 +0900"
+          },
+          {
+            "title": "[여의도포럼] 위임받은 권력의 자제",
+            "url": "https://www.kmib.co.kr/article/20261223501832",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Thu, 24 Dec 2026 00:36:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
