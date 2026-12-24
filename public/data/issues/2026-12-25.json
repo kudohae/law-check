@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T15:52:17.809Z",
+  "title": "2026년 12월 25일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 25일, 한국 사회의 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "정치권, 탄핵 대치 속 민생·안보 법안 처리 난항",
+        "summary": "여야 간 탄핵 대치로 인해 일몰 법안 및 국가 안보 관련 법안 처리가 지연되며 민생 경제에 대한 우려가 커지고 있습니다.",
+        "articles": [
+          {
+            "title": "여야 탄핵 대치에 '일몰 법안' 폐기 비상",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909278&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:16:00 +0900"
+          },
+          {
+            "title": "[주간政談<하>] 국민의힘, 대학생 총궐기에 고심한 이유",
+            "url": "https://news.tf.co.kr/read/ptoday/2405572.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "[주간政談<상>] 학생들 보는데…\"한준호 거짓말\" 부끄러운 어른들",
+            "url": "https://news.tf.co.kr/read/ptoday/2405573.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "개인사업자 연체율 사상 최고, 고물가·고금리 경제 부담 가중",
+        "summary": "고물가와 고금리의 여파로 개인사업자 연체율이 사상 최고치를 기록하며 서민 경제에 대한 우려가 증폭되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 개인사업자 연체율 사상 최고…심상찮은 고물가·고금리 고통",
+            "url": "https://www.hankyung.com/article/2026122414161",
+            "outlet": "hankyung.com",
+            "publishedAt": "Fri, 25 Dec 2026 00:19:00 +0900"
+          },
+          {
+            "title": "[시사천국] 서울 전월세 가격 계속 상승, 매물도 전부 강남에…\"여우와...",
+            "url": "https://news.cpbc.co.kr/article/1177970?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "수도권으로 번진 전세난…세입자 부담 커지나",
+            "url": "https://www.theguru.co.kr/news/article.html?no=111452",
+            "outlet": "theguru.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "윤석열 전 대통령 '명태균 여론조사' 무죄 확정",
+        "summary": "윤석열 전 대통령이 '명태균 게이트' 관련 여론조사 무상 제공 의혹에 대해 대법원에서 무죄를 확정받았습니다.",
+        "articles": [
+          {
+            "title": "윤, 김건희 이어 '명태균 여론조사' 무죄 확정...\"의사 합치 없어\"",
+            "url": "https://www.ytn.co.kr/_ln/0103_202612250042534979",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:42:00 +0900"
+          },
+          {
+            "title": "윤 전 대통령 2번째 무죄 확정…총 10건의 재판 중 7건 진행 중",
+            "url": "https://www.ksmnews.co.kr/news/view.php?idx=634813",
+            "outlet": "ksmnews.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:36:00 +0900"
+          },
+          {
+            "title": "[이형로의 고사성어 톺아보기] #8.경계를 넘은 웃음, 멈춰 선 발걸음…...",
+            "url": "https://www.thedailypost.kr/news/articleView.html?idxno=118258",
+            "outlet": "thedailypost.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:36:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "공공기관 지방 이전 논란 지속",
+        "summary": "한국은행, SGI서울보증 등 공공기관의 지방 이전 결정에 대해 노조의 반발과 함께 지역 균형 발전 및 기관 독립성 침해 우려가 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "정부, 한국은행 세종시 이전 결정 …법·절차 흠결 많고 독립성 위협[홍...",
+            "url": "https://biz.heraldcorp.com/article/10980181?ref=naver",
+            "outlet": "biz.heraldcorp.com",
+            "publishedAt": "Fri, 25 Dec 2026 00:05:00 +0900"
+          },
+          {
+            "title": "한은 노조 “지방 이전 국정조사를”…금융노조, 청와대 앞 시위",
+            "url": "https://www.joongang.co.kr/article/25490704",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "SGI서울보증 본사서 부산 이전 철회 재촉구…\"노사 합의없는 이전 절차...",
+            "url": "https://www.fntimes.com/html/view.php?ud=2026122422492713858a55064dd1_18",
+            "outlet": "fntimes.com",
+            "publishedAt": "Fri, 25 Dec 2026 00:30:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "대학생 시위 확산, 정치권 압박 및 비판",
+        "summary": "대법원장 탄핵 규탄 시위가 대학생을 넘어 중·고등학생까지 확산되는 가운데, 정치권에 대한 비판과 압박이 거세지고 있습니다.",
+        "articles": [
+          {
+            "title": "대법원장 탄핵 규탄하러 모였다가 총학생회장 탄핵 나선 제주대생들",
+            "url": "https://weekly.chosun.com/news/articleView.html?idxno=61051",
+            "outlet": "weekly.chosun.com",
+            "publishedAt": "Fri, 25 Dec 2026 00:41:00 +0900"
+          },
+          {
+            "title": "대학생 이어 중·고생도…TK 청소년 '탄핵 반대' 상경 움직임",
+            "url": "https://www.news1.kr/local/daegu-gyeongbuk/6398610",
+            "outlet": "news1.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:31:00 +0900"
+          },
+          {
+            "title": "[시사천국] 탄핵규탄 행진 '태풍'…\"정치권 다 태워버릴 수 있다\"",
+            "url": "https://news.cpbc.co.kr/article/1177972?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출",
+        "summary": "서울대병원에서 결제 위탁업체 해킹으로 인한 환자 정보 유출 사고가 발생했으며, 이는 외부 위탁 시스템의 보안 관리 중요성을 부각시키고 있습니다.",
+        "articles": [
+          {
+            "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 ...",
+            "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+            "outlet": "dailysecu.com",
+            "publishedAt": "Fri, 25 Dec 2026 00:14:00 +0900"
+          },
+          {
+            "title": "효성 조석래 회장 살해 의혹…서울대병원 압수수색",
+            "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909282&plink=ORI&cooper=NAVER",
+            "outlet": "news.sbs.co.kr",
+            "publishedAt": "Fri, 25 Dec 2026 00:28:00 +0900"
+          },
+          {
+            "title": "고 조석래 명예회장 사인 반전?‥ 의료 진 수사",
+            "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10003094_36989.html",
+            "outlet": "imnews.imbc.com",
+            "publishedAt": "Fri, 25 Dec 2026 00:33:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
