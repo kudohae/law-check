@@ -1,0 +1,201 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T15:56:20.025Z",
+  "title": "2026년 12월 26일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "AI 구조화가 실패했거나 생략되어, 수집 기사 후보를 기준으로 보수적으로 묶었습니다.",
+    "children": [
+      {
+        "id": "fallback1",
+        "label": "이재관 의원",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "이재관 의원, 국정감사 우수의원 ‘3관왕’…“국감 성과, 국민 삶의 변...",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261226000033439",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:38:00 +0900"
+          },
+          {
+            "title": "한화오션 거제조선소서 40대 노동 자 추락사",
+            "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248988",
+            "outlet": "safetimes.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:26:00 +0900"
+          },
+          {
+            "title": "박근혜 김천시의회 부의장 \"제2차 공공기관 이전, 정주여건 개선부터\"",
+            "url": "https://www.hidomin.com/news/articleView.html?idxno=735389",
+            "outlet": "hidomin.com",
+            "publishedAt": "Sat, 26 Dec 2026 00:42:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback2",
+        "label": "애기봉 트리 점등도 불허",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 애기봉 트리 점등도 불허, 北 선의에 기대는 ‘눈치 안보’",
+            "url": "https://www.chosun.com/opinion/editorial/2026/12/26/4HGTSG3PKZAVRBIJTKBSAQXODA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+            "outlet": "chosun.com",
+            "publishedAt": "Sat, 26 Dec 2026 00:11:00 +0900"
+          },
+          {
+            "title": "[시사천국] 성탄특집③ 48시간 휴전 속 베들레햄의 성탄 트리",
+            "url": "https://news.cpbc.co.kr/article/1177975?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "[시사천국] 성탄특집① 잠든 아이들을 위한 '야간 근무자' 산타클로스와...",
+            "url": "https://news.cpbc.co.kr/article/1177974?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback3",
+        "label": "잊혀진 유산",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[창] 잊혀진 유산",
+            "url": "https://www.kmib.co.kr/article/20261225500342",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:32:00 +0900"
+          },
+          {
+            "title": "참모들과 ‘근거리 소통’… 각종 회의 생중계로 시민과 접점 확대",
+            "url": "https://www.kmib.co.kr/article/20261225500439",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:15:00 +0900"
+          },
+          {
+            "title": "대통령 성탄 메시지… “국민 목소리 듣겠다”",
+            "url": "https://www.kmib.co.kr/article/20261225500450",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback4",
+        "label": "반발 거센 공공기관 이전",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 반발 거센 공공기관 이전…3~4개 지역으로 집중 검토하길",
+            "url": "https://www.hankyung.com/article/2026122524451",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sat, 26 Dec 2026 00:20:00 +0900"
+          },
+          {
+            "title": "\"외국인도 한국 싼 건 안다\"…연속 매도 부른 원인은 '살인적 변동성'",
+            "url": "https://www.newsis.com/view/NISX20261221_0003918013",
+            "outlet": "newsis.com",
+            "publishedAt": "Sat, 26 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "손 야무진 이승택, 고교생때 김일성·스탈린 흉상 의뢰 받아",
+            "url": "https://www.joongang.co.kr/article/25490894",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:44:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback5",
+        "label": "반도체 호황이 남겨야 할 것",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[토요칼럼] 반도체 호황이 남겨야 할 것",
+            "url": "https://www.hankyung.com/article/2026122524341",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sat, 26 Dec 2026 00:27:00 +0900"
+          },
+          {
+            "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '홈파티 할인...",
+            "url": "https://www.bntnews.co.kr/article/view/bnt202612250238",
+            "outlet": "bntnews.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "'단결'만 주문하는 김민석號…위기 수습 전략은 어디에?",
+            "url": "https://news.tf.co.kr/read/ptoday/2405575.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback6",
+        "label": "청년들 앙시앙 레짐된 86 정치 에 종언 고하다",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[사설] 청년들 ‘앙시앙 레짐’된 86 정치 에 종언 고하다",
+            "url": "https://www.joongang.co.kr/article/25490892",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:36:00 +0900"
+          },
+          {
+            "title": "‘曺 탄핵’ 역풍에 당내 철회론 잇따르자 고심하는 與",
+            "url": "https://www.kmib.co.kr/article/20261225500442",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:09:00 +0900"
+          },
+          {
+            "title": "‘학생총회’의 귀환…47년 전 선언문까지 다시 꺼낸 대학생들",
+            "url": "https://www.kmib.co.kr/article/20261223500522",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:03:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "fallback7",
+        "label": "정치 적 자기 구원의 역설",
+        "summary": "관련도와 시의성을 기준으로 묶은 주요 이슈입니다.",
+        "articles": [
+          {
+            "title": "[선데이 칼럼] 정치 적 자기 구원의 역설",
+            "url": "https://www.joongang.co.kr/article/25490889",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:34:00 +0900"
+          },
+          {
+            "title": "[책꽂이] 장애와 슈퍼히어로 外",
+            "url": "https://www.joongang.co.kr/article/25490888",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:32:00 +0900"
+          },
+          {
+            "title": "[에디터 프리즘] 헤어질 결심",
+            "url": "https://www.joongang.co.kr/article/25490887",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Sat, 26 Dec 2026 00:31:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
