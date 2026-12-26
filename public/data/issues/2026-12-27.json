@@ -1,0 +1,151 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T15:10:09.722Z",
+  "title": "2026년 12월 27일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 27일 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "사법부 독립 및 대법원장 탄핵 논란 확산",
+        "summary": "대법원장 탄핵소추안을 둘러싼 정치권의 공방과 함께 대학가 등 시민 사회에서도 논란이 확산되고 있습니다.",
+        "articles": [
+          {
+            "title": "어머니 이어 아들까지…울진 매야전통식품 윤영진 식품명인 지정",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793448",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "박성훈 국민의힘 수석대변인, 사법부 독립 논란 등 5대 현안 브리핑",
+            "url": "http://www.breaknews.com/1264244",
+            "outlet": "breaknews.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+            "url": "https://www.yna.co.kr/view/AKR20261226052300004?input=1195m",
+            "outlet": "yna.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:03:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "한국은행 세종 이전 추진 및 관련 논란",
+        "summary": "한국은행의 세종 이전이 공식화되면서 금융 공조 강화 기대와 함께 노조의 반발 등 후폭풍이 일고 있습니다.",
+        "articles": [
+          {
+            "title": "[비즈토크<상>] 금리 대신 '이전'이 화두 된 한은…세종행 후폭풍",
+            "url": "https://news.tf.co.kr/read/economy/2405721.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "(단독)한은·예보 등 6개 기관 노조, 31일 광화문서 ‘지방이전’ 반대...",
+            "url": "http://www.newstomato.com/ReadNews.aspx?no=1325402&inflow=N",
+            "outlet": "newstomato.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "이 대통령, AI부터 핵잠·지방이전까지 광폭 SNS...탄핵엔 말 아껴",
+            "url": "https://www.ytn.co.kr/_ln/0101_202612270003328069",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:03:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "반도체 호황 속 한국 경제의 이면과 전망",
+        "summary": "반도체 산업의 호황에도 불구하고 소득 감소, 소비 위축, 부채 증가 등 한국 경제의 구조적인 문제점이 부각되고 있습니다.",
+        "articles": [
+          {
+            "title": "\"코로나 때보다 더 힘들다\"…반도체 호황에 가려진 한국 경제 의 민낯",
+            "url": "https://www.newsis.com/view/NISX20261223_0003920841",
+            "outlet": "newsis.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다",
+            "url": "https://www.newsis.com/view/NISX20261226_0003924383",
+            "outlet": "newsis.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:05:00 +0900"
+          },
+          {
+            "title": "주가는 웃는데 채권시장은 경고음…경기침체 신호인가",
+            "url": "https://www.newsis.com/view/NISX20261222_0003918658",
+            "outlet": "newsis.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "한동훈 관련 법적 공방 지속",
+        "summary": "한동훈 의원을 둘러싼 명예훼손 소송 등 법적 공방이 이어지고 있습니다.",
+        "articles": [
+          {
+            "title": "한동훈, 이재명에 조희대 탄핵 취소 촉구…'본인이 말해야'",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793451",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Sun, 27 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "이호선, 한동훈에 1억원 손배소",
+            "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411764",
+            "outlet": "fntoday.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "배현진 징계 무효…국힘 계파 다툼 격랑 속으로",
+            "url": "https://news.tf.co.kr/read/ptoday/2405577.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "외국인 인구 증가와 비수도권 발전 전망",
+        "summary": "2045년에는 외국인 인구가 비수도권에서 수도권을 앞지를 것으로 예상되며, 이는 지역 사회 및 경제에 큰 변화를 가져올 전망입니다.",
+        "articles": [
+          {
+            "title": "2045년 외국인 344만명 비수도권이 수도권 앞지른다",
+            "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088549",
+            "outlet": "newsclaim.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "민형배 통합특별시장, '안전엔 빈틈 없다' 긴급 서한…\"단체장이 직접 ...",
+            "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=521874",
+            "outlet": "newsworker.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "中, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진",
+            "url": "https://www.theguru.co.kr/news/article.html?no=111460",
+            "outlet": "theguru.co.kr",
+            "publishedAt": "Sun, 27 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
