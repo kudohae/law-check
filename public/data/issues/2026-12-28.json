@@ -1,0 +1,174 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T15:35:04.290Z",
+  "title": "2026년 12월 28일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 28일, 한국 사회의 주요 시사 이슈들을 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "연말 민생·일몰 법안 처리 난항과 정치권 공방",
+        "summary": "조희대 대법원장 탄핵소추안 처리 등 정치적 대립으로 인해 청년고용촉진특별법 등 민생 관련 일몰 법안의 연내 처리가 불투명해지고, 여야 간 공방이 격화되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 조희대 탄핵 정쟁에 볼모 잡힌 민생·청년 일몰법",
+            "url": "https://www.hankookilbo.com/news/article/A2026122713430001997?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "여야 '일몰법안 연장 처리' 격돌 예고",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076219",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Mon, 28 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[사설] 李는 헌정 위기 수습하고, 野는 민생 법안 처리 협조를",
+            "url": "https://www.sedaily.com/article/20131392?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "대통령의 '권한' 및 '선출 권력' 인식 관련 논란",
+        "summary": "이 대통령이 '권한'을 '권력'과 혼동하는 듯한 발언과 '선출 권력'에 대한 일방적 관철 의지를 드러내며 정치권과 학계에서 논란이 일고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] '선출 권력'에 대한 이 대통령의 위험한 인식",
+            "url": "https://www.hankookilbo.com/news/article/A2026122716350000197?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "曺 탄핵 침묵 속 '권한' 꺼내든 李 대통령…위기 속 지지층 결집?",
+            "url": "https://www.news.tf.co.kr/read/ptoday/2405843.htm",
+            "outlet": "news.tf.co.kr"
+          },
+          {
+            "title": "李대통령, 공공기관 이전 놓고 \"국힘, 독재 말하기 전에 반성부터\"",
+            "url": "https://www.fnnews.com/news/202612280003167987",
+            "outlet": "fnnews.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "공공기관 이전 및 지역 균형 발전 관련 논의",
+        "summary": "공공기관 이전 사업과 관련하여 지역 경제 활성화 기대와 함께, 이전 과정에서의 지역 간 갈등 및 실망감에 대한 논의가 이어지고 있습니다.",
+        "articles": [
+          {
+            "title": "[공공기관 2차 이전, 효과는] 제2 '한전 신화' 기대",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=675407",
+            "outlet": "gjdream.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:16:00 +0900"
+          },
+          {
+            "title": "공공기관 이전 아쉬움, 발전공기업 유치로 만회",
+            "url": "http://www.kwangju.co.kr/article.php?aid=1798384800806707074",
+            "outlet": "kwangju.co.kr",
+            "publishedAt": "Mon, 28 Dec 2026 00:26:00 +0900"
+          },
+          {
+            "title": "李대통령, 공공기관 이전 놓고 \"국힘, 독재 말하기 전에 반성부터\"",
+            "url": "https://www.fnnews.com/news/202612280003167987",
+            "outlet": "fnnews.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "청년 일자리 문제 및 관련 정책 논의",
+        "summary": "청년 일자리 창출 및 고용 부진 해소를 위한 당정 연석회의가 열리는 등 관련 정책 논의가 진행 중이며, 일몰 법안 처리 지연과도 연관되어 있습니다.",
+        "articles": [
+          {
+            "title": "당정, 오늘 청년들과 일자리 연석회의...\"구직자 의견 청취\"",
+            "url": "https://www.ytn.co.kr/_ln/0101_202612280010397951",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Mon, 28 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "[사설] 조희대 탄핵 정쟁에 볼모 잡힌 민생·청년 일몰법",
+            "url": "https://www.hankookilbo.com/news/article/A2026122713430001997?did=NA",
+            "outlet": "hankookilbo.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:10:00 +0900"
+          },
+          {
+            "title": "[오정근의 경제포커스] 세계를 놀라게 한 2026년 한국경제",
+            "url": "https://m.skyedaily.com/news_view.html?ID=316774",
+            "outlet": "m.skyedaily.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "자영업자 부채 문제 및 금융 안정 위협",
+        "summary": "급증하는 자영업자 부채가 민생 문제를 넘어 금융 안정을 위협하는 요인으로 부상함에 따라 선별적 지원과 구조조정 필요성이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 자영업자 빚 1100조…선별지원과 구조조정 서둘러야",
+            "url": "https://www.hankyung.com/article/2026122741721",
+            "outlet": "hankyung.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:09:00 +0900"
+          },
+          {
+            "title": "[오정근의 경제포커스] 세계를 놀라게 한 2026년 한국경제",
+            "url": "https://m.skyedaily.com/news_view.html?ID=316774",
+            "outlet": "m.skyedaily.com",
+            "publishedAt": "Mon, 28 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[잡채기 칼럼] 싸움만 하면서 연봉은 더 받아야겠다?",
+            "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088643",
+            "outlet": "newsclaim.co.kr",
+            "publishedAt": "Mon, 28 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "미중 갈등과 한국 산업계 영향 (반도체, 배터리)",
+        "summary": "미중 간의 기술 패권 경쟁 심화가 국내 반도체 및 배터리 산업에 미치는 영향과 관련하여, 특히 배터리 소재 분야에서 중국의 저가 공세에 대한 우려와 함께 새로운 기회 모색이 논의되고 있습니다.",
+        "articles": [
+          {
+            "title": "AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체·전력기기 수혜주...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055",
+            "outlet": "pinpointnews.co.kr",
+            "publishedAt": "Mon, 28 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "['26 격랑] 美·中 갈등이 가른 성적표…車 '고심' 배터리 '부활'",
+            "url": "https://www.news.tf.co.kr/read/economy/2405766.htm",
+            "outlet": "news.tf.co.kr"
+          },
+          {
+            "title": "中 저가 공세에 韓 배터리 소재 휘청… ‘태양광 악몽’ 재현되나",
+            "url": "https://www.kmib.co.kr/article/20261227501198",
+            "outlet": "kmib.co.kr",
+            "publishedAt": "Mon, 28 Dec 2026 00:23:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
