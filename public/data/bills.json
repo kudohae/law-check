@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T15:30:28.259Z",
-  "sourceNote": "공개 데이터에서 수집한 데이터입니다. 국회 API 5페이지, 국민참여입법센터 5페이지 범위로 갱신했습니다.",
+  "generatedAt": "2026-12-27T15:56:38.747Z",
+  "sourceNote": "공개 API 수집에 실패해 기존 데이터를 유지했습니다.",
   "bills": [
     {
       "id": "government-progress-2000000332972",
@@ -2775,7 +2775,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224416/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224416/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2788,7 +2788,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 가져오지 못했습니다. 따라서 해당 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:48:58.376Z"
     },
     {
       "id": "assembly-status-2224415",
@@ -2807,7 +2809,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224415/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224415/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2820,7 +2822,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. AI 요약 원문에서 상세 내용을 가져오지 못하여 법률안의 내용을 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:49:21.331Z"
     },
     {
       "id": "assembly-status-2224414",
@@ -2839,7 +2843,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224414/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224414/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2852,7 +2856,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문이 비어 있어 법률안의 내용을 파악할 수 없습니다. 따라서 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:49:44.384Z"
     },
     {
       "id": "assembly-status-2224413",
@@ -2871,7 +2877,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224413/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224413/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2884,7 +2890,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 가져오지 못했습니다. 따라서 해당 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:50:07.317Z"
     },
     {
       "id": "assembly-status-2224412",
@@ -2903,7 +2911,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224412/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224412/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2916,7 +2924,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "상세 원문을 가져오지 못했습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:50:30.185Z"
     },
     {
       "id": "assembly-status-2224411",
@@ -2935,7 +2945,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224411/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224411/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2948,7 +2958,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 가져오지 못했습니다. 따라서 해당 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:50:53.199Z"
     },
     {
       "id": "assembly-status-2224410",
@@ -2966,7 +2978,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224410/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224410/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -2979,7 +2991,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "위장형 촬영·통신기기의 관리 및 불법 이용 방지에 관한 법률안은 위장형 촬영·통신기기의 제조, 판매, 유통, 사용 등을 규제하는 내용을 담고 있습니다. 이 법률안은 위장형 촬영·통신기기의 불법적인 촬영 및 유포 행위를 방지하고, 관련 범죄를 예방하는 것을 목적으로 합니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:51:16.268Z"
     },
     {
       "id": "assembly-status-2224409",
@@ -2998,7 +3012,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224409/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224409/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3011,7 +3025,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "형법 일부개정법률안은 형법을 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:51:39.226Z"
     },
     {
       "id": "assembly-status-2224408",
@@ -3030,7 +3046,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224408/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224408/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3043,7 +3059,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 가져오지 못했습니다. 따라서 해당 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:52:02.255Z"
     },
     {
       "id": "assembly-status-2224407",
@@ -3062,7 +3080,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224407/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224407/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3075,7 +3093,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 가져오지 못했습니다. 따라서 해당 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:52:25.299Z"
     },
     {
       "id": "assembly-status-2224406",
@@ -3094,7 +3114,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224406/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224406/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3107,7 +3127,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 확인할 수 없어 법률안의 신설, 개정, 폐지 내용이나 담고 있는 제도, 의무, 절차를 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:52:48.330Z"
     },
     {
       "id": "assembly-status-2224405",
@@ -3126,7 +3148,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224405/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224405/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3139,7 +3161,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문이 비어 있어 법률안의 내용을 파악할 수 없습니다. 법률안의 신설, 개정, 폐지 내용이나 담고 있는 제도, 의무, 절차에 대한 정보를 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:53:11.553Z"
     },
     {
       "id": "assembly-status-2224404",
@@ -3158,7 +3182,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224404/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224404/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3171,7 +3195,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "상세 원문을 가져오지 못했습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:53:34.638Z"
     },
     {
       "id": "assembly-status-2224403",
@@ -3190,7 +3216,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224403/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224403/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3203,7 +3229,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문이 비어 있어 법률안의 내용을 파악할 수 없습니다. 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드리기 어렵습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:53:57.862Z"
     },
     {
       "id": "government-submitted-2224402",
@@ -3222,7 +3250,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224402/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000330772/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3236,7 +3264,9 @@
       ],
       "createdAt": "2026-12-26T15:25:51.199Z",
       "updatedAt": "2026-12-26T15:25:51.199Z",
-      "governmentTrackingId": "2000000330772"
+      "governmentTrackingId": "2000000330772",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문이 비어 있어 법률안의 내용을 파악할 수 없습니다. 따라서 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:54:20.851Z"
     },
     {
       "id": "assembly-status-2224401",
@@ -3255,7 +3285,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224401/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224401/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3268,7 +3298,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 확인할 수 없어 법률안의 신설, 개정, 폐지 내용이나 담고 있는 제도, 의무, 절차를 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:54:43.918Z"
     },
     {
       "id": "assembly-status-2224400",
@@ -3287,7 +3319,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224400/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224400/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3300,7 +3332,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 확인할 수 없어 법률안의 신설, 개정, 폐지 내용이나 포함된 제도, 의무, 절차를 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:55:06.886Z"
     },
     {
       "id": "assembly-status-2224399",
@@ -3319,7 +3353,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224399/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224399/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3332,7 +3366,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문이 비어 있어 법률안의 내용을 파악할 수 없습니다. 법률안의 신설, 개정, 폐지 내용이나 담고 있는 제도, 의무, 절차에 대해 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:55:30.059Z"
     },
     {
       "id": "government-submitted-2224398",
@@ -3351,7 +3387,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224398/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000328800/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3365,7 +3401,9 @@
       ],
       "createdAt": "2026-12-26T15:25:51.199Z",
       "updatedAt": "2026-12-26T15:25:51.199Z",
-      "governmentTrackingId": "2000000328800"
+      "governmentTrackingId": "2000000328800",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문이 비어 있어 법률안의 내용을 파악할 수 없습니다. 따라서 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:55:53.107Z"
     },
     {
       "id": "assembly-status-2224397",
@@ -3384,7 +3422,7 @@
       "officialUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224397/detailRP",
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2224397/detailRP",
       "summarySourceLabel": "국회입법현황 제안이유 및 주요내용",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": false,
       "events": [
         {
@@ -3397,7 +3435,9 @@
         }
       ],
       "createdAt": "2026-12-26T15:25:43.252Z",
-      "updatedAt": "2026-12-26T15:25:43.252Z"
+      "updatedAt": "2026-12-26T15:25:43.252Z",
+      "aiSummary": "죄송합니다. 제공해주신 AI 요약 원문에서 상세 내용을 가져오지 못했습니다. 따라서 해당 법률안이 무엇을 신설, 개정, 폐지하려는지, 어떤 제도나 의무, 절차를 담고 있는지 요약해 드릴 수 없습니다.",
+      "aiSummaryUpdatedAt": "2026-12-27T15:56:16.154Z"
     },
     {
       "id": "government-submitted-2224396",
