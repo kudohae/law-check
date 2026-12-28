@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T19:22:18.000Z",
+  "title": "2026년 12월 29일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 29일 한국 사회의 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "연말 국회 본회의, 일몰 법안 처리 및 필리버스터 대치",
+        "summary": "올해 말 효력이 끝나는 일몰 법안 8건의 처리를 두고 여야 간 대치가 이어지고 있으며, 국민의힘은 필리버스터를 예고했습니다.",
+        "articles": [
+          {
+            "title": "올해 마지막 본회의…일몰법 8건 처리 '안갯속'",
+            "url": "http://www.yonhapnewstv.co.kr/news/MYH20261229004311qHR",
+            "outlet": "yonhapnewstv.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:44:00 +0900"
+          },
+          {
+            "title": "국회 오늘 본회의…일몰법 8건에 국힘 필리버스터 예고",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750278&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 01:00:00 +0900"
+          },
+          {
+            "title": "연말 일몰 민생법안 8건 처리 비상…국힘 필리버스터 강행",
+            "url": "http://www.4th.kr/news/articleView.html?idxno=2125076",
+            "outlet": "4th.kr",
+            "publishedAt": "Tue, 29 Dec 2026 01:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "미국 쿠바 공습 및 반도체 규제 법안, 국제 경제 영향",
+        "summary": "미국의 쿠바 공습과 중국 AI 반도체 접근 제한 법안이 뉴욕 증시에 하락 출발하는 등 국제 경제에 영향을 미치고 있습니다.",
+        "articles": [
+          {
+            "title": "뉴욕증시 하락 출발… 美 쿠바 공격 등 영향",
+            "url": "https://biz.chosun.com/international/international_economy/2026/12/29/YWZYPEY7YRDNRIYUAK3TJPROHI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+            "outlet": "biz.chosun.com",
+            "publishedAt": "Tue, 29 Dec 2026 01:17:00 +0900"
+          },
+          {
+            "title": "쿠바 공습·반도체 규제 ‘이중 악재’… 뉴욕증시 하락 출발",
+            "url": "https://www.segye.com/newsView/20261229500348?OutUrl=naver",
+            "outlet": "segye.com",
+            "publishedAt": "Tue, 29 Dec 2026 01:13:00 +0900"
+          },
+          {
+            "title": "[뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ...",
+            "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99155",
+            "outlet": "thefairnews.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:40:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "공공기관 2차 지방 이전 논란",
+        "summary": "2차 공공기관 지방 이전 계획에 대해 부산은 환영하는 반면 경남은 전면 재검토를 주장하며 지역별 온도차가 나타나고 있습니다.",
+        "articles": [
+          {
+            "title": "2차 공공기관 이전…부산 “환영” vs 경남 “전면 재검토”",
+            "url": "https://www.joongang.co.kr/article/25491471",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:14:00 +0900"
+          },
+          {
+            "title": "세종 이전 발표 직후… 예보 신입 합격자 35명 중 8명 입사 포기",
+            "url": "https://www.segye.com/newsView/20261229500605?OutUrl=naver",
+            "outlet": "segye.com",
+            "publishedAt": "Tue, 29 Dec 2026 01:40:00 +0900"
+          },
+          {
+            "title": "[특별 인터뷰] 이병도 충남교육감 \"교육은 속도가 아니라 방향…아이 한...",
+            "url": "https://www.greened.kr/news/articleView.html?idxno=358851",
+            "outlet": "greened.kr",
+            "publishedAt": "Tue, 29 Dec 2026 03:23:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "부동산 시장 및 주거 안정 정책 논쟁",
+        "summary": "대통령의 부동산 인식과 실제 주거 현실 간의 괴리, 그리고 강남 아파트만 바라보는 정책에 대한 비판이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "국민의힘 \"이 대통령 부동산 인식, 주거 현실과 동떨어져\"",
+            "url": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514904",
+            "outlet": "natv.go.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:48:00 +0900"
+          },
+          {
+            "title": "[사설] 전월세난에도 강남 아파트만 바라보는 대통령",
+            "url": "https://www.joongang.co.kr/article/25491481",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:24:00 +0900"
+          },
+          {
+            "title": "[고현곤 칼럼] 금리 올리며 재정지출 늘리면 벌어지는 일",
+            "url": "https://www.joongang.co.kr/article/25491478",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:20:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "청년 일자리 확대 및 노동 시장 정책",
+        "summary": "정부와 당이 청년 일자리 확대를 위해 기업 지원과 청년 채용을 연계하는 방안을 추진하고 있으며, 정년 연장과 청년 취업 기회 확보를 동시에 고려하고 있습니다.",
+        "articles": [
+          {
+            "title": "당정, 청년 일자리 확대 총력…기업 지원- 청년 채용 연계 추진",
+            "url": "http://www.4th.kr/news/articleView.html?idxno=2125083",
+            "outlet": "4th.kr",
+            "publishedAt": "Tue, 29 Dec 2026 01:24:00 +0900"
+          },
+          {
+            "title": "기준선이 무너지는 나라, 후손에게 무엇을 물려줄 것인가",
+            "url": "http://kor.theasian.asia/archives/427671",
+            "outlet": "kor.theasian.asia",
+            "publishedAt": "Tue, 29 Dec 2026 00:52:00 +0900"
+          },
+          {
+            "title": "열심히 일한 사람이 노후에 더 힘들어지는 사회",
+            "url": "https://www.koreatimes.com/article/11637052?utm_source=naver",
+            "outlet": "koreatimes.com",
+            "publishedAt": "Tue, 29 Dec 2026 00:52:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "산업별 경기 차별화 및 경제 불균형",
+        "summary": "반도체 산업은 호황을 누리는 반면 철강, 석유화학 등 다른 산업은 4년째 어려움을 겪으며 산업별 경기 차별화가 심화되고 있습니다.",
+        "articles": [
+          {
+            "title": "[뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림'",
+            "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83085",
+            "outlet": "issuenbiz.com",
+            "publishedAt": "Tue, 29 Dec 2026 01:30:00 +0900"
+          },
+          {
+            "title": "[송년기획] ② 2026 국내 10대 뉴스",
+            "url": "https://news-s.kr/view.html?id=L261229010725b4ab",
+            "outlet": "news-s.kr",
+            "publishedAt": "Tue, 29 Dec 2026 01:38:00 +0900"
+          },
+          {
+            "title": "충남도, AI·경제로 미래 열고 도민 삶의 만족도 높였다",
+            "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92383",
+            "outlet": "industrynews.co.kr",
+            "publishedAt": "Tue, 29 Dec 2026 00:34:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
