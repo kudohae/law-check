@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T16:43:45.705Z",
+  "title": "2026년 12월 30일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 30일의 주요 사회, 경제, 정치 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "국회, '일몰 법안' 처리 놓고 여야 대치 심화",
+        "summary": "국민의힘이 일부 '일몰 법안'에 대해 필리버스터를 진행하며 여야 간 대치가 이어지고 있습니다. 더불어민주당은 필리버스터 중단과 법안 연내 처리를 촉구하고 있습니다.",
+        "articles": [
+          {
+            "title": "‘일몰 법안 ’ 필리버스터…국회 본회의장 안팎서 여야 대치",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751375&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 01:00:00 +0900"
+          },
+          {
+            "title": "민주당 김민석·한병도, 대법원장 탄핵 및 일몰법안 처리 입장 발표",
+            "url": "http://www.breaknews.com/1265271",
+            "outlet": "breaknews.com",
+            "publishedAt": "Wed, 30 Dec 2026 01:08:00 +0900"
+          },
+          {
+            "title": "국군부대 파견 연장 동의안 4건 국회 통과",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076400",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "공공기관 지방 이전 및 관련 규제 완화 논의",
+        "summary": "공공기관의 지방 이전과 관련하여 지역 경제 활성화 및 규제 완화에 대한 논의가 활발합니다. 노동계의 지적과 함께 실질적인 유인책 마련의 필요성이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
+            "url": "https://www.joongang.co.kr/article/25491831",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:22:00 +0900"
+          },
+          {
+            "title": "울산 중소기업계 \"2차 공공기관 울산 이전 환영\"",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076435",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[사설] “대통령 친구, 돌멩이의 도움 필요”…‘모두의 대통령’ 잊었...",
+            "url": "https://www.sedaily.com/article/20132350?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 30 Dec 2026 00:02:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "경제 규제 완화 및 신산업 지원 요구",
+        "summary": "경제계에서는 경직된 노동 규제 완화와 혁신 산업 지원을 시급히 요구하고 있습니다. 주 52시간제 등 획일적인 규제 완화와 신산업 육성이 필요하다는 목소리가 높습니다.",
+        "articles": [
+          {
+            "title": "[사설] “축배의 시간 아니다”…경제계 호소에 규제 혁파로 답해야",
+            "url": "https://www.sedaily.com/article/20132348?ref=naver",
+            "outlet": "sedaily.com",
+            "publishedAt": "Wed, 30 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "불황에 무너진 골목상권 새해에는 살아나길",
+            "url": "http://www.kwangju.co.kr/article.php?aid=1798557600806764074",
+            "outlet": "kwangju.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:26:00 +0900"
+          },
+          {
+            "title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것...",
+            "url": "https://www.hankyung.com/article/202612309578i",
+            "outlet": "hankyung.com",
+            "publishedAt": "Wed, 30 Dec 2026 00:21:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "AI 기술 발전과 사회적 영향",
+        "summary": "AI 기술 발전이 다양한 분야에 영향을 미치고 있으며, 특히 AI를 활용한 부당 광고 및 가짜 전문가 행위에 대한 적발 사례가 늘고 있습니다. 또한 AI 데이터센터 건립 관련 안전 문제도 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "\"꼭 먹어봐라\" AI 가짜 의사 기승...SNS 부당광고 365건 적발",
+            "url": "https://www.ytn.co.kr/_ln/0105_202612300121473431",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 01:21:00 +0900"
+          },
+          {
+            "title": "AI데이터센터 건립… 주민들 '안전'을 묻다",
+            "url": "http://www.gjdream.com/news/articleView.html?idxno=675491",
+            "outlet": "gjdream.com",
+            "publishedAt": "Wed, 30 Dec 2026 00:16:00 +0900"
+          },
+          {
+            "title": "기술주 약세에 나스닥 하락…다우는 0.15% 상승",
+            "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104105",
+            "outlet": "newsian.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:28:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "노동 시장 변화와 노동자 권익 보호",
+        "summary": "노동 시장의 양극화와 이직률 증가 추세 속에서 배달 노동자 등 특정 직군에 대한 차별 및 권익 보호 문제가 제기되고 있습니다. 또한, 홈플러스 직원들의 고용 불안정 문제도 주목받고 있습니다.",
+        "articles": [
+          {
+            "title": "울산 아파트단지 7곳도 배달 오토바이 출입 제한 갈등",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076447",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "홈플 직원 60% 일터 잃었는데…마트노조 \"김병주 불기소 바로잡아야\"",
+            "url": "https://www.apnews.kr/news/articleView.html?idxno=3054737",
+            "outlet": "apnews.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:30:00 +0900"
+          },
+          {
+            "title": "[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도...",
+            "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322743",
+            "outlet": "wolyo.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:00:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "정치권, 국회 해산 및 혁신적 출발 제안",
+        "summary": "현 정치 상황에 대한 비판과 함께 국회 해산을 통한 혁신적인 출발을 제안하는 목소리가 나오고 있습니다. 또한, 대통령의 사법 리스크 해소 방식에 대한 비판적 시각도 존재합니다.",
+        "articles": [
+          {
+            "title": "‘국회 해산’혁신 새 출발을 제안한다",
+            "url": "https://www.koreatimes.com/article/11637201?utm_source=naver",
+            "outlet": "koreatimes.com",
+            "publishedAt": "Wed, 30 Dec 2026 00:38:00 +0900"
+          },
+          {
+            "title": "“대통령님, 이래서는 안됩니다”라고 해야…與 질타한 손학규 전 민주...",
+            "url": "https://www.munhwa.com/article/11642111?ref=naver",
+            "outlet": "munhwa.com",
+            "publishedAt": "Wed, 30 Dec 2026 01:10:00 +0900"
+          },
+          {
+            "title": "[취재석] '노답'의 여야가 달라졌으면",
+            "url": "https://news.tf.co.kr/read/ptoday/2406860.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Wed, 30 Dec 2026 00:01:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
