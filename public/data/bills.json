@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:58:00.389Z",
-  "sourceNote": "공개 데이터에서 수집한 데이터입니다. 국회 API 5페이지, 국민참여입법센터 5페이지 범위로 갱신했습니다.",
+  "generatedAt": "2026-12-30T16:51:07.117Z",
+  "sourceNote": "공개 API 수집에 실패해 기존 데이터를 유지했습니다.",
   "bills": [
     {
       "id": "government-notice-90214",
@@ -737,7 +737,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333852/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -749,7 +749,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "산업안전보건법 시행규칙 일부개정안은 산업안전보건법에 따라 사업주가 근로자의 안전 및 보건을 확보하기 위해 필요한 조치를 규정하고 있습니다. 이 개정안은 사업주가 유해하거나 위험한 작업 환경으로부터 근로자를 보호하기 위한 구체적인 의무와 절차를 명시하는 것을 목표로 합니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:43:28.430Z"
     },
     {
       "id": "government-progress-2000000333814",
@@ -767,7 +769,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333814/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -779,7 +781,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "산업안전보건법 시행령 일부개정령은 산업안전보건법에서 위임된 사항과 그 시행에 필요한 사항을 규정한다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:43:51.361Z"
     },
     {
       "id": "government-progress-2000000332888",
@@ -797,7 +801,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000332888/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 대통령령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -809,7 +813,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "기업부설연구소 등에 대한 연구개발 지원에 관한 법률 시행령 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:44:14.236Z"
     },
     {
       "id": "government-progress-2000000332382",
@@ -827,7 +833,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000332382/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -839,7 +845,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "국민건강보험법 시행규칙 일부개정안은 국민건강보험법에서 위임된 사항과 그 시행에 필요한 사항을 규정하려는 것입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:44:37.216Z"
     },
     {
       "id": "government-progress-2000000332066",
@@ -857,7 +865,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000332066/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -869,7 +877,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "이 법률안은 연안사고 예방에 관한 법률 시행규칙의 일부를 개정하려는 것입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:45:00.204Z"
     },
     {
       "id": "government-progress-2000000334278",
@@ -887,7 +897,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334278/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -899,7 +909,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "교육부와 그 소속기관 직제 시행규칙의 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:45:23.171Z"
     },
     {
       "id": "government-progress-2000000334268",
@@ -917,7 +929,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334268/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -929,7 +941,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "승강기 안전관리법 시행규칙 일부개정안은 승강기 안전관리와 관련된 내용을 일부 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:45:46.187Z"
     },
     {
       "id": "government-progress-2000000329392",
@@ -947,7 +961,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000329392/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -959,7 +973,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "도로교통법 시행규칙 일부개정안은 도로교통법 시행규칙을 개정하려는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:46:09.139Z"
     },
     {
       "id": "government-progress-2000000332932",
@@ -977,7 +993,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000332932/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -989,7 +1005,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "기계설비법 시행규칙 일부개정안은 기계설비의 성능을 향상시키고 안전을 확보하기 위한 조항을 신설하거나 개정하는 내용을 담고 있습니다. 또한, 기계설비의 유지관리 및 점검에 관한 절차를 명확히 하고, 관련 종사자의 자격 기준을 강화하는 내용을 포함합니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:46:32.307Z"
     },
     {
       "id": "government-progress-2000000334208",
@@ -1007,7 +1025,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334208/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1019,7 +1037,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "해양수산부와 그 소속기관 직제 시행규칙의 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:46:55.259Z"
     },
     {
       "id": "government-progress-2000000333150",
@@ -1037,7 +1057,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333150/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1049,7 +1069,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "국토교통부와 그 소속기관 직제 시행규칙 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:47:18.118Z"
     },
     {
       "id": "government-progress-2000000333796",
@@ -1067,7 +1089,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333796/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1079,7 +1101,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "중소벤처기업부와 그 소속기관 직제 시행규칙을 일부 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:47:41.268Z"
     },
     {
       "id": "government-progress-2000000333994",
@@ -1097,7 +1121,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333994/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1109,7 +1133,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "외교부와 그 소속기관 직제 시행규칙 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:48:04.163Z"
     },
     {
       "id": "government-progress-2000000333856",
@@ -1127,7 +1153,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333856/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1139,7 +1165,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "과학기술정보통신부와 그 소속기관 직제 시행규칙 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:48:27.149Z"
     },
     {
       "id": "government-progress-2000000333330",
@@ -1157,7 +1185,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333330/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1169,7 +1197,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "통일부와 그 소속기관 직제 시행규칙 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:48:50.076Z"
     },
     {
       "id": "government-progress-2000000331382",
@@ -1187,7 +1217,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000331382/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1199,7 +1229,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "자전거 이용 활성화에 관한 법률 시행규칙 일부를 개정하려는 법률안입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:49:12.997Z"
     },
     {
       "id": "government-progress-2000000333820",
@@ -1217,7 +1249,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333820/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1229,7 +1261,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "산림청과 그 소속기관 직제 시행규칙의 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:49:35.849Z"
     },
     {
       "id": "government-progress-2000000334304",
@@ -1247,7 +1281,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000334304/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1259,7 +1293,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "기후에너지환경부와 그 소속기관 직제 시행규칙의 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:49:58.697Z"
     },
     {
       "id": "government-progress-2000000333310",
@@ -1277,7 +1313,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333310/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 부령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1289,7 +1325,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "고용노동부와 그 소속기관 직제 시행규칙 일부를 개정하는 내용입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:50:21.601Z"
     },
     {
       "id": "government-progress-2000000333722",
@@ -1307,7 +1345,7 @@
       "summarySourceUrl": "https://opinion.lawmaking.go.kr/lmSts/govLm/2000000333722/detailRP",
       "summarySourceLabel": "정부입법현황 주요내용",
       "rawSummary": "법령종류: 총리령 / 제·개정구분: 일부개정",
-      "aiSummaryStatus": "none",
+      "aiSummaryStatus": "done",
       "needsReview": true,
       "events": [
         {
@@ -1319,7 +1357,9 @@
         }
       ],
       "createdAt": "2026-12-29T16:53:49.798Z",
-      "updatedAt": "2026-12-29T16:53:49.798Z"
+      "updatedAt": "2026-12-29T16:53:49.798Z",
+      "aiSummary": "이 법률안은 공정거래위원회와 그 소속기관 직제 시행규칙을 일부 개정하려는 것입니다.",
+      "aiSummaryUpdatedAt": "2026-12-30T16:50:44.470Z"
     },
     {
       "id": "government-progress-2000000331750",
