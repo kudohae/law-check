@@ -1,0 +1,176 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T16:26:44.517Z",
+  "title": "2026년 12월 31일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2026년 12월 31일, 한국 사회의 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "국회, 일몰 법안 처리 놓고 여야 대치 장기화",
+        "summary": "연말을 앞두고 일몰 법안 처리를 둘러싼 여야 간 필리버스터 대치가 이어지며 법안 통과가 불투명한 상황입니다.",
+        "articles": [
+          {
+            "title": "[사설] 민생 법안 처리 못 하는 여당, 탄핵 무리수 결자해지해야",
+            "url": "https://www.joongang.co.kr/article/25492256",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:27:00 +0900"
+          },
+          {
+            "title": "‘일몰 법안 ’ 필리버스터…국회 본회의장 안팎서 여야 대치",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752523&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 01:01:00 +0900"
+          },
+          {
+            "title": "필리버스터 대치…일몰 법안 연내 처리 불투명",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076571",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "북한의 대미·대남 외교 전략 변화와 한반도 정세",
+        "summary": "북한이 미국과의 직접 대화를 모색하며 한국을 배제하는 듯한 태도를 보이면서, 한반도를 둘러싼 외교적 긴장감이 고조되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 한국 노골적 무시하며 북미회담 호응하는 北",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011975",
+            "outlet": "asiatoday.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[사설] 美에 손짓 김정은 \"韓 무조건 배척\"…한반도 문제 구경꾼 될 판",
+            "url": "https://www.hankyung.com/article/2026123020321",
+            "outlet": "hankyung.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:16:00 +0900"
+          },
+          {
+            "title": "트럼프엔 '좋은 감정', 한국엔 '무조건 배척'...김정은의 두 얼굴 [이우...",
+            "url": "https://news.tf.co.kr/read/ptoday/2407173.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "노동 개혁 및 고용 시장의 과제",
+        "summary": "청년 취업난과 기업의 구인난이 동시에 나타나는 가운데, 노동 시장의 유연성과 안정성을 확보하기 위한 개혁의 필요성이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "[시론] 아쉬움은 뒤로…새해의 꿈과 기대",
+            "url": "https://www.hankyung.com/article/2026123020271",
+            "outlet": "hankyung.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:15:00 +0900"
+          },
+          {
+            "title": "청년고용 개선에도 인구 감소· 주거 비 부담 여전",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076559",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "[사설] 청년은 취업난, 기업은 구인난… 노동 개혁 언제까지 미룰건가",
+            "url": "https://www.hankyung.com/article/2026123020331",
+            "outlet": "hankyung.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:16:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "지방 재정 및 지역 균형 발전 논의",
+        "summary": "지방세법 개정안 통과와 공공기관 지방 이전 계획 발표 등 지역 경제 활성화 및 균형 발전을 위한 정책들이 추진되고 있으나, 실질적인 효과와 과제에 대한 논의가 이어지고 있습니다.",
+        "articles": [
+          {
+            "title": "김태선 의원 대표 발의 지방세법 등 5건 통과",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076567",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:04:00 +0900"
+          },
+          {
+            "title": "시장·군수·구청장협 \"지방재정 법안 5건, 연내 처리하라\"",
+            "url": "https://www.kado.net/news/articleView.html?idxno=2094923",
+            "outlet": "kado.net",
+            "publishedAt": "Thu, 31 Dec 2026 00:08:00 +0900"
+          },
+          {
+            "title": "경상일보 선정 2026 울산 10대 뉴스",
+            "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076561",
+            "outlet": "ksilbo.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:04:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "사법 개혁 및 사법부 독립성 논란",
+        "summary": "사법 개혁 법안 입법 과정에서 사법부의 반발과 함께 '조희대 탄핵'을 규탄하는 목소리가 나오는 등 사법부 독립성을 둘러싼 논쟁이 지속되고 있습니다.",
+        "articles": [
+          {
+            "title": "['26 결산] 분열의 사회…일상화된 여야 대결 정치",
+            "url": "https://news.tf.co.kr/read/ptoday/2407400.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:01:00 +0900"
+          },
+          {
+            "title": "전북대 이어 전주대도 '조희대 탄핵' 규탄…69.2% 반대",
+            "url": "https://www.news1.kr/local/jeonbuk/6403800",
+            "outlet": "news1.kr",
+            "publishedAt": "Thu, 31 Dec 2026 00:59:00 +0900"
+          },
+          {
+            "title": "[데스크 칼럼] 黨의 군에서 나라의 군으로",
+            "url": "https://www.hankyung.com/article/2026123018861",
+            "outlet": "hankyung.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:23:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue6",
+        "label": "주거 안정 및 부동산 시장 동향",
+        "summary": "주거 양극화 심화와 함께 주거 환경 개선 및 공공 주택 공급 등 주거 안정을 위한 정책적 노력이 강조되고 있으며, 부동산 시장의 균형 발전에 대한 기대가 있습니다.",
+        "articles": [
+          {
+            "title": "[대구, 전환의 길을 묻다] ③안전망은 두텁게 참여 문턱은 낮게…공감시...",
+            "url": "https://www.kukinews.com/article/view/kuk202612300220?mtm_campaign=naver",
+            "outlet": "kukinews.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:02:00 +0900"
+          },
+          {
+            "title": "2027년 부동산, 주거 격차 넘어 균형발전으로",
+            "url": "https://www.newspim.com/news/view/20261229000502",
+            "outlet": "newspim.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:00:00 +0900"
+          },
+          {
+            "title": "[송년사] 황인호 대전 동구청장 \"구민의 삶과 직결되는 분야에 행정 역...",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=736502",
+            "outlet": "newstnt.com",
+            "publishedAt": "Thu, 31 Dec 2026 00:06:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
