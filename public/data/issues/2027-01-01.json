@@ -1,0 +1,151 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T16:40:38.740Z",
+  "title": "2027년 01월 01일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2027년 1월 1일, 새해를 맞아 한국 사회의 주요 이슈들을 다룹니다. 정치권의 신년 구상, 경제 상황 전망, 사회적 과제, 그리고 기후 변화와 같은 장기적인 문제들이 포함됩니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "정치권 신년 구상 및 국회 현안",
+        "summary": "새해를 맞아 정치권의 주요 인사들이 밝힌 신년 구상과 연말 일몰 법안 처리 등 국회 현안에 대한 논의가 활발합니다. 개헌 논의, 민생 경제 회복, 국가 균형 발전 등이 주요 의제로 다뤄지고 있습니다.",
+        "articles": [
+          {
+            "title": "[2027 신년사] 조정식 \"민생경제 회복 집중...국민 삶 나아져야\"",
+            "url": "https://www.ajunews.com/view/20261231160452100",
+            "outlet": "ajunews.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:02:00 +0900"
+          },
+          {
+            "title": "조정식 의장 “새해엔 여야 뜻모아 개헌 논의 주도할 것”",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753586&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Fri, 01 Jan 2027 00:04:00 +0900"
+          },
+          {
+            "title": "여야, 일몰법안 5건 연내 처리 합의…지방세법·지방세기본법 의결",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798331",
+            "outlet": "gukjenews.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:58:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "경제 전망 및 민생 문제",
+        "summary": "새해 경제 전망과 함께 물가, 금리, 일자리, 주거 문제 등 민생 경제 회복에 대한 관심이 높습니다. 특히 청년층의 고용 및 주거 문제 해결과 사회 안전망 확충이 주요 과제로 부각되고 있습니다.",
+        "articles": [
+          {
+            "title": "한은 “1월 물가 3%안팎 상승” 고금리까지 이중고",
+            "url": "https://www.donga.com/news/Economy/article/all/20261231/135300102/2",
+            "outlet": "donga.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:31:00 +0900"
+          },
+          {
+            "title": "[이슈프리즘] 청년 결혼·출산 위협하는 정년연장",
+            "url": "https://www.hankyung.com/article/2026123140871",
+            "outlet": "hankyung.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:42:00 +0900"
+          },
+          {
+            "title": "[뉴스이슈&비즈] 청년 신규 채용문 가까스로 지켰다…공공기관 3% 채용 ...",
+            "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83242",
+            "outlet": "issuenbiz.com",
+            "publishedAt": "Fri, 01 Jan 2027 01:30:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "기후 위기 대응 및 지속가능성",
+        "summary": "일상화된 기후 위기에 대한 경고와 함께 농업, 농촌의 생존 전략, 기후 재난 대응 인프라 확충 등 지속가능한 사회를 위한 논의가 이어지고 있습니다. 정부의 석탄 발전 감축 계획 등도 주목받고 있습니다.",
+        "articles": [
+          {
+            "title": "새해 주목할 기후·멸종 5대 이슈",
+            "url": "https://www.newspenguin.com/news/articleView.html?idxno=22667",
+            "outlet": "newspenguin.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:06:00 +0900"
+          },
+          {
+            "title": "[신년기획-①]일상화된 기후 위기…농업·농촌 생존 전략",
+            "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76461",
+            "outlet": "amnews.co.kr",
+            "publishedAt": "Fri, 01 Jan 2027 00:06:00 +0900"
+          },
+          {
+            "title": "[신년사] 정용래 대전 유성구청장 \"'승풍파랑(乘風破浪)'\"…\"힘차게 나아...",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=736624",
+            "outlet": "newstnt.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:08:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "사회 구조 개혁 및 의료 정책",
+        "summary": "구조 개혁의 필요성과 함께 의료인 면허 체계, 국민건강보험공단 특사경 법안 등 의료 관련 입법 현안에 대한 논의가 진행 중입니다. 또한, 1인 가구 증가와 사회적 고립 문제도 중요한 사회적 이슈로 다뤄지고 있습니다.",
+        "articles": [
+          {
+            "title": "[윤희숙의 퍼스펙티브] 권력자가 절박함·진정성 안 보이면 구조개혁은...",
+            "url": "https://www.joongang.co.kr/article/25492587",
+            "outlet": "joongang.co.kr",
+            "publishedAt": "Fri, 01 Jan 2027 00:13:00 +0900"
+          },
+          {
+            "title": "[초점] 5,192억 원 적발 이후에도 추가 국민 부담 우려…특사경법 폐기...",
+            "url": "http://www.ggmedinews.com/news/articleView.html?idxno=7187",
+            "outlet": "ggmedinews.com",
+            "publishedAt": "Fri, 01 Jan 2027 01:24:00 +0900"
+          },
+          {
+            "title": "[시사천국] 1인 가구 824만 시대…\"고립감과 사회적 고립은 다른 개념\"",
+            "url": "https://news.cpbc.co.kr/article/1178131?division=NAVER",
+            "outlet": "news.cpbc.co.kr",
+            "publishedAt": "Fri, 01 Jan 2027 00:12:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "미래 산업 및 지역 발전 전략",
+        "summary": "AI, 반도체 산업 등 미래 산업의 성장과 지역 균형 발전 전략이 주목받고 있습니다. 지방자치단체장들의 신년사를 통해 지역별 특화 발전 계획과 미래 비전이 제시되고 있으며, 특히 AI 수도를 지향하는 움직임도 보입니다.",
+        "articles": [
+          {
+            "title": "[신년사] 박수현 충남지사 \"대한민국 AI 수도이자 제2의 수도권으로\"",
+            "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458700",
+            "outlet": "goodmorningcc.com",
+            "publishedAt": "Fri, 01 Jan 2027 00:14:00 +0900"
+          },
+          {
+            "title": "[뉴스이슈&비즈] 청년 신규 채용문 가까스로 지켰다…공공기관 3% 채용 ...",
+            "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83242",
+            "outlet": "issuenbiz.com",
+            "publishedAt": "Fri, 01 Jan 2027 01:30:00 +0900"
+          },
+          {
+            "title": "[신년사] 박용선 포항시장 \"2027년 포항 바로 세우기 원년…새로운 100년...",
+            "url": "https://www.ajunews.com/view/20270101011856842",
+            "outlet": "ajunews.com",
+            "publishedAt": "Fri, 01 Jan 2027 01:26:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
