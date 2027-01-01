@@ -1,0 +1,150 @@
+{
+  "serviceName": "시선(時線)",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T16:53:06.092Z",
+  "title": "2027년 01월 02일의 시사 이슈 마인드맵",
+  "editorialPolicy": {
+    "excludedCategories": [
+      "entertainment",
+      "sports"
+    ],
+    "selectionCriteria": [
+      "공공 영향도",
+      "진행성",
+      "출처 교차 확인 가능성",
+      "시의성",
+      "구조화 가능성"
+    ]
+  },
+  "root": {
+    "id": "today",
+    "label": "오늘의 주요 시사",
+    "summary": "2027년 1월 2일자 주요 시사 이슈를 다룹니다.",
+    "children": [
+      {
+        "id": "issue1",
+        "label": "신년 정치권, '민생' 한목소리 속 장외 여론전 지속",
+        "summary": "새해를 맞아 여야 모두 민생을 최우선으로 내세우고 있지만, 국회는 당분간 개점휴업 상태이며 장외 여론전은 계속되고 있습니다.",
+        "articles": [
+          {
+            "title": "새해 정치 권 '민생' 한목소리...국회는 신년 개점휴업?",
+            "url": "https://www.ytn.co.kr/_ln/0101_202701020102463265",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 01:02:00 +0900"
+          },
+          {
+            "title": "장동혁, 대법원장 탄핵 규탄 대회 참석…새해에도 장외 여론전 계속",
+            "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754317&ref=A",
+            "outlet": "news.kbs.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 01:00:00 +0900"
+          },
+          {
+            "title": "장동혁, 비대위 전환 일축…대여투쟁 참여도 당무감사 반영",
+            "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414035",
+            "outlet": "fntoday.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 00:50:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue2",
+        "label": "새해 경제 전망, 수출 둔화와 통상 압박 우려",
+        "summary": "글로벌 통상 질서 재편과 미국의 관세 및 탄소 장벽 강화로 수출 의존도가 높은 한국 경제의 불확실성이 커지고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 수출 1조달러 축포와 함께 날아든 트럼프 관세 엄포",
+            "url": "https://www.hankyung.com/article/2027010152421",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sat, 02 Jan 2027 00:08:00 +0900"
+          },
+          {
+            "title": "[경제 직썰] 수출 절반이 반도체…올해 성장률 전망 1.4%p 격차",
+            "url": "https://www.ziksir.com/news/articleView.html?idxno=159296",
+            "outlet": "ziksir.com",
+            "publishedAt": "Sat, 02 Jan 2027 00:00:00 +0900"
+          },
+          {
+            "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
+            "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
+            "outlet": "issuenbiz.com",
+            "publishedAt": "Sat, 02 Jan 2027 01:30:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue3",
+        "label": "AI 발전과 사회적 영향, 새로운 도전과 기회",
+        "summary": "AI 기술의 급속한 발전은 지적 노동 자동화 가능성을 높이며 산업 및 사회 구조 변화를 예고하고 있으며, 개인정보 보호와 같은 새로운 윤리적, 법적 과제도 제기하고 있습니다.",
+        "articles": [
+          {
+            "title": "[신년AI노트] AI의 ‘넥스트 레벨’…인간 지능 넘는 AGI 시대 올까",
+            "url": "https://www.inthenews.co.kr/news/article.html?no=96636",
+            "outlet": "inthenews.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 00:02:00 +0900"
+          },
+          {
+            "title": "GS엠비즈, 전·현직 임직원 정보 유출···LG CNS 여파 계속",
+            "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030089",
+            "outlet": "nbntv.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 01:16:00 +0900"
+          },
+          {
+            "title": "12월 주가 100% 이상 상승 25종목…보안·바이오 강세",
+            "url": "https://www.kjdaily.com/article.php?aid=1798816182696867276",
+            "outlet": "kjdaily.com",
+            "publishedAt": "Sat, 02 Jan 2027 00:10:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue4",
+        "label": "주거 문제, 집값 하락 속 전셋값 상승과 공급 부족 우려",
+        "summary": "주택 시장에서 집값은 하락세를 보이고 있지만 전셋값은 상승세를 이어가고 있으며, 민간 아파트 공급 확대 필요성이 제기되고 있습니다.",
+        "articles": [
+          {
+            "title": "['27 도약] 집값 꺾였는데 전셋값은 뛴다…올해는 공급 체감할까",
+            "url": "https://www.tf.co.kr/read/economy/2406143.htm",
+            "outlet": "news.tf.co.kr"
+          },
+          {
+            "title": "\"서울 집 사는데 28년\"…김광규, 송도 떠나 연희동 구축 택한 속내",
+            "url": "https://www.newsis.com/view/NISX20261229_0003928041",
+            "outlet": "newsis.com",
+            "publishedAt": "Sat, 02 Jan 2027 00:00:00 +0900"
+          },
+          {
+            "title": "[주간政談<상>] 李, 또다시 폭풍 SNS…이쯤 되면 '소통' 중독?",
+            "url": "https://news.tf.co.kr/read/ptoday/2407992.htm",
+            "outlet": "news.tf.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 00:01:00 +0900"
+          }
+        ]
+      },
+      {
+        "id": "issue5",
+        "label": "사회 안전망 강화와 돌봄 서비스 확대",
+        "summary": "경제적 약자를 위한 사회 안전망 확충과 함께, 고령화 사회에 대비한 돌봄 서비스 예산이 대폭 확대되는 등 사회 복지 정책이 강화되고 있습니다.",
+        "articles": [
+          {
+            "title": "[사설] 다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야",
+            "url": "https://www.hankyung.com/article/2027010152431",
+            "outlet": "hankyung.com",
+            "publishedAt": "Sat, 02 Jan 2027 00:08:00 +0900"
+          },
+          {
+            "title": "\"삶을 바꾸는 돌봄의 힘\"...올해 예산 2.6배 확대",
+            "url": "https://www.ytn.co.kr/_ln/0115_202701020036283664",
+            "outlet": "ytn.co.kr",
+            "publishedAt": "Sat, 02 Jan 2027 00:36:00 +0900"
+          },
+          {
+            "title": "이상식 국회의원, 용인 처인구 '특조금 50억800만원' 확보",
+            "url": "https://www.etnews.com/20270102000002",
+            "outlet": "etnews.com",
+            "publishedAt": "Sat, 02 Jan 2027 00:11:00 +0900"
+          }
+        ]
+      }
+    ]
+  }
+}
